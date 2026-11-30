@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T01:07:45Z",
+  "generated_at": "2026-11-30T10:18:12Z",
   "data_through": "2026-11-25T17:33:52Z",
   "degraded_sources": [],
   "sources": {
     "sullygnome_stream_table": 2547,
     "twitchmetrics_stream_logs": 15,
-    "twitchmetrics_vods": 45,
-    "exact_merged_rows": 45,
+    "twitchmetrics_vods": 43,
+    "exact_merged_rows": 43,
     "youtube_archive_segments": 1158,
     "youtube_archive_grouped_dates": 624
   },
@@ -27,9 +27,9 @@
       }
     },
     "exact_gap_hours": {
-      "count": 44,
-      "mean": 31.62,
-      "median": 24.29,
+      "count": 42,
+      "mean": 32.0,
+      "median": 24.48,
       "max": 118.19
     },
     "archive_gap_days": {
@@ -1170,10 +1170,10 @@
     "live_stream": null,
     "last_live_seen": "2026-11-25T18:06:26Z",
     "followers": {
-      "total": 652139,
-      "as_of": "2026-11-30T01:07:27Z",
-      "gained_7d": -198,
-      "snapshots": 360
+      "total": 652130,
+      "as_of": "2026-11-30T10:17:59Z",
+      "gained_7d": -207,
+      "snapshots": 361
     }
   },
   "follower_snapshots": [
@@ -2616,6 +2616,10 @@
     [
       "2026-11-30T01:07:27Z",
       652139
+    ],
+    [
+      "2026-11-30T10:17:59Z",
+      652130
     ]
   ],
   "sully_streams": [
@@ -8052,8 +8056,8 @@
       "duration_seconds": 19800,
       "title": null,
       "games": [
-        "IRL",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "IRL"
       ],
       "avg_viewers": 128,
       "peak_viewers": 193,
@@ -9582,9 +9586,9 @@
       "duration_seconds": 27900,
       "title": null,
       "games": [
-        "IRL",
         "Unlisted on Twitch",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "IRL"
       ],
       "avg_viewers": 123,
       "peak_viewers": 199,
@@ -9603,8 +9607,8 @@
       "duration_seconds": 17100,
       "title": null,
       "games": [
-        "Unlisted on Twitch",
-        "IRL"
+        "IRL",
+        "Unlisted on Twitch"
       ],
       "avg_viewers": 143,
       "peak_viewers": 346,
@@ -10785,8 +10789,8 @@
       "duration_seconds": 20700,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Rust"
+        "Rust",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 131,
       "peak_viewers": 187,
@@ -12711,9 +12715,9 @@
       "duration_seconds": 23520,
       "title": null,
       "games": [
+        "Just Chatting",
         "Grand Theft Auto V",
-        "Unlisted on Twitch",
-        "Just Chatting"
+        "Unlisted on Twitch"
       ],
       "avg_viewers": 66,
       "peak_viewers": 78,
@@ -13673,8 +13677,8 @@
       "duration_seconds": 23520,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 3184,
       "peak_viewers": 5343,
@@ -13809,8 +13813,8 @@
       "duration_seconds": 51360,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 2440,
       "peak_viewers": 4314,
@@ -15602,11 +15606,11 @@
       "duration_seconds": 21060,
       "title": null,
       "games": [
+        "Outlast",
         "Grand Theft Auto V",
         "Getting Over It with Bennett Foddy",
         "60 Seconds!",
-        "egg is broken. heart is too.",
-        "Outlast"
+        "egg is broken. heart is too."
       ],
       "avg_viewers": 1582,
       "peak_viewers": 2348,
@@ -17075,8 +17079,8 @@
       "duration_seconds": 23160,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Old School RuneScape"
+        "Old School RuneScape",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1322,
       "peak_viewers": 1960,
@@ -21590,8 +21594,8 @@
       "duration_seconds": 37020,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1486,
       "peak_viewers": 2946,
@@ -27420,8 +27424,8 @@
         "Grand Theft Auto V",
         "Ranch Simulator",
         "OBEY",
-        "SCP: Terminal",
         "Friday the 13th: The Game",
+        "SCP: Terminal",
         "Can't Drive This"
       ],
       "avg_viewers": 1396,
@@ -29678,8 +29682,8 @@
       "duration_seconds": 53220,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Risk of Rain 2"
+        "Risk of Rain 2",
+        "Just Chatting"
       ],
       "avg_viewers": 2006,
       "peak_viewers": 3606,
@@ -29698,9 +29702,9 @@
       "duration_seconds": 45780,
       "title": null,
       "games": [
-        "Just Chatting",
         "Risk of Rain 2",
-        "Warcraft III"
+        "Warcraft III",
+        "Just Chatting"
       ],
       "avg_viewers": 2154,
       "peak_viewers": 6001,
@@ -29739,8 +29743,8 @@
       "duration_seconds": 20700,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Riders Republic"
+        "Riders Republic",
+        "Just Chatting"
       ],
       "avg_viewers": 1459,
       "peak_viewers": 1861,
@@ -29778,11 +29782,11 @@
       "duration_seconds": 24060,
       "title": null,
       "games": [
+        "Hades",
         "Just Chatting",
         "PowerWash Simulator",
         "Lawn Mowing Simulator",
-        "Farming Simulator 19",
-        "Hades"
+        "Farming Simulator 19"
       ],
       "avg_viewers": 1781,
       "peak_viewers": 2302,
@@ -30949,8 +30953,8 @@
       "duration_seconds": 21960,
       "title": null,
       "games": [
-        "Just Chatting",
-        "RimWorld"
+        "RimWorld",
+        "Just Chatting"
       ],
       "avg_viewers": 2355,
       "peak_viewers": 3025,
@@ -31509,8 +31513,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Zenith: The Last City",
-        "Blade &amp; Sorcery"
+        "Blade &amp; Sorcery",
+        "Zenith: The Last City"
       ],
       "avg_viewers": 2333,
       "peak_viewers": 7192,
@@ -32835,10 +32839,10 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Ultimate Epic Battle Simulator 2",
         "Planet Crafter",
         "Little Nightmares II",
-        "The Quarry"
+        "The Quarry",
+        "Ultimate Epic Battle Simulator 2"
       ],
       "avg_viewers": 2291,
       "peak_viewers": 3494,
@@ -32939,9 +32943,9 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Cafe Owner Simulator",
         "Planet Crafter",
-        "DayZ"
+        "DayZ",
+        "Cafe Owner Simulator"
       ],
       "avg_viewers": 2533,
       "peak_viewers": 3903,
@@ -34905,8 +34909,8 @@
       "duration_seconds": 28020,
       "title": null,
       "games": [
-        "Fallout: New Vegas",
-        "Just Chatting"
+        "Just Chatting",
+        "Fallout: New Vegas"
       ],
       "avg_viewers": 3466,
       "peak_viewers": 8939,
@@ -35553,8 +35557,8 @@
       "duration_seconds": 22740,
       "title": null,
       "games": [
-        "The Elder Scrolls V: Skyrim - Special Edition",
-        "Just Chatting"
+        "Just Chatting",
+        "The Elder Scrolls V: Skyrim - Special Edition"
       ],
       "avg_viewers": 1983,
       "peak_viewers": 2437,
@@ -35817,8 +35821,8 @@
       "duration_seconds": 53280,
       "title": null,
       "games": [
-        "Valheim",
-        "Just Chatting"
+        "Just Chatting",
+        "Valheim"
       ],
       "avg_viewers": 2712,
       "peak_viewers": 4222,
@@ -38184,8 +38188,8 @@
       "duration_seconds": 43140,
       "title": null,
       "games": [
-        "Land of the Vikings",
-        "Just Chatting"
+        "Just Chatting",
+        "Land of the Vikings"
       ],
       "avg_viewers": 2403,
       "peak_viewers": 3553,
@@ -38664,8 +38668,8 @@
       "duration_seconds": 17820,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 3945,
       "peak_viewers": 5093,
@@ -42832,8 +42836,8 @@
       "duration_seconds": 43560,
       "title": null,
       "games": [
-        "Just Chatting",
-        "TCG Card Shop Simulator"
+        "TCG Card Shop Simulator",
+        "Just Chatting"
       ],
       "avg_viewers": 3118,
       "peak_viewers": 5231,
@@ -44751,9 +44755,9 @@
       "duration_seconds": 40800,
       "title": null,
       "games": [
+        "Kingdom Come: Deliverance II",
         "Just Chatting",
-        "A Game About Digging A Hole",
-        "Kingdom Come: Deliverance II"
+        "A Game About Digging A Hole"
       ],
       "avg_viewers": 2613,
       "peak_viewers": 3532,
@@ -46988,8 +46992,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "GUG",
-        "PEAK"
+        "PEAK",
+        "GUG"
       ],
       "avg_viewers": 3107,
       "peak_viewers": 4427,
@@ -47403,9 +47407,9 @@
       "duration_seconds": 19380,
       "title": null,
       "games": [
-        "Ale &amp; Tale Tavern",
         "Just Chatting",
-        "Waterpark Simulator"
+        "Waterpark Simulator",
+        "Ale &amp; Tale Tavern"
       ],
       "avg_viewers": 3337,
       "peak_viewers": 4016,
@@ -48385,8 +48389,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Ultimate Theater Simulator",
-        "Mount &amp; Blade II: Bannerlord"
+        "Mount &amp; Blade II: Bannerlord",
+        "Ultimate Theater Simulator"
       ],
       "avg_viewers": 3256,
       "peak_viewers": 4810,
@@ -48443,8 +48447,8 @@
       "duration_seconds": 26940,
       "title": null,
       "games": [
-        "Just Chatting",
-        "ARC Raiders"
+        "ARC Raiders",
+        "Just Chatting"
       ],
       "avg_viewers": 3396,
       "peak_viewers": 4457,
@@ -49444,8 +49448,8 @@
       "duration_seconds": 26160,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Just Catting"
+        "Just Catting",
+        "Just Chatting"
       ],
       "avg_viewers": 3052,
       "peak_viewers": 4188,
@@ -50284,8 +50288,8 @@
       "duration_seconds": 46320,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Subnautica"
+        "Subnautica",
+        "Just Chatting"
       ],
       "avg_viewers": 3256,
       "peak_viewers": 4635,
@@ -50325,8 +50329,8 @@
       "duration_seconds": 19080,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Subnautica 2"
+        "Subnautica 2",
+        "Just Chatting"
       ],
       "avg_viewers": 2547,
       "peak_viewers": 3841,
@@ -51488,9 +51492,9 @@
       "duration_seconds": 21540,
       "title": null,
       "games": [
+        "ELDEN RING",
         "Manor Lords",
-        "Just Chatting",
-        "ELDEN RING"
+        "Just Chatting"
       ],
       "avg_viewers": 1870,
       "peak_viewers": 2169,
@@ -51611,8 +51615,8 @@
       "duration_seconds": 24360,
       "title": null,
       "games": [
-        "Project Zomboid",
-        "Just Chatting"
+        "Just Chatting",
+        "Project Zomboid"
       ],
       "avg_viewers": 1443,
       "peak_viewers": 1549,
@@ -51631,8 +51635,8 @@
       "duration_seconds": 20280,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Worming from Home"
+        "Worming from Home",
+        "Just Chatting"
       ],
       "avg_viewers": 1352,
       "peak_viewers": 1554,
@@ -51831,8 +51835,8 @@
       "duration_seconds": 36900,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1995,
       "peak_viewers": 2180,
@@ -51871,8 +51875,8 @@
       "duration_seconds": 24120,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1926,
       "peak_viewers": 2165,
@@ -51891,8 +51895,8 @@
       "duration_seconds": 28500,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1669,
       "peak_viewers": 2172,
@@ -52148,8 +52152,8 @@
       "duration_seconds": 40020,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1877,
       "peak_viewers": 2085,
@@ -52226,8 +52230,8 @@
       "duration_seconds": 26940,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1887,
       "peak_viewers": 2082,
@@ -52382,8 +52386,8 @@
       "duration_seconds": 26160,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1876,
       "peak_viewers": 2074,
@@ -52902,32 +52906,12 @@
     {
       "source": "twitchmetrics_vod",
       "precision": "exact_vod_time",
-      "id": "2886535977",
-      "started_at": "2026-09-28T18:19:47Z",
-      "duration_label": "11:12:20",
-      "duration_seconds": 40340,
-      "title": "Uchiha Jones - Joe Caine - CASINO PREP - NoPixel V",
-      "views": 776779
-    },
-    {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
-      "id": "2887385539",
-      "started_at": "2026-09-29T18:22:48Z",
-      "duration_label": "06:07:50",
-      "duration_seconds": 22070,
-      "title": "UCHIHA JONES - \"NORMAL GUY\" - NOPIXEL V",
-      "views": 355422
-    },
-    {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
       "id": "2888214989",
       "started_at": "2026-09-30T17:43:03Z",
       "duration_label": "11:06:40",
       "duration_seconds": 40000,
       "title": "UCHIHA JONES - ART GALLERY SPECIALIST REALITOR - NOPIXEL V - \ud83d\ude2d LAST DAY OF SEPTEMBER \ud83d\ude2d",
-      "views": 418205
+      "views": 418213
     },
     {
       "source": "twitchmetrics_vod",
@@ -52937,7 +52921,7 @@
       "duration_label": "05:25:40",
       "duration_seconds": 19540,
       "title": "Joe Caine - CASINO OPENING EVE - NoPixel V (views still capped at 2k)",
-      "views": 138493
+      "views": 138498
     },
     {
       "source": "twitchmetrics_vod",
@@ -52947,7 +52931,7 @@
       "duration_label": "02:41:40",
       "duration_seconds": 9700,
       "title": "JOE CAINE | CASINO TIME LATE NIGHT | NoPixel V",
-      "views": 334480
+      "views": 334488
     },
     {
       "source": "twitchmetrics_vod",
@@ -52957,7 +52941,7 @@
       "duration_label": "05:29:30",
       "duration_seconds": 19770,
       "title": "Uchiha Jones - Nopixel V",
-      "views": 166962
+      "views": 166982
     },
     {
       "source": "twitchmetrics_vod",
@@ -52967,7 +52951,7 @@
       "duration_label": "06:13:40",
       "duration_seconds": 22420,
       "title": "Uchiha Jones - RP IS FOR NERDS DONT DO IT - NoPixel",
-      "views": 168735
+      "views": 168742
     },
     {
       "source": "twitchmetrics_vod",
@@ -52977,7 +52961,7 @@
       "duration_label": "11:16:10",
       "duration_seconds": 40570,
       "title": "Joe Caine - NoPixel (UCHIHA LATER?)",
-      "views": 310961
+      "views": 310963
     },
     {
       "source": "twitchmetrics_vod",
@@ -52987,7 +52971,7 @@
       "duration_label": "04:04:52",
       "duration_seconds": 14692,
       "title": "CASINO OPEN JOE CAINE ANEURYSM TIME | NoPixel V",
-      "views": 90748
+      "views": 90753
     },
     {
       "source": "twitchmetrics_vod",
@@ -52997,7 +52981,7 @@
       "duration_label": "03:43:50",
       "duration_seconds": 13430,
       "title": "CASINO OPEN JOE CAINE ANEURYSM TIME | NoPixel V",
-      "views": 109899
+      "views": 109905
     },
     {
       "source": "twitchmetrics_vod",
@@ -53007,7 +52991,7 @@
       "duration_label": "03:54:20",
       "duration_seconds": 14060,
       "title": "Uchiha Jones | Late Night NoPixel V",
-      "views": 105988
+      "views": 105994
     },
     {
       "source": "twitchmetrics_vod",
@@ -53017,7 +53001,7 @@
       "duration_label": "07:38:20",
       "duration_seconds": 27500,
       "title": "UCHIHA \u201cPHOENIX\u201d JONES - ART ASYLUM DAY - NOPIXEL V - NEW UCHIHA YT VID !youtube",
-      "views": 191731
+      "views": 191733
     },
     {
       "source": "twitchmetrics_vod",
@@ -53027,7 +53011,7 @@
       "duration_label": "07:23:00",
       "duration_seconds": 26580,
       "title": "Uchiha \"PHOENIX\" Jones | NoPixel V | BIG DILLYDALLY BIGGER SHALLY | !Youtube !Phoenix",
-      "views": 161304
+      "views": 161305
     },
     {
       "source": "twitchmetrics_vod",
@@ -53037,7 +53021,7 @@
       "duration_label": "08:53:40",
       "duration_seconds": 32020,
       "title": "UCHI \"PHOENIX\" JONES - *NEW ARC* DETECTIVE RETURNS? - NoPixelV - !yt for latest uchi vids!",
-      "views": 172479
+      "views": 172488
     },
     {
       "source": "twitchmetrics_vod",
@@ -53047,7 +53031,7 @@
       "duration_label": "04:03:20",
       "duration_seconds": 14600,
       "title": "UCHIHA \"PHOENIX\" JONES - THE TEMPERATURE IS GOING UP BIG SERIOUS RP DAY - NoPixel V - !Youtube",
-      "views": 99319
+      "views": 99327
     },
     {
       "source": "twitchmetrics_vod",
@@ -53057,7 +53041,7 @@
       "duration_label": "06:32:40",
       "duration_seconds": 23560,
       "title": "Uchiha \"Phoenix\" Jones - Where there's Egg there's Fire - NoPixel V - !YouTube",
-      "views": 121291
+      "views": 121296
     },
     {
       "source": "twitchmetrics_vod",
@@ -53067,7 +53051,7 @@
       "duration_label": "06:03:30",
       "duration_seconds": 21810,
       "title": "Uchiha \"Phoenix\" Jones | Art & The +1's | NoPixel V",
-      "views": 95041
+      "views": 95044
     },
     {
       "source": "twitchmetrics_vod",
@@ -53077,7 +53061,7 @@
       "duration_label": "10:20:10",
       "duration_seconds": 37210,
       "title": "UCHIHA \"PHOENIX\" JONES - BUSINESS WEEK - NOPIXEL V",
-      "views": 243650
+      "views": 243651
     },
     {
       "source": "twitchmetrics_stream_log",
@@ -53087,7 +53071,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 29880,
       "title": "UCHIHA JONES - ART & NEWS (NEVER CRIME) - NOPIXEL V",
-      "views": 176181,
+      "views": 176183,
       "avg_viewers": 1932,
       "peak_viewers": 2082
     },
@@ -53099,7 +53083,7 @@
       "duration_label": "7 hours",
       "duration_seconds": 26570,
       "title": "UCHIHA \"PHOENIX\" JONES - CRIME PAYS - NOPIXEL V",
-      "views": 163546,
+      "views": 163551,
       "avg_viewers": 1861,
       "peak_viewers": 2063
     },
@@ -53111,7 +53095,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 30030,
       "title": "Uchiha Jones - TOO MUCH TO DO - NoPixel V",
-      "views": 186212,
+      "views": 186222,
       "avg_viewers": 1976,
       "peak_viewers": 2071
     },
@@ -53135,7 +53119,7 @@
       "duration_label": "4 hours",
       "duration_seconds": 15330,
       "title": "UCHIHA JONES - NO DISTRACTIONS VERY BUSY - NOPIXEL V",
-      "views": 105379,
+      "views": 105385,
       "avg_viewers": 1850,
       "peak_viewers": 2046
     },
@@ -53147,7 +53131,7 @@
       "duration_label": "5 hours",
       "duration_seconds": 19090,
       "title": "LIMP BIZKIT RP | NOPIXEL V",
-      "views": 175152,
+      "views": 175157,
       "avg_viewers": 1935,
       "peak_viewers": 2073
     },
@@ -53159,7 +53143,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 30380,
       "title": "Uchiha Jones - NO MANIA - NoPixel V",
-      "views": 238797,
+      "views": 238800,
       "avg_viewers": 1972,
       "peak_viewers": 2748
     },
@@ -53171,7 +53155,7 @@
       "duration_label": "6 hours",
       "duration_seconds": 20380,
       "title": "uchiha jones \ud83c\udf83 spookiha \ud83c\udf83 nopixel v",
-      "views": 153630,
+      "views": 153633,
       "avg_viewers": 1885,
       "peak_viewers": 2049
     },
@@ -53183,7 +53167,7 @@
       "duration_label": "9 hours",
       "duration_seconds": 31610,
       "title": "New Hair, Same great taste. NO-LIFE NOVEMBER HERE WE COME.",
-      "views": 214941,
+      "views": 214949,
       "avg_viewers": 1949,
       "peak_viewers": 2080
     },
@@ -53195,7 +53179,7 @@
       "duration_label": "4 hours",
       "duration_seconds": 15560,
       "title": "dilly dally shilly shally - remaining calm no matter what today",
-      "views": 148872,
+      "views": 148873,
       "avg_viewers": 1914,
       "peak_viewers": 2062
     },
@@ -53207,7 +53191,7 @@
       "duration_label": "7 hours",
       "duration_seconds": 23750,
       "title": "IM MAKING A HUGE MISTAKE TODAY - ONE LIFE ONE CUNGUS - WORLD OF WARCRAFT FOREVER - NEVER RUN FROM A HUNTER - MY FUTURE IS UNCERTAIN",
-      "views": 246442,
+      "views": 246444,
       "avg_viewers": 1961,
       "peak_viewers": 2076
     },
@@ -53219,7 +53203,7 @@
       "duration_label": "5 hours",
       "duration_seconds": 19890,
       "title": "I can't believe cyr is playing \"HARDCORE\" on a PVP server with NO experience. NO WAY this guy will last until !lvl30",
-      "views": 128219,
+      "views": 128221,
       "avg_viewers": 1889,
       "peak_viewers": 2071
     },
@@ -53231,7 +53215,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 27120,
       "title": "OCARINA OF TIME REMAKE 1ST TIME - GOOG GAME - GOOG MUSIC - MILLENIALS AND GEN X ONLY ALLOWED - MILLENIAL NUANCED HUMOR ONLY",
-      "views": 186269,
+      "views": 186274,
       "avg_viewers": 1910,
       "peak_viewers": 2075
     },
@@ -53243,7 +53227,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 29210,
       "title": "OCARINA OF TIME, FINALLY A BIG BOY, DOING BIG BOY TEMPLES. HOW MANY CAN WE BEAT TODAY? MILLENIAL SAFE SPACE",
-      "views": 216664,
+      "views": 216678,
       "avg_viewers": 1942,
       "peak_viewers": 2075
     },
@@ -53255,7 +53239,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 29040,
       "title": "millenials, grab your doggo because we are DOING A THING *ADULTING* - TODAY WE BEAT OCARINA OF TIME REMAKE \ud83d\udcbc BIG DAY, CAN'T WAIT TO SAY \ud83d\udcbc",
-      "views": 185999,
+      "views": 186011,
       "avg_viewers": 1929,
       "peak_viewers": 2075
     },
@@ -53267,7 +53251,7 @@
       "duration_label": "06:44:20",
       "duration_seconds": 24260,
       "title": "36 YEAR OLD ADOPTED OHIO BUSINESS MAN FINALLY BEATS OCARINA OF TIME, ONLY TO PLAY BREATH OF THE WILD FOR THE 1ST TIME EVER",
-      "views": 148706
+      "views": 148719
     },
     {
       "source": "twitchmetrics_vod",
@@ -53277,7 +53261,7 @@
       "duration_label": "06:45:00",
       "duration_seconds": 24300,
       "title": "\ud83d\udea8 HYRULE DECLARES STATE OF EMERGENCY AFTER LEARNING ITS SAVIOR IS A 36 YEAR OLD TWITCH STREAMER THAT CAN'T NAVIGATE A SHEIKAH SLATE \ud83d\udea8",
-      "views": 162311
+      "views": 162318
     },
     {
       "source": "twitchmetrics_vod",
@@ -53287,7 +53271,7 @@
       "duration_label": "10:37:30",
       "duration_seconds": 38250,
       "title": "\ud83d\udea8 NINTENDO STOCK PLUNGES AS 36-YEAR-OLD MAN DISCOVERS BREATH OF THE WILD SWORDS BREAK WHEN USED AS SWORDS \ud83d\udea8 FIRST PLAY THROUGH \ud83d\udea8",
-      "views": 248080
+      "views": 248102
     },
     {
       "source": "twitchmetrics_vod",
@@ -53297,7 +53281,7 @@
       "duration_label": "05:50:20",
       "duration_seconds": 21020,
       "title": "36 YEAR OLD UNVEILS AMBITIOUS FIVE-YEAR PLAN TO REACH BREATH OF THE WILD'S MAIN STORY - MAN DESCRIBES GAME AS 'A BIT BIGGER THAN EXPECTED'",
-      "views": 133971
+      "views": 133984
     },
     {
       "source": "twitchmetrics_vod",
@@ -53307,7 +53291,7 @@
       "duration_label": "07:16:50",
       "duration_seconds": 26210,
       "title": "NINTENDO BRACES FOR NEGATIVE BREATH OF THE WILD REVIEW IF 36-YEAR-OLD MAN'S CHILDHOOD \"KOKIRI\" FOREST HAS CHANGED",
-      "views": 167386
+      "views": 167398
     },
     {
       "source": "twitchmetrics_vod",
@@ -53317,7 +53301,7 @@
       "duration_label": "07:53:40",
       "duration_seconds": 28420,
       "title": "36 YEAR OLD FAILS PHYSICAL EXAM FOR MASTER SWORD, IMMEDIATELY DECLARES WAR ON GANON , ATTEMPTS 'DIPLOMACY' ON 2 REMAINING DIVINE BEASTS",
-      "views": 216030
+      "views": 216054
     },
     {
       "source": "twitchmetrics_vod",
@@ -53327,7 +53311,7 @@
       "duration_label": "06:38:50",
       "duration_seconds": 23930,
       "title": "GTA 6 CITY WIDE INSPECTION BEGINS TOMORROW, FINDING EASTER EGGS AND ALL ; ZELDA TOLD 100 YEARS WAS MORE THAN ENOUGH TIME , PRINCESS IN TEARS",
-      "views": 175269
+      "views": 175296
     },
     {
       "source": "twitchmetrics_vod",
@@ -53337,7 +53321,7 @@
       "duration_label": "14:21:30",
       "duration_seconds": 51690,
       "title": "GTA VI SPOILER FREE: MAN SUSPENDS ALL STORY MISSIONS TO INVESTIGATE WHETHER NPCS HAVE JOBS , EVALUATING PARKING LOTS FOR FUTURE ROLEPLAY",
-      "views": 421115
+      "views": 421291
     },
     {
       "source": "twitchmetrics_vod",
@@ -53347,7 +53331,7 @@
       "duration_label": "12:20:00",
       "duration_seconds": 44400,
       "title": "GTA VI SPOILER FREE: AFTER 14 HOURS OF ANTAGONIZING NPCS, \"AUDITOR\" CONCLUDES VICE CITY HAS AN AGGRESSION PROBLEM , PROCEEDS TO STEAL PLANES",
-      "views": 382800
+      "views": 382877
     },
     {
       "source": "twitchmetrics_vod",
@@ -53357,7 +53341,7 @@
       "duration_label": "13:22:10",
       "duration_seconds": 48130,
       "title": "GTA VI \u201cAUDITOR\u201d RETURNS WITH BANK ACCOUNT UNLOCKED, PROMISES TO DETERMINE EXACT NUMBER OF CARS THAT CAN EXPLODE AT ONCE, SECRET MISSIONS",
-      "views": 365376
+      "views": 365494
     },
     {
       "source": "twitchmetrics_vod",
@@ -53367,7 +53351,7 @@
       "duration_label": "11:00:30",
       "duration_seconds": 39630,
       "title": "GTA VI VICE CITY LANDLORDS ADVISED TO EXPECT 36-YEAR-OLD MAN TESTING EVERY DOOR POSSIBLE FOR 'RESEARCH' - DOOR TO DOOR AUDITS BEGIN",
-      "views": 317494
+      "views": 317629
     },
     {
       "source": "twitchmetrics_vod",
@@ -53377,7 +53361,7 @@
       "duration_label": "04:00:10",
       "duration_seconds": 14410,
       "title": "GTA VI SPOILER FREE: VICE CITY RESIDENTS REQUEST END TO INSPECTIONS; AUDITOR REQUESTS ADDRESSES OF THOSE RESIDENTS. FINAL DAY OF AUDITS",
-      "views": 90537
+      "views": 91719
     }
   ],
   "archive_grouped_dates": [
@@ -63148,7 +63132,7 @@
       "precision": "stream_date_only",
       "date": "2026-09-22",
       "segment_count": 1,
-      "duration_seconds_sum": 22041,
+      "duration_seconds_sum": 22040,
       "primary_title": "Cyr plays GTA NoPixel V Roleplay #012 - [09/22/2026]",
       "titles": [
         "Cyr plays GTA NoPixel V Roleplay #012 - [09/22/2026]"
