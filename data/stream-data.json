@@ -1,19 +1,21 @@
 {
-  "generated_at": "2026-11-30T23:32:38Z",
-  "data_through": "2026-11-25T17:33:52Z",
-  "degraded_sources": [],
+  "generated_at": "2026-12-01T14:34:48Z",
+  "data_through": "2026-12-01T01:31:35Z",
+  "degraded_sources": [
+    "twitch_vod_games: GQL errors: [{'message': 'service error', 'path': ['user', 'videos']}]"
+  ],
   "sources": {
-    "sullygnome_stream_table": 2547,
+    "sullygnome_stream_table": 2548,
     "twitchmetrics_stream_logs": 15,
     "twitchmetrics_vods": 43,
-    "exact_merged_rows": 43,
-    "youtube_archive_segments": 1158,
-    "youtube_archive_grouped_dates": 624
+    "exact_merged_rows": 44,
+    "youtube_archive_segments": 1143,
+    "youtube_archive_grouped_dates": 626
   },
   "stats": {
     "sully_gap_hours": {
-      "count": 2546,
-      "mean": 27.83,
+      "count": 2547,
+      "mean": 27.86,
       "median": 17.85,
       "max": 1197.0,
       "bins": {
@@ -22,33 +24,34 @@
         "1-2d": 431,
         "2-3d": 178,
         "3-5d": 105,
-        "5-7d": 15,
+        "5-7d": 16,
         "7+d": 16
       }
     },
     "exact_gap_hours": {
-      "count": 42,
-      "mean": 32.0,
-      "median": 24.48,
-      "max": 118.19
+      "count": 43,
+      "mean": 34.23,
+      "median": 24.67,
+      "max": 127.96
     },
     "archive_gap_days": {
-      "count": 623,
-      "mean": 2.67,
+      "count": 625,
+      "mean": 2.66,
       "median": 1,
-      "max": 122,
+      "max": 81,
       "bins": {
-        "1": 339,
-        "2": 116,
+        "1": 342,
+        "2": 115,
         "3": 61,
         "4-5": 60,
-        "6-7": 21,
+        "6-7": 19,
         "8-14": 15,
-        "15+": 11
+        "15+": 13
       }
     },
     "archive_monthly_counts": {
       "2022-03": 1,
+      "2022-04": 14,
       "2022-07": 7,
       "2022-08": 2,
       "2022-09": 8,
@@ -89,7 +92,7 @@
       "2025-09": 19,
       "2025-10": 16,
       "2025-11": 16,
-      "2025-12": 14,
+      "2025-12": 2,
       "2026-01": 16,
       "2026-02": 17,
       "2026-03": 7,
@@ -217,7 +220,8 @@
       "2026-08": 19,
       "2026-09": 27,
       "2026-10": 23,
-      "2026-11": 19
+      "2026-11": 19,
+      "2026-12": 1
     },
     "sully_yearly_counts": {
       "2017": 146,
@@ -229,12 +233,12 @@
       "2023": 235,
       "2024": 238,
       "2025": 233,
-      "2026": 211
+      "2026": 212
     },
     "dow_hour": {
       "dow": {
         "Mon": 458,
-        "Tue": 416,
+        "Tue": 417,
         "Wed": 450,
         "Thu": 400,
         "Fri": 364,
@@ -243,7 +247,7 @@
       },
       "hour_utc": {
         "0": 194,
-        "1": 117,
+        "1": 118,
         "2": 121,
         "3": 121,
         "4": 76,
@@ -268,7 +272,7 @@
         "23": 249
       },
       "dow_ct": {
-        "Mon": 448,
+        "Mon": 449,
         "Tue": 434,
         "Wed": 420,
         "Thu": 408,
@@ -296,7 +300,7 @@
         "16": 337,
         "17": 274,
         "18": 213,
-        "19": 168,
+        "19": 169,
         "20": 101,
         "21": 142,
         "22": 89,
@@ -307,57 +311,57 @@
       "Mon": {
         "n": 79,
         "start_p10": 6.42,
-        "start_p25": 7.78,
-        "start_p50": 10.12,
-        "start_p75": 12.24,
+        "start_p25": 7.86,
+        "start_p50": 10.14,
+        "start_p75": 12.41,
         "end_p50": 17.5,
         "end_p90": 20.52,
-        "dur_p25": 5.03,
-        "dur_p50": 6.23,
-        "dur_p75": 7.93,
+        "dur_p25": 4.92,
+        "dur_p50": 6.22,
+        "dur_p75": 7.9,
         "active_rate": 0.74,
         "window_days": 730
       },
       "Tue": {
-        "n": 87,
-        "start_p10": 6.04,
-        "start_p25": 7.05,
-        "start_p50": 9.44,
-        "start_p75": 13.29,
+        "n": 86,
+        "start_p10": 6.03,
+        "start_p25": 7.03,
+        "start_p50": 9.43,
+        "start_p75": 13.32,
         "end_p50": 16.76,
-        "end_p90": 19.56,
+        "end_p90": 19.64,
         "dur_p25": 4.24,
-        "dur_p50": 5.67,
-        "dur_p75": 7.4,
-        "active_rate": 0.798,
+        "dur_p50": 5.62,
+        "dur_p75": 7.26,
+        "active_rate": 0.788,
         "window_days": 730
       },
       "Wed": {
-        "n": 81,
-        "start_p10": 5.56,
-        "start_p25": 6.84,
+        "n": 80,
+        "start_p10": 5.93,
+        "start_p25": 6.89,
         "start_p50": 8.64,
-        "start_p75": 11.32,
-        "end_p50": 15.27,
-        "end_p90": 19.01,
-        "dur_p25": 4.37,
-        "dur_p50": 5.67,
-        "dur_p75": 6.87,
-        "active_rate": 0.769,
+        "start_p75": 11.37,
+        "end_p50": 15.51,
+        "end_p90": 19.04,
+        "dur_p25": 4.35,
+        "dur_p50": 5.66,
+        "dur_p75": 6.74,
+        "active_rate": 0.76,
         "window_days": 730
       },
       "Thu": {
-        "n": 77,
-        "start_p10": 6.43,
-        "start_p25": 7.75,
-        "start_p50": 10.38,
-        "start_p75": 12.88,
-        "end_p50": 17.26,
-        "end_p90": 20.81,
-        "dur_p25": 4.52,
-        "dur_p50": 5.92,
+        "n": 76,
+        "start_p10": 6.49,
+        "start_p25": 8.11,
+        "start_p50": 10.4,
+        "start_p75": 12.93,
+        "end_p50": 17.51,
+        "end_p90": 20.89,
+        "dur_p25": 4.53,
+        "dur_p50": 5.96,
         "dur_p75": 7.92,
-        "active_rate": 0.731,
+        "active_rate": 0.721,
         "window_days": 730
       },
       "Fri": {
@@ -423,71 +427,71 @@
       ],
       [
         12,
-        19.44
+        19.43
       ],
       [
         15,
-        33.62
+        33.61
       ],
       [
         18,
-        50.98
+        50.96
       ],
       [
         21,
-        64.22
+        64.19
       ],
       [
         24,
-        70.78
+        70.75
       ],
       [
         30,
-        74.59
+        74.56
       ],
       [
         36,
-        76.55
+        76.52
       ],
       [
         42,
-        82.01
+        81.98
       ],
       [
         48,
-        87.71
+        87.67
       ],
       [
         54,
-        89.12
+        89.09
       ],
       [
         60,
-        89.79
+        89.75
       ],
       [
         66,
-        92.14
+        92.11
       ],
       [
         72,
-        94.66
+        94.62
       ],
       [
         84,
-        95.56
+        95.52
       ],
       [
         96,
-        97.45
+        97.41
       ],
       [
         108,
-        98.19
+        98.15
       ],
       [
         120,
-        98.78
+        98.74
       ],
       [
         132,
@@ -524,14 +528,9 @@
     ],
     "recent_gaps": [
       {
-        "gap_h": 17.1,
-        "started_at": "2026-10-28T19:51:13Z",
-        "game": "Just Chatting"
-      },
-      {
         "gap_h": 112.5,
         "started_at": "2026-11-02T18:02:24Z",
-        "game": "Moon Sweepers"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 19.1,
@@ -541,12 +540,12 @@
       {
         "gap_h": 19.4,
         "started_at": "2026-11-04T21:21:04Z",
-        "game": "World of Warcraft"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 14.9,
         "started_at": "2026-11-05T18:38:07Z",
-        "game": "World of Warcraft"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 21.9,
@@ -622,22 +621,14 @@
         "gap_h": 10.6,
         "started_at": "2026-11-25T17:33:52Z",
         "game": "Just Chatting"
+      },
+      {
+        "gap_h": 124.0,
+        "started_at": "2026-12-01T01:31:35Z",
+        "game": "Just Chatting"
       }
     ],
     "recent_streams": [
-      {
-        "started_at": "2026-10-24T20:12:42Z",
-        "ended_at_iso": "2026-10-24T23:30:00+00:00",
-        "games": [
-          "Grand Theft Auto V"
-        ],
-        "duration_h": 3.3,
-        "duration_label": "198 minutes",
-        "avg_viewers": 1722,
-        "peak_viewers": 2070,
-        "followers_gained": 14,
-        "followers_gained_source": null
-      },
       {
         "started_at": "2026-10-26T17:14:17Z",
         "ended_at_iso": "2026-10-26T21:30:00+00:00",
@@ -700,11 +691,11 @@
         "started_at": "2026-11-02T18:02:24Z",
         "ended_at_iso": "2026-11-03T02:45:00+00:00",
         "games": [
-          "Moon Sweepers",
-          "Nivalis Nights",
           "Just Chatting",
           "Grand Theft Auto V",
-          "Crack"
+          "Crack",
+          "Moon Sweepers",
+          "Nivalis Nights"
         ],
         "duration_h": 8.7,
         "duration_label": "523 minutes",
@@ -731,8 +722,8 @@
         "started_at": "2026-11-04T21:21:04Z",
         "ended_at_iso": "2026-11-05T03:45:00+00:00",
         "games": [
-          "World of Warcraft",
-          "Just Chatting"
+          "Just Chatting",
+          "World of Warcraft"
         ],
         "duration_h": 6.4,
         "duration_label": "384 minutes",
@@ -745,8 +736,8 @@
         "started_at": "2026-11-05T18:38:07Z",
         "ended_at_iso": "2026-11-06T00:00:00+00:00",
         "games": [
-          "World of Warcraft",
-          "Just Chatting"
+          "Just Chatting",
+          "World of Warcraft"
         ],
         "duration_h": 5.4,
         "duration_label": "322 minutes",
@@ -760,8 +751,8 @@
         "ended_at_iso": "2026-11-07T05:15:00+00:00",
         "games": [
           "The Legend of Zelda: Ocarina of Time",
-          "Just Chatting",
-          "The Legend of Zelda: Ocarina of Time"
+          "The Legend of Zelda: Ocarina of Time",
+          "Just Chatting"
         ],
         "duration_h": 7.3,
         "duration_label": "440 minutes",
@@ -966,20 +957,36 @@
         "peak_viewers": 2070,
         "followers_gained": -17,
         "followers_gained_source": null
+      },
+      {
+        "started_at": "2026-12-01T01:31:35Z",
+        "ended_at_iso": "2026-12-01T05:45:00+00:00",
+        "games": [
+          "Just Chatting",
+          "The Legend of Zelda: Tears of the Kingdom",
+          "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition"
+        ],
+        "duration_h": 4.2,
+        "duration_label": "254 minutes",
+        "avg_viewers": 1870,
+        "peak_viewers": 2090,
+        "followers_gained": -16,
+        "followers_gained_source": null
       }
     ],
     "last_stream": {
-      "started_at": "2026-11-25T17:33:52Z",
-      "ended_at_iso": "2026-11-25T21:30:00+00:00",
+      "started_at": "2026-12-01T01:31:35Z",
+      "ended_at_iso": "2026-12-01T05:45:00+00:00",
       "games": [
         "Just Chatting",
-        "Grand Theft Auto VI"
+        "The Legend of Zelda: Tears of the Kingdom",
+        "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition"
       ],
-      "duration_label": "237 minutes"
+      "duration_label": "254 minutes"
     },
     "semantic_analysis": {
       "title_analysis": {
-        "sample_size": 623,
+        "sample_size": 625,
         "features": {
           "challenge": {
             "count": 19,
@@ -988,72 +995,72 @@
             "p90_gap_days": 4.2
           },
           "collab": {
-            "count": 200,
-            "share": 32.1,
-            "median_gap_days": 2.0,
-            "p90_gap_days": 5.0
-          },
-          "event_drops": {
-            "count": 9,
-            "share": 1.4,
-            "median_gap_days": 1,
-            "p90_gap_days": 2.2
-          },
-          "food_cooking": {
-            "count": 100,
-            "share": 16.1,
-            "median_gap_days": 1.0,
-            "p90_gap_days": 5.0
-          },
-          "gameplay_arc": {
-            "count": 368,
-            "share": 59.1,
-            "median_gap_days": 1.0,
-            "p90_gap_days": 4.0
-          },
-          "recovery_risk": {
-            "count": 38,
-            "share": 6.1,
-            "median_gap_days": 2.0,
-            "p90_gap_days": 5.0
-          },
-          "return_marker": {
-            "count": 22,
-            "share": 3.5,
-            "median_gap_days": 1.0,
-            "p90_gap_days": 4.9
-          },
-          "travel_irl": {
-            "count": 49,
-            "share": 7.9,
+            "count": 199,
+            "share": 31.8,
             "median_gap_days": 2,
             "p90_gap_days": 5.0
           },
+          "event_drops": {
+            "count": 7,
+            "share": 1.1,
+            "median_gap_days": 1,
+            "p90_gap_days": 1.8
+          },
+          "food_cooking": {
+            "count": 95,
+            "share": 15.2,
+            "median_gap_days": 1,
+            "p90_gap_days": 4.6
+          },
+          "gameplay_arc": {
+            "count": 363,
+            "share": 58.1,
+            "median_gap_days": 1,
+            "p90_gap_days": 4.0
+          },
+          "recovery_risk": {
+            "count": 37,
+            "share": 5.9,
+            "median_gap_days": 2,
+            "p90_gap_days": 5.0
+          },
+          "return_marker": {
+            "count": 19,
+            "share": 3.0,
+            "median_gap_days": 1,
+            "p90_gap_days": 5.0
+          },
+          "travel_irl": {
+            "count": 62,
+            "share": 9.9,
+            "median_gap_days": 2.0,
+            "p90_gap_days": 4.9
+          },
           "unclassified": {
-            "count": 100,
-            "share": 16.1,
-            "median_gap_days": 1.0,
+            "count": 99,
+            "share": 15.8,
+            "median_gap_days": 1,
             "p90_gap_days": 5.0
           }
         },
         "sentiment": {
           "negative": {
-            "count": 34,
-            "share": 5.5,
+            "count": 32,
+            "share": 5.1,
             "median_gap_days": 1.0,
             "p90_gap_days": 4.0
           },
           "neutral": {
-            "count": 583,
-            "share": 93.6,
-            "median_gap_days": 1,
+            "count": 588,
+            "share": 94.1,
+            "median_gap_days": 1.0,
             "p90_gap_days": 5.0
           },
           "positive": {
-            "count": 6,
-            "share": 1.0,
-            "median_gap_days": 1.0,
-            "p90_gap_days": 3.0
+            "count": 5,
+            "share": 0.8,
+            "median_gap_days": 1,
+            "p90_gap_days": 3.2
           }
         },
         "intensity": {
@@ -1064,14 +1071,14 @@
             "p90_gap_days": 2.0
           },
           "low": {
-            "count": 219,
-            "share": 35.2,
-            "median_gap_days": 2,
+            "count": 215,
+            "share": 34.4,
+            "median_gap_days": 1,
             "p90_gap_days": 6.0
           },
           "medium": {
-            "count": 361,
-            "share": 57.9,
+            "count": 367,
+            "share": 58.7,
             "median_gap_days": 1,
             "p90_gap_days": 4.0
           }
@@ -1087,11 +1094,11 @@
             "avg_viewers": 3707.0
           },
           "Other games": {
-            "count": 703,
+            "count": 704,
             "share": 27.6,
-            "median_gap_hours": 25.17,
-            "p90_gap_hours": 71.87,
-            "avg_viewers": 2434.0
+            "median_gap_hours": 25.21,
+            "p90_gap_hours": 72.1,
+            "avg_viewers": 2433.0
           },
           "Social sandbox/RP": {
             "count": 1098,
@@ -1118,7 +1125,7 @@
         "top_games": [
           {
             "game": "Just Chatting",
-            "count": 1656
+            "count": 1657
           },
           {
             "game": "Grand Theft Auto V",
@@ -1170,10 +1177,10 @@
     "live_stream": null,
     "last_live_seen": "2026-11-25T18:06:26Z",
     "followers": {
-      "total": 652136,
-      "as_of": "2026-11-30T23:32:23Z",
-      "gained_7d": -181,
-      "snapshots": 362
+      "total": 652104,
+      "as_of": "2026-12-01T14:34:35Z",
+      "gained_7d": -218,
+      "snapshots": 363
     }
   },
   "follower_snapshots": [
@@ -2624,6 +2631,10 @@
     [
       "2026-11-30T23:32:23Z",
       652136
+    ],
+    [
+      "2026-12-01T14:34:35Z",
+      652104
     ]
   ],
   "sully_streams": [
@@ -2637,8 +2648,8 @@
       "duration_seconds": 11700,
       "title": null,
       "games": [
-        "IRL",
         "Dragon Age: Inquisition",
+        "IRL",
         "Rust"
       ],
       "avg_viewers": 108,
@@ -3258,8 +3269,8 @@
       "duration_seconds": 9900,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "IRL"
+        "IRL",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 52,
       "peak_viewers": 65,
@@ -8060,8 +8071,8 @@
       "duration_seconds": 19800,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "IRL"
+        "IRL",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 128,
       "peak_viewers": 193,
@@ -8273,9 +8284,9 @@
       "duration_seconds": 12600,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
         "IRL",
-        "Grand Theft Auto"
+        "Grand Theft Auto",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 122,
       "peak_viewers": 196,
@@ -11473,8 +11484,8 @@
       "duration_seconds": 25560,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 103,
       "peak_viewers": 171,
@@ -21299,9 +21310,9 @@
       "title": null,
       "games": [
         "Grand Theft Auto V",
+        "Command &amp; Conquer Remastered Collection",
         "\u5922\u4e09\u570b",
-        "Just Chatting",
-        "Command &amp; Conquer Remastered Collection"
+        "Just Chatting"
       ],
       "avg_viewers": 1396,
       "peak_viewers": 1848,
@@ -23851,8 +23862,8 @@
       "duration_seconds": 30240,
       "title": null,
       "games": [
-        "Phasmophobia",
-        "Just Chatting"
+        "Just Chatting",
+        "Phasmophobia"
       ],
       "avg_viewers": 1630,
       "peak_viewers": 1951,
@@ -24071,9 +24082,9 @@
       "duration_seconds": 38400,
       "title": null,
       "games": [
-        "Just Chatting",
         "Grand Theft Auto V",
         "SCP: Secret Laboratory",
+        "Just Chatting",
         "VRChat",
         "Worms W.M.D"
       ],
@@ -24136,8 +24147,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Amnesia: Rebirth",
-        "VRChat"
+        "VRChat",
+        "Amnesia: Rebirth"
       ],
       "avg_viewers": 1421,
       "peak_viewers": 1800,
@@ -24156,8 +24167,8 @@
       "duration_seconds": 48360,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Raft"
+        "Raft",
+        "Just Chatting"
       ],
       "avg_viewers": 1564,
       "peak_viewers": 2535,
@@ -24197,9 +24208,9 @@
       "duration_seconds": 41520,
       "title": null,
       "games": [
+        "VRChat",
         "Just Chatting",
-        "POPULATION: ONE",
-        "VRChat"
+        "POPULATION: ONE"
       ],
       "avg_viewers": 1431,
       "peak_viewers": 2017,
@@ -24218,8 +24229,8 @@
       "duration_seconds": 38820,
       "title": null,
       "games": [
-        "Just Chatting",
         "Raft",
+        "Just Chatting",
         "VRChat"
       ],
       "avg_viewers": 1518,
@@ -24321,8 +24332,8 @@
       "duration_seconds": 46500,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Minecraft"
+        "Minecraft",
+        "Just Chatting"
       ],
       "avg_viewers": 1457,
       "peak_viewers": 2080,
@@ -25052,8 +25063,8 @@
       "duration_seconds": 31200,
       "title": null,
       "games": [
-        "Just Chatting",
-        "VRChat"
+        "VRChat",
+        "Just Chatting"
       ],
       "avg_viewers": 1299,
       "peak_viewers": 2145,
@@ -25092,9 +25103,9 @@
       "duration_seconds": 38160,
       "title": null,
       "games": [
-        "Just Chatting",
         "Teardown",
-        "VRChat"
+        "VRChat",
+        "Just Chatting"
       ],
       "avg_viewers": 1387,
       "peak_viewers": 2862,
@@ -25171,8 +25182,8 @@
       "duration_seconds": 34680,
       "title": null,
       "games": [
-        "Just Chatting",
         "Cyberpunk 2077",
+        "Just Chatting",
         "VRChat"
       ],
       "avg_viewers": 1003,
@@ -25211,8 +25222,8 @@
       "duration_seconds": 36900,
       "title": null,
       "games": [
-        "Just Chatting",
-        "VRChat"
+        "VRChat",
+        "Just Chatting"
       ],
       "avg_viewers": 1138,
       "peak_viewers": 1301,
@@ -25470,8 +25481,8 @@
       "duration_seconds": 45600,
       "title": null,
       "games": [
-        "Just Chatting",
         "Tanuki Sunset",
+        "Just Chatting",
         "VRChat"
       ],
       "avg_viewers": 1198,
@@ -25491,8 +25502,8 @@
       "duration_seconds": 30780,
       "title": null,
       "games": [
-        "Just Chatting",
-        "VRChat"
+        "VRChat",
+        "Just Chatting"
       ],
       "avg_viewers": 1097,
       "peak_viewers": 1597,
@@ -25671,8 +25682,8 @@
       "duration_seconds": 39360,
       "title": null,
       "games": [
-        "Just Chatting",
         "Rust",
+        "Just Chatting",
         "Jackbox Party Packs"
       ],
       "avg_viewers": 1662,
@@ -28761,8 +28772,8 @@
       "duration_seconds": 16560,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 2343,
       "peak_viewers": 3140,
@@ -28820,8 +28831,8 @@
       "duration_seconds": 14760,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Dungeons &amp; Dragons: Dark Alliance"
+        "Dungeons &amp; Dragons: Dark Alliance",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1303,
       "peak_viewers": 2133,
@@ -31036,8 +31047,8 @@
       "duration_seconds": 23100,
       "title": null,
       "games": [
-        "Escape from Tarkov",
-        "Just Chatting"
+        "Just Chatting",
+        "Escape from Tarkov"
       ],
       "avg_viewers": 8228,
       "peak_viewers": 23617,
@@ -31517,8 +31528,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Blade &amp; Sorcery",
-        "Zenith: The Last City"
+        "Zenith: The Last City",
+        "Blade &amp; Sorcery"
       ],
       "avg_viewers": 2333,
       "peak_viewers": 7192,
@@ -32947,9 +32958,9 @@
       "title": null,
       "games": [
         "Just Chatting",
+        "Cafe Owner Simulator",
         "Planet Crafter",
-        "DayZ",
-        "Cafe Owner Simulator"
+        "DayZ"
       ],
       "avg_viewers": 2533,
       "peak_viewers": 3903,
@@ -34062,8 +34073,8 @@
       "duration_seconds": 12540,
       "title": null,
       "games": [
-        "Don't Starve Together",
-        "Just Chatting"
+        "Just Chatting",
+        "Don't Starve Together"
       ],
       "avg_viewers": 3509,
       "peak_viewers": 5314,
@@ -34245,9 +34256,9 @@
       "title": null,
       "games": [
         "Just Chatting",
+        "Urbek City Builder",
         "Poker",
-        "Minecraft",
-        "Urbek City Builder"
+        "Minecraft"
       ],
       "avg_viewers": 2897,
       "peak_viewers": 3878,
@@ -37997,8 +38008,8 @@
       "duration_seconds": 41220,
       "title": null,
       "games": [
-        "Just Chatting",
-        "World of Warcraft"
+        "World of Warcraft",
+        "Just Chatting"
       ],
       "avg_viewers": 2671,
       "peak_viewers": 3520,
@@ -38832,8 +38843,8 @@
       "duration_seconds": 30720,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 4307,
       "peak_viewers": 6056,
@@ -43690,8 +43701,8 @@
       "duration_seconds": 48000,
       "title": null,
       "games": [
-        "Just Chatting",
-        "World of Warcraft"
+        "World of Warcraft",
+        "Just Chatting"
       ],
       "avg_viewers": 1869,
       "peak_viewers": 3259,
@@ -45329,8 +45340,8 @@
       "duration_seconds": 27360,
       "title": null,
       "games": [
-        "League of Legends",
-        "Just Chatting"
+        "Just Chatting",
+        "League of Legends"
       ],
       "avg_viewers": 5717,
       "peak_viewers": 8603,
@@ -45369,8 +45380,8 @@
       "duration_seconds": 29700,
       "title": null,
       "games": [
-        "Schedule I",
-        "Just Chatting"
+        "Just Chatting",
+        "Schedule I"
       ],
       "avg_viewers": 3098,
       "peak_viewers": 6325,
@@ -47211,9 +47222,9 @@
       "duration_seconds": 24480,
       "title": null,
       "games": [
-        "Just Chatting",
         "Waterpark Simulator",
-        "Midnight Murder Club"
+        "Midnight Murder Club",
+        "Just Chatting"
       ],
       "avg_viewers": 3879,
       "peak_viewers": 5140,
@@ -47293,8 +47304,8 @@
       "duration_seconds": 20460,
       "title": null,
       "games": [
-        "Waterpark Simulator",
-        "Just Chatting"
+        "Just Chatting",
+        "Waterpark Simulator"
       ],
       "avg_viewers": 3472,
       "peak_viewers": 4130,
@@ -47372,8 +47383,8 @@
       "duration_seconds": 26160,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Ale &amp; Tale Tavern"
+        "Ale &amp; Tale Tavern",
+        "Just Chatting"
       ],
       "avg_viewers": 3178,
       "peak_viewers": 3716,
@@ -47474,9 +47485,9 @@
       "duration_seconds": 11040,
       "title": null,
       "games": [
-        "Waterpark Simulator",
         "Just Chatting",
-        "Music"
+        "Music",
+        "Waterpark Simulator"
       ],
       "avg_viewers": 3544,
       "peak_viewers": 3983,
@@ -47655,8 +47666,8 @@
       "duration_seconds": 32820,
       "title": null,
       "games": [
-        "Rust",
         "Just Chatting",
+        "Rust",
         "Megabonk"
       ],
       "avg_viewers": 3934,
@@ -48727,8 +48738,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "The Binding of Isaac",
-        "Agreeee"
+        "Agreeee",
+        "The Binding of Isaac"
       ],
       "avg_viewers": 2759,
       "peak_viewers": 4184,
@@ -48768,8 +48779,8 @@
       "duration_seconds": 38820,
       "title": null,
       "games": [
-        "Just Chatting",
         "MineMogul",
+        "Just Chatting",
         "Where Winds Meet"
       ],
       "avg_viewers": 3091,
@@ -50798,8 +50809,8 @@
       "duration_seconds": 24000,
       "title": null,
       "games": [
-        "Just Chatting",
-        "MECCHA CHAMELEON"
+        "MECCHA CHAMELEON",
+        "Just Chatting"
       ],
       "avg_viewers": 1357,
       "peak_viewers": 1499,
@@ -50837,8 +50848,8 @@
       "duration_seconds": 23040,
       "title": null,
       "games": [
-        "Just Chatting",
-        "MECCHA CHAMELEON"
+        "MECCHA CHAMELEON",
+        "Just Chatting"
       ],
       "avg_viewers": 1485,
       "peak_viewers": 1752,
@@ -51115,8 +51126,8 @@
       "duration_seconds": 26820,
       "title": null,
       "games": [
-        "Project Zomboid",
-        "Just Chatting"
+        "Just Chatting",
+        "Project Zomboid"
       ],
       "avg_viewers": 2387,
       "peak_viewers": 3036,
@@ -51538,8 +51549,8 @@
       "duration_seconds": 31080,
       "title": null,
       "games": [
-        "ELDEN RING",
-        "Just Chatting"
+        "Just Chatting",
+        "ELDEN RING"
       ],
       "avg_viewers": 1945,
       "peak_viewers": 2177,
@@ -51558,8 +51569,8 @@
       "duration_seconds": 15420,
       "title": null,
       "games": [
-        "Bodycam",
-        "Just Chatting"
+        "Just Chatting",
+        "Bodycam"
       ],
       "avg_viewers": 1761,
       "peak_viewers": 2172,
@@ -51619,8 +51630,8 @@
       "duration_seconds": 24360,
       "title": null,
       "games": [
-        "Project Zomboid",
-        "Just Chatting"
+        "Just Chatting",
+        "Project Zomboid"
       ],
       "avg_viewers": 1443,
       "peak_viewers": 1549,
@@ -51639,8 +51650,8 @@
       "duration_seconds": 20280,
       "title": null,
       "games": [
-        "Worming from Home",
-        "Just Chatting"
+        "Just Chatting",
+        "Worming from Home"
       ],
       "avg_viewers": 1352,
       "peak_viewers": 1554,
@@ -51659,8 +51670,8 @@
       "duration_seconds": 46800,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1906,
       "peak_viewers": 2185,
@@ -51679,8 +51690,8 @@
       "duration_seconds": 33420,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1804,
       "peak_viewers": 2191,
@@ -51699,8 +51710,8 @@
       "duration_seconds": 42420,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1991,
       "peak_viewers": 2180,
@@ -51778,8 +51789,8 @@
       "duration_seconds": 28380,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1926,
       "peak_viewers": 2177,
@@ -51798,8 +51809,8 @@
       "duration_seconds": 37860,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
         "Just Chatting",
+        "Grand Theft Auto V",
         "MARVEL T\u014cKON: Fighting Souls"
       ],
       "avg_viewers": 1824,
@@ -51839,8 +51850,8 @@
       "duration_seconds": 36900,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1995,
       "peak_viewers": 2180,
@@ -51879,8 +51890,8 @@
       "duration_seconds": 24120,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1926,
       "peak_viewers": 2165,
@@ -51899,8 +51910,8 @@
       "duration_seconds": 28500,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1669,
       "peak_viewers": 2172,
@@ -51919,8 +51930,8 @@
       "duration_seconds": 23940,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1839,
       "peak_viewers": 2181,
@@ -51958,8 +51969,8 @@
       "duration_seconds": 43560,
       "title": null,
       "games": [
-        "Rust",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Rust"
       ],
       "avg_viewers": 1921,
       "peak_viewers": 2174,
@@ -51978,9 +51989,9 @@
       "duration_seconds": 16620,
       "title": null,
       "games": [
+        "Just Chatting",
         "Grand Theft Auto V",
-        "Rust",
-        "Just Chatting"
+        "Rust"
       ],
       "avg_viewers": 1812,
       "peak_viewers": 2186,
@@ -51999,8 +52010,8 @@
       "duration_seconds": 24780,
       "title": null,
       "games": [
-        "Rust",
-        "Just Chatting"
+        "Just Chatting",
+        "Rust"
       ],
       "avg_viewers": 1956,
       "peak_viewers": 2172,
@@ -52058,8 +52069,8 @@
       "duration_seconds": 39780,
       "title": null,
       "games": [
-        "Rust",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Rust"
       ],
       "avg_viewers": 2071,
       "peak_viewers": 2872,
@@ -52156,8 +52167,8 @@
       "duration_seconds": 40020,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1877,
       "peak_viewers": 2085,
@@ -52273,8 +52284,8 @@
       "duration_seconds": 31260,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1899,
       "peak_viewers": 2072,
@@ -52390,8 +52401,8 @@
       "duration_seconds": 26160,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1876,
       "peak_viewers": 2074,
@@ -52530,11 +52541,11 @@
       "duration_seconds": 31380,
       "title": null,
       "games": [
-        "Moon Sweepers",
-        "Nivalis Nights",
         "Just Chatting",
         "Grand Theft Auto V",
-        "Crack"
+        "Crack",
+        "Moon Sweepers",
+        "Nivalis Nights"
       ],
       "avg_viewers": 1929,
       "peak_viewers": 2088,
@@ -52573,8 +52584,8 @@
       "duration_seconds": 23040,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 1905,
       "peak_viewers": 2076,
@@ -52593,8 +52604,8 @@
       "duration_seconds": 19320,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 1857,
       "peak_viewers": 2073,
@@ -52614,8 +52625,8 @@
       "title": null,
       "games": [
         "The Legend of Zelda: Ocarina of Time",
-        "Just Chatting",
-        "The Legend of Zelda: Ocarina of Time"
+        "The Legend of Zelda: Ocarina of Time",
+        "Just Chatting"
       ],
       "avg_viewers": 1920,
       "peak_viewers": 2075,
@@ -52903,6 +52914,27 @@
       "followers_gained": -17,
       "view_minutes": 406218,
       "stream_url": "https://sullygnome.com/channel/stream/322420433113",
+      "range": "2026"
+    },
+    {
+      "source": "sullygnome_stream_table",
+      "precision": "exact_utc_start",
+      "id": "322676907355",
+      "started_at": "2026-12-01T01:31:35Z",
+      "ended_at": "Tuesday 1st December 2026 05:45",
+      "duration_label": "254 minutes",
+      "duration_seconds": 15240,
+      "title": null,
+      "games": [
+        "Just Chatting",
+        "The Legend of Zelda: Tears of the Kingdom",
+        "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition"
+      ],
+      "avg_viewers": 1870,
+      "peak_viewers": 2090,
+      "followers_gained": -16,
+      "view_minutes": 474980,
+      "stream_url": "https://sullygnome.com/channel/stream/322676907355",
       "range": "2026"
     }
   ],
@@ -53366,6 +53398,16 @@
       "duration_seconds": 14410,
       "title": "GTA VI SPOILER FREE: VICE CITY RESIDENTS REQUEST END TO INSPECTIONS; AUDITOR REQUESTS ADDRESSES OF THOSE RESIDENTS. FINAL DAY OF AUDITS",
       "views": 91719
+    },
+    {
+      "source": "twitch_vod",
+      "precision": "exact_vod_time",
+      "id": "2945787795",
+      "started_at": "2026-12-01T01:31:40Z",
+      "duration_label": "04:17:30",
+      "duration_seconds": 15450,
+      "title": "!settitle TEARS OF THE KINGDOM FIRST PLAYTHROUGH: MAN WHO FINALLY BEAT GANON ASKED TO REPORT BACK TO WORK. SHRINE GUY PRETENDS ALL IS WELL.",
+      "views": 60748
     }
   ],
   "archive_grouped_dates": [
@@ -53381,6 +53423,202 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=86-D5dUReRk"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-01",
+      "segment_count": 1,
+      "duration_seconds_sum": 17311,
+      "primary_title": "1st Day in Italy, Dinner, Drinks & New Friends - ITALY TRIP DAY 01 (FULL VOD 04/01/2022)",
+      "titles": [
+        "1st Day in Italy, Dinner, Drinks & New Friends - ITALY TRIP DAY 01 (FULL VOD 04/01/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=7pjc_2wLNJI"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-03",
+      "segment_count": 1,
+      "duration_seconds_sum": 38386,
+      "primary_title": "Best Beer in Italy, Visiting Vatican City & Chill Night - ITALY TRIP DAY 02 (FULL VOD 04/03/2022)",
+      "titles": [
+        "Best Beer in Italy, Visiting Vatican City & Chill Night - ITALY TRIP DAY 02 (FULL VOD 04/03/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=15CmnTT7BbQ"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-04",
+      "segment_count": 1,
+      "duration_seconds_sum": 36307,
+      "primary_title": "Ancient Rome & Cuddeling on a Battlefield - ITALY TRIP DAY 03 (FULL VOD 04/04/2022)",
+      "titles": [
+        "Ancient Rome & Cuddeling on a Battlefield - ITALY TRIP DAY 03 (FULL VOD 04/04/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DjKNqlrlWd4"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-05",
+      "segment_count": 1,
+      "duration_seconds_sum": 41942,
+      "primary_title": "Colosseum, Lots of Drinks & McDonalds Incident - ITALY TRIP DAY 04 (FULL VOD 04/05/2022)",
+      "titles": [
+        "Colosseum, Lots of Drinks & McDonalds Incident - ITALY TRIP DAY 04 (FULL VOD 04/05/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=7Q5Vrms0hXg"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-07",
+      "segment_count": 1,
+      "duration_seconds_sum": 24029,
+      "primary_title": "San Lorenzo Market, 1st Day of Florence  - ITALY TRIP DAY 05 (FULL VOD 04/07/2022)",
+      "titles": [
+        "San Lorenzo Market, 1st Day of Florence  - ITALY TRIP DAY 05 (FULL VOD 04/07/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=2XB8VJjyWN8"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-08",
+      "segment_count": 1,
+      "duration_seconds_sum": 36781,
+      "primary_title": "Partying on the Streets of Florence  - ITALY TRIP DAY 06 (FULL VOD 04/08/2022)",
+      "titles": [
+        "Partying on the Streets of Florence  - ITALY TRIP DAY 06 (FULL VOD 04/08/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nM-vUpMcI80"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-09",
+      "segment_count": 1,
+      "duration_seconds_sum": 42215,
+      "primary_title": "Last Day of Florence & Hotel Room Party  - ITALY TRIP DAY 07 (FULL VOD 04/09/2022)",
+      "titles": [
+        "Last Day of Florence & Hotel Room Party  - ITALY TRIP DAY 07 (FULL VOD 04/09/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=r3esFS-Dlp0"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-10",
+      "segment_count": 1,
+      "duration_seconds_sum": 32479,
+      "primary_title": "1st Day of Venice, Meeting Wonton Don & Prince  - ITALY TRIP DAY 08 (FULL VOD 04/10/2022)",
+      "titles": [
+        "1st Day of Venice, Meeting Wonton Don & Prince  - ITALY TRIP DAY 08 (FULL VOD 04/10/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=PcP_c95lTfs"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-11",
+      "segment_count": 1,
+      "duration_seconds_sum": 32115,
+      "primary_title": "Another Side of Venice, Barkeeper Rich & Lonely Cyr - ITALY TRIP DAY 09 (FULL VOD 04/11/2022)",
+      "titles": [
+        "Another Side of Venice, Barkeeper Rich & Lonely Cyr - ITALY TRIP DAY 09 (FULL VOD 04/11/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=H1QUS4Cwzt8"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-12",
+      "segment_count": 1,
+      "duration_seconds_sum": 36001,
+      "primary_title": "Gondola Tour & Jewish Ghetto (Ghetto Ebraico) - ITALY TRIP DAY 10 (FULL VOD 04/12/2022)",
+      "titles": [
+        "Gondola Tour & Jewish Ghetto (Ghetto Ebraico) - ITALY TRIP DAY 10 (FULL VOD 04/12/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=X5XKCAQzUmI"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-14",
+      "segment_count": 1,
+      "duration_seconds_sum": 30123,
+      "primary_title": "1st Day of Sicily, Seafood Dinner - ITALY TRIP DAY 11 (FULL VOD 04/14/2022)",
+      "titles": [
+        "1st Day of Sicily, Seafood Dinner - ITALY TRIP DAY 11 (FULL VOD 04/14/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=NgDo2ntsV5U"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-15",
+      "segment_count": 1,
+      "duration_seconds_sum": 37568,
+      "primary_title": "Sicily Nightlife & Making new Friends - ITALY TRIP DAY 12 (FULL VOD 04/15/2022)",
+      "titles": [
+        "Sicily Nightlife & Making new Friends - ITALY TRIP DAY 12 (FULL VOD 04/15/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=FvPZbbQB-C4"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-18",
+      "segment_count": 1,
+      "duration_seconds_sum": 20620,
+      "primary_title": "Last Day in Sicily & First Night in Milan - ITALY TRIP DAY 14 (FULL VOD 04/18/2022)",
+      "titles": [
+        "Last Day in Sicily & First Night in Milan - ITALY TRIP DAY 14 (FULL VOD 04/18/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=N6w0ujxCdc0"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-04-19",
+      "segment_count": 1,
+      "duration_seconds_sum": 18233,
+      "primary_title": "Last Day of Italy, Oldest Shopping Gallery of Italy - ITALY TRIP DAY 15 (FULL VOD 04/19/2022)",
+      "titles": [
+        "Last Day of Italy, Oldest Shopping Gallery of Italy - ITALY TRIP DAY 15 (FULL VOD 04/19/2022)"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=dHHDEl0XD-g"
       ]
     },
     {
@@ -61095,230 +61333,28 @@
       "source": "youtube_archive_grouped",
       "precision": "stream_date_only",
       "date": "2025-12-01",
-      "segment_count": 3,
-      "duration_seconds_sum": 16938,
-      "primary_title": "CYR Plays Mount & Blade II: Bannerlord - FULL GAMEPLAY [12/01/2025] | Cyr VODs",
+      "segment_count": 1,
+      "duration_seconds_sum": 4989,
+      "primary_title": "Cyr VODs [12/01/2025] THERAPIST SAID I ACT LEFT HANDED | Cyr VODs",
       "titles": [
-        "CYR Plays Mount & Blade II: Bannerlord - FULL GAMEPLAY [12/01/2025] | Cyr VODs",
-        "CYR Plays Ultimate Theater Simulator - FULL GAMEPLAY [12/01/2025] | Cyr VODs",
         "Cyr VODs [12/01/2025] THERAPIST SAID I ACT LEFT HANDED | Cyr VODs"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=lwikpFBYIdU",
-        "https://www.youtube.com/watch?v=23y0Q6Xb_nk",
         "https://www.youtube.com/watch?v=ErKC1_lAH_E"
       ]
     },
     {
       "source": "youtube_archive_grouped",
       "precision": "stream_date_only",
-      "date": "2025-12-03",
-      "segment_count": 2,
-      "duration_seconds_sum": 33709,
-      "primary_title": "Eating a lot of food w/ Zoil & Wake Wilder - [12/03/2025] | Cyr VODs",
-      "titles": [
-        "Cyr Reats to Pro Chefs Tasting Cheap Frozen Food - [12/03/2025] | Cyr VODs",
-        "Eating a lot of food w/ Zoil & Wake Wilder - [12/03/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=anQeB4YMyzg",
-        "https://www.youtube.com/watch?v=hlixS7sC7LY"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-09",
-      "segment_count": 2,
-      "duration_seconds_sum": 26570,
-      "primary_title": "Arc Raiders but I'm a 75 Year Old Grandma Just Looking For Loot - FULL GAMEPLAY [12/09/2025]",
-      "titles": [
-        "Arc Raiders but I'm a 75 Year Old Grandma Just Looking For Loot - FULL GAMEPLAY [12/09/2025]",
-        "Cyr VODs [12/09/2025] WE ARE BACK TO STREAMING AT A NORMAL TIME CUH | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=DqGdl2AZHQk",
-        "https://www.youtube.com/watch?v=FPeRXPyUzS8"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-10",
-      "segment_count": 2,
-      "duration_seconds_sum": 21179,
-      "primary_title": "75 Year Old Debra gets too comfortable in Arc Raiders - FULL GAMEPLAY [12/10/2025]",
-      "titles": [
-        "75 Year Old Debra gets too comfortable in Arc Raiders - FULL GAMEPLAY [12/10/2025]",
-        "Cyr VODs [12/10/2025] WE GO HARD! YES DEBRA THE BUTCHER RETURNS | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=vbKHF3r3_d4",
-        "https://www.youtube.com/watch?v=pL1RLjNpZT0"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-12",
-      "segment_count": 1,
-      "duration_seconds_sum": 16006,
-      "primary_title": "Huge Pizza Friday and Game Night w/ Emiru, Bonnie & more - [12/12/2025] | Cyr VODs",
-      "titles": [
-        "Huge Pizza Friday and Game Night w/ Emiru, Bonnie & more - [12/12/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JTzt5hfILDk"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-13",
-      "segment_count": 1,
-      "duration_seconds_sum": 21199,
-      "primary_title": "We Rented a Castle to Celebrate My Birthday with 20+ Streamers - [12/13/2025] | Cyr VODs",
-      "titles": [
-        "We Rented a Castle to Celebrate My Birthday with 20+ Streamers - [12/13/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=Z_afYjL9SAY"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-15",
-      "segment_count": 3,
-      "duration_seconds_sum": 22425,
-      "primary_title": "Showing TheSushiDragon how to dominate in Arc Raiders - FULL GAMEPLAY [12/15/2025]",
-      "titles": [
-        "Showing TheSushiDragon how to dominate in Arc Raiders - FULL GAMEPLAY [12/15/2025]",
-        "Getting Real Stupid w AimHigh & TheSushiDragon - [12/15/2025] | Cyr VODs",
-        "Cyr VODs [12/15/2025] GETTING REAL STUPID WITH THESUSHIDRAGON | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=kHyK_1kuEt4",
-        "https://www.youtube.com/watch?v=Xmk5bkpG-tg",
-        "https://www.youtube.com/watch?v=K9om94xFKZk"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-16",
-      "segment_count": 4,
-      "duration_seconds_sum": 13975,
-      "primary_title": "Spending my Birthday alone in Arc Raiders - FULL GAMEPLAY [12/16/2025]",
-      "titles": [
-        "Spending my Birthday alone in Arc Raiders - FULL GAMEPLAY [12/16/2025]",
-        "Cyr and AimHigh Got Some Work Done... - [12/16/2025] | Cyr VODs",
-        "Reacting to My Viewers Funniest Videos - [12/16/2025] | Cyr VODs",
-        "Cyr VODs [12/16/2025] IT'S MY BIRTHDAY! | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=Z7XCHgvqWcU",
-        "https://www.youtube.com/watch?v=6DS0cgvmDc4",
-        "https://www.youtube.com/watch?v=6s50e6QhB8A",
-        "https://www.youtube.com/watch?v=CUYAY42eTYM"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-17",
-      "segment_count": 1,
-      "duration_seconds_sum": 17880,
-      "primary_title": "Trying Columbian Food And Art Convention w/ Alinity & Hachubby - [12/17/2025] | Cyr VODs",
-      "titles": [
-        "Trying Columbian Food And Art Convention w/ Alinity & Hachubby - [12/17/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=8MR5ryovOVg"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-23",
-      "segment_count": 1,
-      "duration_seconds_sum": 7346,
-      "primary_title": "Cooking Fish I Caught With My Own Hands - [12/23/2025] | Cyr VODs",
-      "titles": [
-        "Cooking Fish I Caught With My Own Hands - [12/23/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=2Knhn2S1MeQ"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-26",
-      "segment_count": 1,
-      "duration_seconds_sum": 14867,
-      "primary_title": "GETTING WILD IN SOUTH TEXAS - [12/26/2025] | Cyr VODs",
-      "titles": [
-        "GETTING WILD IN SOUTH TEXAS - [12/26/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=wTzj8xJFvC0"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-27",
-      "segment_count": 2,
-      "duration_seconds_sum": 20349,
-      "primary_title": "ROAD TRIP BACK HOME w/ PeachJars (SHE TOOK 2 LAXATIVES) - [12/27/2025] | Cyr VODs",
-      "titles": [
-        "Cyr Reacts to AMAZING cooking by WILDERNESS COOKING - [12/27/2025] | Cyr VODs",
-        "ROAD TRIP BACK HOME w/ PeachJars (SHE TOOK 2 LAXATIVES) - [12/27/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=ltXggoqYAa0",
-        "https://www.youtube.com/watch?v=Sa94HbAsfB0"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-12-29",
-      "segment_count": 3,
-      "duration_seconds_sum": 13167,
-      "primary_title": "We Put Streamers on Trial | Guilty as Sock w/ YourRAGE & Friends - [12/29/2025] | Cyr VODs",
-      "titles": [
-        "We Put Streamers on Trial | Guilty as Sock w/ YourRAGE & Friends - [12/29/2025] | Cyr VODs",
-        "This Roleplay Went Too Far... - [12/29/2025] | Cyr VODs",
-        "Cyr VODs [12/29/2025] I MAY BREAK THE RULES TONIGHT! (MY THERAPIST TOLD ME TO LET LOOSE)"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=zyvSHz7pNNg",
-        "https://www.youtube.com/watch?v=N150CQZWOT8",
-        "https://www.youtube.com/watch?v=iEEvGtVqtQs"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
       "date": "2025-12-30",
-      "segment_count": 5,
-      "duration_seconds_sum": 17871,
+      "segment_count": 1,
+      "duration_seconds_sum": 6991,
       "primary_title": "Nostalgia Night w/ AustinShow - [12/30/2025] | Cyr VODs",
       "titles": [
-        "Stealing PaymoneyWubby's identity to become famous again - [12/30/2025] | Cyr VODs",
-        "Two guys sing Karaoke classics (gone wrong) - [12/30/2025] | Cyr VODs",
-        "Nostalgia Night w/ AustinShow - [12/30/2025] | Cyr VODs",
-        "CYR Plays Brotato #001 - FULL GAMEPLAY [12/30/2025] | Cyr VODs",
-        "Cyr VODs [12/30/2025] MAKING ENEMIES WITH CHAT! | Cyr VODs"
+        "Nostalgia Night w/ AustinShow - [12/30/2025] | Cyr VODs"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=o7-nMgtt0I0",
-        "https://www.youtube.com/watch?v=ZuZax7v5hog",
-        "https://www.youtube.com/watch?v=PMCW__5lIqA",
-        "https://www.youtube.com/watch?v=8z_TBfa2VSY",
-        "https://www.youtube.com/watch?v=e3K8fYmK2A8"
+        "https://www.youtube.com/watch?v=PMCW__5lIqA"
       ]
     },
     {
@@ -63177,7 +63213,7 @@
   "title_semantic_rows": [
     {
       "date": "2022-03-09",
-      "gap_days": 122,
+      "gap_days": 23,
       "features": [
         "unclassified"
       ],
@@ -63185,6 +63221,167 @@
       "sentiment_score": -1,
       "intensity": "low",
       "intensity_score": 0
+    },
+    {
+      "date": "2022-04-01",
+      "gap_days": 2,
+      "features": [
+        "collab",
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-03",
+      "gap_days": 1,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 1,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-04",
+      "gap_days": 1,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-05",
+      "gap_days": 2,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-07",
+      "gap_days": 1,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-08",
+      "gap_days": 1,
+      "features": [
+        "gameplay_arc",
+        "collab",
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-09",
+      "gap_days": 1,
+      "features": [
+        "gameplay_arc",
+        "collab",
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-10",
+      "gap_days": 1,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-11",
+      "gap_days": 1,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-12",
+      "gap_days": 2,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-14",
+      "gap_days": 1,
+      "features": [
+        "travel_irl",
+        "food_cooking"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-15",
+      "gap_days": 3,
+      "features": [
+        "collab",
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-18",
+      "gap_days": 1,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
+    },
+    {
+      "date": "2022-04-19",
+      "gap_days": 81,
+      "features": [
+        "travel_irl"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 1
     },
     {
       "date": "2022-07-09",
@@ -68840,171 +69037,25 @@
     },
     {
       "date": "2025-12-01",
-      "gap_days": 2,
+      "gap_days": 29,
       "features": [
-        "gameplay_arc",
-        "collab",
-        "food_cooking"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-12-03",
-      "gap_days": 6,
-      "features": [
-        "food_cooking"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
-      "date": "2025-12-09",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc",
-        "return_marker"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-12-10",
-      "gap_days": 2,
-      "features": [
-        "gameplay_arc",
-        "return_marker"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 2
-    },
-    {
-      "date": "2025-12-12",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc",
-        "food_cooking"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
-      "date": "2025-12-13",
-      "gap_days": 2,
-      "features": [
-        "collab",
-        "event_drops"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 1,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
-      "date": "2025-12-15",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc",
         "collab"
       ],
       "sentiment": "neutral",
-      "sentiment_score": 1,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-12-16",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc",
-        "event_drops"
-      ],
-      "sentiment": "positive",
-      "sentiment_score": 3,
-      "intensity": "medium",
-      "intensity_score": 2
-    },
-    {
-      "date": "2025-12-17",
-      "gap_days": 6,
-      "features": [
-        "food_cooking"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
-      "date": "2025-12-23",
-      "gap_days": 3,
-      "features": [
-        "collab",
-        "food_cooking"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
-      "date": "2025-12-26",
-      "gap_days": 1,
-      "features": [
-        "unclassified"
-      ],
-      "sentiment": "neutral",
       "sentiment_score": 0,
       "intensity": "medium",
       "intensity_score": 1
-    },
-    {
-      "date": "2025-12-27",
-      "gap_days": 2,
-      "features": [
-        "travel_irl",
-        "food_cooking",
-        "return_marker"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-12-29",
-      "gap_days": 1,
-      "features": [
-        "collab",
-        "recovery_risk"
-      ],
-      "sentiment": "negative",
-      "sentiment_score": -1,
-      "intensity": "medium",
-      "intensity_score": 2
     },
     {
       "date": "2025-12-30",
       "gap_days": 3,
       "features": [
-        "gameplay_arc",
-        "collab",
         "travel_irl"
       ],
-      "sentiment": "negative",
-      "sentiment_score": -1,
-      "intensity": "medium",
-      "intensity_score": 2
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "low",
+      "intensity_score": 0
     },
     {
       "date": "2026-01-02",
