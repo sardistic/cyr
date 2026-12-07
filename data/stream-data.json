@@ -1,12 +1,14 @@
 {
-  "generated_at": "2026-12-06T22:39:11Z",
+  "generated_at": "2026-12-07T04:01:10Z",
   "data_through": "2026-12-04T18:59:43Z",
-  "degraded_sources": [],
+  "degraded_sources": [
+    "sullygnome: Could not find SullyGnome PageInfo (http 403, 5464 bytes, title='Just a moment...', head='<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam')"
+  ],
   "sources": {
     "sullygnome_stream_table": 2552,
     "twitchmetrics_stream_logs": 15,
-    "twitchmetrics_vods": 44,
-    "exact_merged_rows": 45,
+    "twitchmetrics_vods": 42,
+    "exact_merged_rows": 42,
     "youtube_archive_segments": 1163,
     "youtube_archive_grouped_dates": 629
   },
@@ -27,9 +29,9 @@
       }
     },
     "exact_gap_hours": {
-      "count": 44,
-      "mean": 33.13,
-      "median": 24.29,
+      "count": 41,
+      "mean": 34.03,
+      "median": 24.56,
       "max": 127.96
     },
     "archive_gap_days": {
@@ -1172,10 +1174,10 @@
     "live_stream": null,
     "last_live_seen": "2026-11-25T18:06:26Z",
     "followers": {
-      "total": 651853,
-      "as_of": "2026-12-06T22:38:57Z",
-      "gained_7d": -302,
-      "snapshots": 374
+      "total": 651841,
+      "as_of": "2026-12-07T04:00:57Z",
+      "gained_7d": -298,
+      "snapshots": 375
     }
   },
   "follower_snapshots": [
@@ -2674,6 +2676,10 @@
     [
       "2026-12-06T22:38:57Z",
       651853
+    ],
+    [
+      "2026-12-07T04:00:57Z",
+      651841
     ]
   ],
   "sully_streams": [
@@ -53061,42 +53067,12 @@
     {
       "source": "twitchmetrics_vod",
       "precision": "exact_vod_time",
-      "id": "2892247824",
-      "started_at": "2026-10-05T01:23:27Z",
-      "duration_label": "05:29:30",
-      "duration_seconds": 19770,
-      "title": "Uchiha Jones - Nopixel V",
-      "views": 167004
-    },
-    {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
-      "id": "2892740543",
-      "started_at": "2026-10-05T18:01:41Z",
-      "duration_label": "06:13:40",
-      "duration_seconds": 22420,
-      "title": "Uchiha Jones - RP IS FOR NERDS DONT DO IT - NoPixel",
-      "views": 168759
-    },
-    {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
-      "id": "2893583849",
-      "started_at": "2026-10-06T17:53:19Z",
-      "duration_label": "11:16:10",
-      "duration_seconds": 40570,
-      "title": "Joe Caine - NoPixel (UCHIHA LATER?)",
-      "views": 311003
-    },
-    {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
       "id": "2894344827",
       "started_at": "2026-10-07T15:44:23Z",
       "duration_label": "04:04:52",
       "duration_seconds": 14692,
       "title": "CASINO OPEN JOE CAINE ANEURYSM TIME | NoPixel V",
-      "views": 90764
+      "views": 90773
     },
     {
       "source": "twitchmetrics_vod",
@@ -53106,7 +53082,7 @@
       "duration_label": "03:43:50",
       "duration_seconds": 13430,
       "title": "CASINO OPEN JOE CAINE ANEURYSM TIME | NoPixel V",
-      "views": 109911
+      "views": 109920
     },
     {
       "source": "twitchmetrics_vod",
@@ -53116,7 +53092,7 @@
       "duration_label": "03:54:20",
       "duration_seconds": 14060,
       "title": "Uchiha Jones | Late Night NoPixel V",
-      "views": 106003
+      "views": 106015
     },
     {
       "source": "twitchmetrics_vod",
@@ -53126,7 +53102,7 @@
       "duration_label": "07:38:20",
       "duration_seconds": 27500,
       "title": "UCHIHA \u201cPHOENIX\u201d JONES - ART ASYLUM DAY - NOPIXEL V - NEW UCHIHA YT VID !youtube",
-      "views": 191747
+      "views": 191760
     },
     {
       "source": "twitchmetrics_vod",
@@ -53136,7 +53112,7 @@
       "duration_label": "07:23:00",
       "duration_seconds": 26580,
       "title": "Uchiha \"PHOENIX\" Jones | NoPixel V | BIG DILLYDALLY BIGGER SHALLY | !Youtube !Phoenix",
-      "views": 161306
+      "views": 161312
     },
     {
       "source": "twitchmetrics_vod",
@@ -53156,7 +53132,7 @@
       "duration_label": "04:03:20",
       "duration_seconds": 14600,
       "title": "UCHIHA \"PHOENIX\" JONES - THE TEMPERATURE IS GOING UP BIG SERIOUS RP DAY - NoPixel V - !Youtube",
-      "views": 99334
+      "views": 99341
     },
     {
       "source": "twitchmetrics_vod",
@@ -53166,7 +53142,7 @@
       "duration_label": "06:32:40",
       "duration_seconds": 23560,
       "title": "Uchiha \"Phoenix\" Jones - Where there's Egg there's Fire - NoPixel V - !YouTube",
-      "views": 121309
+      "views": 121316
     },
     {
       "source": "twitchmetrics_vod",
@@ -53176,7 +53152,7 @@
       "duration_label": "06:03:30",
       "duration_seconds": 21810,
       "title": "Uchiha \"Phoenix\" Jones | Art & The +1's | NoPixel V",
-      "views": 95053
+      "views": 95062
     },
     {
       "source": "twitchmetrics_vod",
@@ -53186,7 +53162,7 @@
       "duration_label": "10:20:10",
       "duration_seconds": 37210,
       "title": "UCHIHA \"PHOENIX\" JONES - BUSINESS WEEK - NOPIXEL V",
-      "views": 243655
+      "views": 243670
     },
     {
       "source": "twitchmetrics_stream_log",
@@ -53196,7 +53172,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 29880,
       "title": "UCHIHA JONES - ART & NEWS (NEVER CRIME) - NOPIXEL V",
-      "views": 176185,
+      "views": 176186,
       "avg_viewers": 1932,
       "peak_viewers": 2082
     },
@@ -53208,7 +53184,7 @@
       "duration_label": "7 hours",
       "duration_seconds": 26570,
       "title": "UCHIHA \"PHOENIX\" JONES - CRIME PAYS - NOPIXEL V",
-      "views": 163554,
+      "views": 163555,
       "avg_viewers": 1861,
       "peak_viewers": 2063
     },
@@ -53220,7 +53196,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 30030,
       "title": "Uchiha Jones - TOO MUCH TO DO - NoPixel V",
-      "views": 186235,
+      "views": 186242,
       "avg_viewers": 1976,
       "peak_viewers": 2071
     },
@@ -53232,7 +53208,7 @@
       "duration_label": "3 hours",
       "duration_seconds": 12230,
       "title": "Uchiha Jones - Too Many Responsibilities, Too Many Mind - NoPixel V",
-      "views": 66924,
+      "views": 66925,
       "avg_viewers": 1736,
       "peak_viewers": 2057
     },
@@ -53244,7 +53220,7 @@
       "duration_label": "4 hours",
       "duration_seconds": 15330,
       "title": "UCHIHA JONES - NO DISTRACTIONS VERY BUSY - NOPIXEL V",
-      "views": 105395,
+      "views": 105397,
       "avg_viewers": 1850,
       "peak_viewers": 2046
     },
@@ -53256,7 +53232,7 @@
       "duration_label": "5 hours",
       "duration_seconds": 19090,
       "title": "LIMP BIZKIT RP | NOPIXEL V",
-      "views": 175178,
+      "views": 175186,
       "avg_viewers": 1935,
       "peak_viewers": 2073
     },
@@ -53268,7 +53244,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 30380,
       "title": "Uchiha Jones - NO MANIA - NoPixel V",
-      "views": 238810,
+      "views": 238815,
       "avg_viewers": 1972,
       "peak_viewers": 2748
     },
@@ -53280,7 +53256,7 @@
       "duration_label": "6 hours",
       "duration_seconds": 20380,
       "title": "uchiha jones \ud83c\udf83 spookiha \ud83c\udf83 nopixel v",
-      "views": 153638,
+      "views": 153641,
       "avg_viewers": 1885,
       "peak_viewers": 2049
     },
@@ -53292,7 +53268,7 @@
       "duration_label": "9 hours",
       "duration_seconds": 31610,
       "title": "New Hair, Same great taste. NO-LIFE NOVEMBER HERE WE COME.",
-      "views": 214961,
+      "views": 214964,
       "avg_viewers": 1949,
       "peak_viewers": 2080
     },
@@ -53304,7 +53280,7 @@
       "duration_label": "4 hours",
       "duration_seconds": 15560,
       "title": "dilly dally shilly shally - remaining calm no matter what today",
-      "views": 148878,
+      "views": 148879,
       "avg_viewers": 1914,
       "peak_viewers": 2062
     },
@@ -53340,7 +53316,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 27120,
       "title": "OCARINA OF TIME REMAKE 1ST TIME - GOOG GAME - GOOG MUSIC - MILLENIALS AND GEN X ONLY ALLOWED - MILLENIAL NUANCED HUMOR ONLY",
-      "views": 186285,
+      "views": 186305,
       "avg_viewers": 1910,
       "peak_viewers": 2075
     },
@@ -53352,7 +53328,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 29210,
       "title": "OCARINA OF TIME, FINALLY A BIG BOY, DOING BIG BOY TEMPLES. HOW MANY CAN WE BEAT TODAY? MILLENIAL SAFE SPACE",
-      "views": 216684,
+      "views": 216687,
       "avg_viewers": 1942,
       "peak_viewers": 2075
     },
@@ -53364,7 +53340,7 @@
       "duration_label": "8 hours",
       "duration_seconds": 29040,
       "title": "millenials, grab your doggo because we are DOING A THING *ADULTING* - TODAY WE BEAT OCARINA OF TIME REMAKE \ud83d\udcbc BIG DAY, CAN'T WAIT TO SAY \ud83d\udcbc",
-      "views": 186018,
+      "views": 186024,
       "avg_viewers": 1929,
       "peak_viewers": 2075
     },
@@ -53376,7 +53352,7 @@
       "duration_label": "06:44:20",
       "duration_seconds": 24260,
       "title": "36 YEAR OLD ADOPTED OHIO BUSINESS MAN FINALLY BEATS OCARINA OF TIME, ONLY TO PLAY BREATH OF THE WILD FOR THE 1ST TIME EVER",
-      "views": 148741
+      "views": 148750
     },
     {
       "source": "twitchmetrics_vod",
@@ -53386,7 +53362,7 @@
       "duration_label": "06:45:00",
       "duration_seconds": 24300,
       "title": "\ud83d\udea8 HYRULE DECLARES STATE OF EMERGENCY AFTER LEARNING ITS SAVIOR IS A 36 YEAR OLD TWITCH STREAMER THAT CAN'T NAVIGATE A SHEIKAH SLATE \ud83d\udea8",
-      "views": 162329
+      "views": 162338
     },
     {
       "source": "twitchmetrics_vod",
@@ -53396,7 +53372,7 @@
       "duration_label": "10:37:30",
       "duration_seconds": 38250,
       "title": "\ud83d\udea8 NINTENDO STOCK PLUNGES AS 36-YEAR-OLD MAN DISCOVERS BREATH OF THE WILD SWORDS BREAK WHEN USED AS SWORDS \ud83d\udea8 FIRST PLAY THROUGH \ud83d\udea8",
-      "views": 248117
+      "views": 248119
     },
     {
       "source": "twitchmetrics_vod",
@@ -53406,7 +53382,7 @@
       "duration_label": "05:50:20",
       "duration_seconds": 21020,
       "title": "36 YEAR OLD UNVEILS AMBITIOUS FIVE-YEAR PLAN TO REACH BREATH OF THE WILD'S MAIN STORY - MAN DESCRIBES GAME AS 'A BIT BIGGER THAN EXPECTED'",
-      "views": 133992
+      "views": 133996
     },
     {
       "source": "twitchmetrics_vod",
@@ -53416,7 +53392,7 @@
       "duration_label": "07:16:50",
       "duration_seconds": 26210,
       "title": "NINTENDO BRACES FOR NEGATIVE BREATH OF THE WILD REVIEW IF 36-YEAR-OLD MAN'S CHILDHOOD \"KOKIRI\" FOREST HAS CHANGED",
-      "views": 167408
+      "views": 167416
     },
     {
       "source": "twitchmetrics_vod",
@@ -53426,7 +53402,7 @@
       "duration_label": "07:53:40",
       "duration_seconds": 28420,
       "title": "36 YEAR OLD FAILS PHYSICAL EXAM FOR MASTER SWORD, IMMEDIATELY DECLARES WAR ON GANON , ATTEMPTS 'DIPLOMACY' ON 2 REMAINING DIVINE BEASTS",
-      "views": 216083
+      "views": 216089
     },
     {
       "source": "twitchmetrics_vod",
@@ -53436,7 +53412,7 @@
       "duration_label": "06:38:50",
       "duration_seconds": 23930,
       "title": "GTA 6 CITY WIDE INSPECTION BEGINS TOMORROW, FINDING EASTER EGGS AND ALL ; ZELDA TOLD 100 YEARS WAS MORE THAN ENOUGH TIME , PRINCESS IN TEARS",
-      "views": 175372
+      "views": 175381
     },
     {
       "source": "twitchmetrics_vod",
@@ -53446,7 +53422,7 @@
       "duration_label": "14:21:30",
       "duration_seconds": 51690,
       "title": "GTA VI SPOILER FREE: MAN SUSPENDS ALL STORY MISSIONS TO INVESTIGATE WHETHER NPCS HAVE JOBS , EVALUATING PARKING LOTS FOR FUTURE ROLEPLAY",
-      "views": 421469
+      "views": 421536
     },
     {
       "source": "twitchmetrics_vod",
@@ -53456,7 +53432,7 @@
       "duration_label": "12:20:00",
       "duration_seconds": 44400,
       "title": "GTA VI SPOILER FREE: AFTER 14 HOURS OF ANTAGONIZING NPCS, \"AUDITOR\" CONCLUDES VICE CITY HAS AN AGGRESSION PROBLEM , PROCEEDS TO STEAL PLANES",
-      "views": 382957
+      "views": 382988
     },
     {
       "source": "twitchmetrics_vod",
@@ -53466,7 +53442,7 @@
       "duration_label": "13:22:10",
       "duration_seconds": 48130,
       "title": "GTA VI \u201cAUDITOR\u201d RETURNS WITH BANK ACCOUNT UNLOCKED, PROMISES TO DETERMINE EXACT NUMBER OF CARS THAT CAN EXPLODE AT ONCE, SECRET MISSIONS",
-      "views": 365553
+      "views": 365566
     },
     {
       "source": "twitchmetrics_vod",
@@ -53476,7 +53452,7 @@
       "duration_label": "11:00:30",
       "duration_seconds": 39630,
       "title": "GTA VI VICE CITY LANDLORDS ADVISED TO EXPECT 36-YEAR-OLD MAN TESTING EVERY DOOR POSSIBLE FOR 'RESEARCH' - DOOR TO DOOR AUDITS BEGIN",
-      "views": 317709
+      "views": 317723
     },
     {
       "source": "twitchmetrics_vod",
@@ -53486,7 +53462,7 @@
       "duration_label": "04:00:10",
       "duration_seconds": 14410,
       "title": "GTA VI SPOILER FREE: VICE CITY RESIDENTS REQUEST END TO INSPECTIONS; AUDITOR REQUESTS ADDRESSES OF THOSE RESIDENTS. FINAL DAY OF AUDITS",
-      "views": 92328
+      "views": 92355
     },
     {
       "source": "twitchmetrics_vod",
@@ -53496,7 +53472,7 @@
       "duration_label": "04:17:30",
       "duration_seconds": 15450,
       "title": "!settitle TEARS OF THE KINGDOM FIRST PLAYTHROUGH: MAN WHO FINALLY BEAT GANON ASKED TO REPORT BACK TO WORK. SHRINE GUY PRETENDS ALL IS WELL.",
-      "views": 61001
+      "views": 61056
     },
     {
       "source": "twitchmetrics_vod",
@@ -53506,7 +53482,7 @@
       "duration_label": "06:13:51",
       "duration_seconds": 22431,
       "title": "PAYING HOMAGE TO THE LATE SIR MICHAEL CAINE , AND THEN BACK TO ZELDA: TEARS OF THE KINGDOM",
-      "views": 130993
+      "views": 131034
     },
     {
       "source": "twitchmetrics_vod",
@@ -53516,27 +53492,27 @@
       "duration_label": "09:08:20",
       "duration_seconds": 32900,
       "title": "ZELDA'S DISAPPEARANCE RECLASSIFIED AS 'SOMETHING SHE KEEPS DOING' - LINK TAKES BREAK FROM BUILDING CAR TO CRITICIZE HYLIAN SEARCH PARTY",
-      "views": 277544
+      "views": 277621
     },
     {
       "source": "twitchmetrics_vod",
       "precision": "exact_vod_time",
       "id": "2948135938",
       "started_at": "2026-12-03T17:38:55Z",
-      "duration_label": "02:14:22",
-      "duration_seconds": 8062,
+      "duration_label": "07:11:50",
+      "duration_seconds": 25910,
       "title": "NINTENDO CONFIRMS TEARS OF THE KINGDOM'S MOST ADVANCED SURVEYING EQUIPMENT IS STILL A MAN ON A STRING ; HYRULE DECLINES TO HIRE EXTRA HELP",
-      "views": 45
+      "views": 149943
     },
     {
-      "source": "twitch_vod",
+      "source": "twitchmetrics_vod",
       "precision": "exact_vod_time",
       "id": "2949120855",
       "started_at": "2026-12-04T18:59:48Z",
       "duration_label": "05:30:20",
       "duration_seconds": 19820,
       "title": "FRIDAY FUH DAY. BEGINNING TO SUSPECT ZELDA'S INTEREST IN ME IS ENTIRELY CONTINGENT ON THE COLLAPSE OF HER GOVERNMENT.",
-      "views": 166300
+      "views": 166236
     }
   ],
   "archive_grouped_dates": [
