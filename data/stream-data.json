@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-09T14:39:53Z",
-  "data_through": "2026-12-08T20:56:53Z",
+  "generated_at": "2026-12-10T05:30:21Z",
+  "data_through": "2026-12-09T16:03:54Z",
   "degraded_sources": [],
   "sources": {
-    "sullygnome_stream_table": 2554,
+    "sullygnome_stream_table": 2555,
     "twitchmetrics_stream_logs": 15,
     "twitchmetrics_vods": 41,
-    "exact_merged_rows": 42,
+    "exact_merged_rows": 43,
     "youtube_archive_segments": 1192,
     "youtube_archive_grouped_dates": 653
   },
   "stats": {
     "sully_gap_hours": {
-      "count": 2553,
-      "mean": 27.86,
+      "count": 2554,
+      "mean": 27.85,
       "median": 17.84,
       "max": 1197.0,
       "bins": {
         "0-12h": 491,
-        "12-24h": 1315,
+        "12-24h": 1316,
         "1-2d": 431,
         "2-3d": 179,
         "3-5d": 105,
@@ -27,9 +27,9 @@
       }
     },
     "exact_gap_hours": {
-      "count": 41,
-      "mean": 35.52,
-      "median": 24.56,
+      "count": 42,
+      "mean": 35.13,
+      "median": 24.43,
       "max": 127.96
     },
     "archive_gap_days": {
@@ -220,7 +220,7 @@
       "2026-09": 27,
       "2026-10": 23,
       "2026-11": 19,
-      "2026-12": 7
+      "2026-12": 8
     },
     "sully_yearly_counts": {
       "2017": 146,
@@ -232,13 +232,13 @@
       "2023": 235,
       "2024": 238,
       "2025": 233,
-      "2026": 218
+      "2026": 219
     },
     "dow_hour": {
       "dow": {
         "Mon": 459,
         "Tue": 419,
-        "Wed": 451,
+        "Wed": 452,
         "Thu": 401,
         "Fri": 365,
         "Sat": 249,
@@ -261,7 +261,7 @@
         "13": 10,
         "14": 12,
         "15": 23,
-        "16": 83,
+        "16": 84,
         "17": 185,
         "18": 190,
         "19": 192,
@@ -273,7 +273,7 @@
       "dow_ct": {
         "Mon": 450,
         "Tue": 436,
-        "Wed": 421,
+        "Wed": 422,
         "Thu": 409,
         "Fri": 358,
         "Sat": 221,
@@ -290,7 +290,7 @@
         "7": 4,
         "8": 9,
         "9": 20,
-        "10": 32,
+        "10": 33,
         "11": 121,
         "12": 194,
         "13": 202,
@@ -336,17 +336,17 @@
         "window_days": 730
       },
       "Wed": {
-        "n": 80,
-        "start_p10": 5.56,
-        "start_p25": 6.84,
-        "start_p50": 8.59,
-        "start_p75": 11.37,
-        "end_p50": 15.51,
-        "end_p90": 19.04,
-        "dur_p25": 4.38,
-        "dur_p50": 5.7,
-        "dur_p75": 6.9,
-        "active_rate": 0.76,
+        "n": 81,
+        "start_p10": 5.48,
+        "start_p25": 6.83,
+        "start_p50": 8.53,
+        "start_p75": 11.32,
+        "end_p50": 15.27,
+        "end_p90": 19.01,
+        "dur_p25": 4.4,
+        "dur_p50": 5.73,
+        "dur_p75": 6.87,
+        "active_rate": 0.769,
         "window_days": 730
       },
       "Thu": {
@@ -414,55 +414,55 @@
       ],
       [
         3,
-        6.31
+        6.3
       ],
       [
         6,
-        9.05
+        9.04
       ],
       [
         9,
-        10.58
+        10.57
       ],
       [
         12,
-        19.39
+        19.38
       ],
       [
         15,
-        33.61
+        33.63
       ],
       [
         18,
-        51.0
+        51.02
       ],
       [
         21,
-        64.24
+        64.25
       ],
       [
         24,
-        70.78
+        70.79
       ],
       [
         30,
-        74.58
+        74.59
       ],
       [
         36,
-        76.54
+        76.55
       ],
       [
         42,
-        81.98
+        81.99
       ],
       [
         48,
-        87.66
+        87.67
       ],
       [
         54,
-        89.07
+        89.08
       ],
       [
         60,
@@ -474,15 +474,15 @@
       ],
       [
         72,
-        94.63
+        94.64
       ],
       [
         84,
-        95.53
+        95.54
       ],
       [
         96,
-        97.41
+        97.42
       ],
       [
         108,
@@ -527,14 +527,9 @@
     ],
     "recent_gaps": [
       {
-        "gap_h": 14.3,
-        "started_at": "2026-11-10T18:18:24Z",
-        "game": "Just Chatting"
-      },
-      {
         "gap_h": 18.0,
         "started_at": "2026-11-11T20:14:32Z",
-        "game": "The Legend of Zelda: Ocarina of Time"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 16.7,
@@ -625,23 +620,14 @@
         "gap_h": 14.4,
         "started_at": "2026-12-08T20:56:53Z",
         "game": "Just Chatting"
+      },
+      {
+        "gap_h": 12.1,
+        "started_at": "2026-12-09T16:03:54Z",
+        "game": "Just Chatting"
       }
     ],
     "recent_streams": [
-      {
-        "started_at": "2026-11-04T21:21:04Z",
-        "ended_at_iso": "2026-11-05T03:45:00+00:00",
-        "games": [
-          "Just Chatting",
-          "World of Warcraft"
-        ],
-        "duration_h": 6.4,
-        "duration_label": "384 minutes",
-        "avg_viewers": 1905,
-        "peak_viewers": 2076,
-        "followers_gained": -69,
-        "followers_gained_source": null
-      },
       {
         "started_at": "2026-11-05T18:38:07Z",
         "ended_at_iso": "2026-11-06T00:00:00+00:00",
@@ -675,8 +661,8 @@
         "started_at": "2026-11-09T20:03:12Z",
         "ended_at_iso": "2026-11-10T04:00:00+00:00",
         "games": [
-          "Just Chatting",
-          "The Legend of Zelda: Ocarina of Time"
+          "The Legend of Zelda: Ocarina of Time",
+          "Just Chatting"
         ],
         "duration_h": 8.0,
         "duration_label": "477 minutes",
@@ -703,8 +689,8 @@
         "started_at": "2026-11-11T20:14:32Z",
         "ended_at_iso": "2026-11-12T02:45:00+00:00",
         "games": [
-          "The Legend of Zelda: Ocarina of Time",
           "Just Chatting",
+          "The Legend of Zelda: Ocarina of Time",
           "The Legend of Zelda: Breath of the Wild"
         ],
         "duration_h": 6.5,
@@ -966,16 +952,30 @@
         "peak_viewers": 2066,
         "followers_gained": -52,
         "followers_gained_source": null
+      },
+      {
+        "started_at": "2026-12-09T16:03:54Z",
+        "ended_at_iso": "2026-12-09T22:15:00+00:00",
+        "games": [
+          "Just Chatting",
+          "Red Dead Redemption II"
+        ],
+        "duration_h": 6.2,
+        "duration_label": "372 minutes",
+        "avg_viewers": 1526,
+        "peak_viewers": 2075,
+        "followers_gained": -26,
+        "followers_gained_source": null
       }
     ],
     "last_stream": {
-      "started_at": "2026-12-08T20:56:53Z",
-      "ended_at_iso": "2026-12-09T04:00:00+00:00",
+      "started_at": "2026-12-09T16:03:54Z",
+      "ended_at_iso": "2026-12-09T22:15:00+00:00",
       "games": [
         "Just Chatting",
         "Red Dead Redemption II"
       ],
-      "duration_label": "424 minutes"
+      "duration_label": "372 minutes"
     },
     "semantic_analysis": {
       "title_analysis": {
@@ -1081,16 +1081,16 @@
         "categories": {
           "Just Chatting only": {
             "count": 489,
-            "share": 19.2,
+            "share": 19.1,
             "median_gap_hours": 26.64,
             "p90_gap_hours": 72.66,
             "avg_viewers": 3707.0
           },
           "Other games": {
-            "count": 709,
+            "count": 710,
             "share": 27.8,
-            "median_gap_hours": 25.17,
-            "p90_gap_hours": 72.21,
+            "median_gap_hours": 25.16,
+            "p90_gap_hours": 72.2,
             "avg_viewers": 2429.0
           },
           "Social sandbox/RP": {
@@ -1118,7 +1118,7 @@
         "top_games": [
           {
             "game": "Just Chatting",
-            "count": 1663
+            "count": 1664
           },
           {
             "game": "Grand Theft Auto V",
@@ -1170,10 +1170,10 @@
     "live_stream": null,
     "last_live_seen": "2026-12-09T02:02:16Z",
     "followers": {
-      "total": 651753,
-      "as_of": "2026-12-09T14:39:36Z",
-      "gained_7d": -299,
-      "snapshots": 380
+      "total": 651701,
+      "as_of": "2026-12-10T05:30:07Z",
+      "gained_7d": -351,
+      "snapshots": 381
     }
   },
   "follower_snapshots": [
@@ -2696,6 +2696,10 @@
     [
       "2026-12-09T14:39:36Z",
       651753
+    ],
+    [
+      "2026-12-10T05:30:07Z",
+      651701
     ]
   ],
   "sully_streams": [
@@ -3736,8 +3740,8 @@
       "duration_seconds": 9900,
       "title": null,
       "games": [
-        "IRL",
         "BioShock Infinite",
+        "IRL",
         "Grand Theft Auto V"
       ],
       "avg_viewers": 29,
@@ -4318,8 +4322,8 @@
       "duration_seconds": 11700,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "IRL"
+        "IRL",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 64,
       "peak_viewers": 85,
@@ -4338,8 +4342,8 @@
       "duration_seconds": 12600,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "IRL"
+        "IRL",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 38,
       "peak_viewers": 44,
@@ -9662,9 +9666,9 @@
       "duration_seconds": 27900,
       "title": null,
       "games": [
+        "Unlisted on Twitch",
         "Grand Theft Auto V",
-        "IRL",
-        "Unlisted on Twitch"
+        "IRL"
       ],
       "avg_viewers": 123,
       "peak_viewers": 199,
@@ -14316,9 +14320,9 @@
       "duration_seconds": 24480,
       "title": null,
       "games": [
+        "Grand Theft Auto V",
         "Just Chatting",
-        "Jump King",
-        "Grand Theft Auto V"
+        "Jump King"
       ],
       "avg_viewers": 2222,
       "peak_viewers": 3860,
@@ -15682,11 +15686,11 @@
       "duration_seconds": 21060,
       "title": null,
       "games": [
+        "Grand Theft Auto V",
         "Getting Over It with Bennett Foddy",
         "60 Seconds!",
-        "Outlast",
-        "Grand Theft Auto V",
-        "egg is broken. heart is too."
+        "egg is broken. heart is too.",
+        "Outlast"
       ],
       "avg_viewers": 1582,
       "peak_viewers": 2348,
@@ -17253,8 +17257,8 @@
       "duration_seconds": 15360,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1600,
       "peak_viewers": 2451,
@@ -17353,8 +17357,8 @@
       "duration_seconds": 41940,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1938,
       "peak_viewers": 2948,
@@ -17565,8 +17569,8 @@
       "duration_seconds": 5100,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Red Dead Redemption II"
+        "Red Dead Redemption II",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1624,
       "peak_viewers": 2036,
@@ -17681,8 +17685,8 @@
       "duration_seconds": 18420,
       "title": null,
       "games": [
-        "Just Chatting",
         "Grand Theft Auto V",
+        "Just Chatting",
         "Totally Accurate Battle Simulator",
         "Human: Fall Flat"
       ],
@@ -17995,8 +17999,8 @@
       "duration_seconds": 26880,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 2451,
       "peak_viewers": 4200,
@@ -18522,8 +18526,8 @@
       "duration_seconds": 25560,
       "title": null,
       "games": [
-        "Internet Cafe Simulator",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Internet Cafe Simulator"
       ],
       "avg_viewers": 1621,
       "peak_viewers": 2159,
@@ -21025,8 +21029,8 @@
       "duration_seconds": 6360,
       "title": null,
       "games": [
-        "Blackjack",
         "Just Chatting",
+        "Blackjack",
         "Grand Theft Auto V"
       ],
       "avg_viewers": 848,
@@ -21189,8 +21193,8 @@
       "games": [
         "Grand Theft Auto V",
         "Poker",
-        "Watch Parties",
-        "Just Chatting"
+        "Just Chatting",
+        "Watch Parties"
       ],
       "avg_viewers": 1121,
       "peak_viewers": 1672,
@@ -21311,8 +21315,8 @@
       "duration_seconds": 33240,
       "title": null,
       "games": [
-        "Unlisted on Twitch",
         "Just Chatting",
+        "Unlisted on Twitch",
         "Grand Theft Auto V"
       ],
       "avg_viewers": 1074,
@@ -21371,9 +21375,9 @@
       "title": null,
       "games": [
         "Grand Theft Auto V",
+        "Just Chatting",
         "Command &amp; Conquer Remastered Collection",
-        "\u5922\u4e09\u570b",
-        "Just Chatting"
+        "\u5922\u4e09\u570b"
       ],
       "avg_viewers": 1396,
       "peak_viewers": 1848,
@@ -26846,8 +26850,8 @@
       "duration_seconds": 33360,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 2600,
       "peak_viewers": 3710,
@@ -26866,8 +26870,8 @@
       "duration_seconds": 56340,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 3293,
       "peak_viewers": 4989,
@@ -27500,8 +27504,8 @@
         "Grand Theft Auto V",
         "Ranch Simulator",
         "OBEY",
-        "SCP: Terminal",
         "Friday the 13th: The Game",
+        "SCP: Terminal",
         "Can't Drive This"
       ],
       "avg_viewers": 1396,
@@ -29320,8 +29324,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Haunt Chaser",
-        "Olympic Games Tokyo 2020: The Official Video Game"
+        "Olympic Games Tokyo 2020: The Official Video Game",
+        "Haunt Chaser"
       ],
       "avg_viewers": 2075,
       "peak_viewers": 2956,
@@ -29697,8 +29701,8 @@
       "duration_seconds": 23100,
       "title": null,
       "games": [
-        "Road 96",
         "Just Chatting",
+        "Road 96",
         "Twelve Minutes"
       ],
       "avg_viewers": 2112,
@@ -29758,8 +29762,8 @@
       "duration_seconds": 53220,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Risk of Rain 2"
+        "Risk of Rain 2",
+        "Just Chatting"
       ],
       "avg_viewers": 2006,
       "peak_viewers": 3606,
@@ -29778,9 +29782,9 @@
       "duration_seconds": 45780,
       "title": null,
       "games": [
-        "Just Chatting",
         "Risk of Rain 2",
-        "Warcraft III"
+        "Warcraft III",
+        "Just Chatting"
       ],
       "avg_viewers": 2154,
       "peak_viewers": 6001,
@@ -29858,11 +29862,11 @@
       "duration_seconds": 24060,
       "title": null,
       "games": [
+        "Hades",
         "Just Chatting",
         "PowerWash Simulator",
         "Lawn Mowing Simulator",
-        "Farming Simulator 19",
-        "Hades"
+        "Farming Simulator 19"
       ],
       "avg_viewers": 1781,
       "peak_viewers": 2302,
@@ -30924,10 +30928,10 @@
       "duration_seconds": 33240,
       "title": null,
       "games": [
-        "RimWorld",
         "Just Chatting",
         "Propnight",
-        "Goat Simulator"
+        "Goat Simulator",
+        "RimWorld"
       ],
       "avg_viewers": 3506,
       "peak_viewers": 17469,
@@ -32098,9 +32102,9 @@
       "duration_seconds": 14280,
       "title": null,
       "games": [
-        "Guardian Tales",
         "Just Chatting",
-        "Highrise City"
+        "Highrise City",
+        "Guardian Tales"
       ],
       "avg_viewers": 1517,
       "peak_viewers": 2437,
@@ -32915,10 +32919,10 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Ultimate Epic Battle Simulator 2",
         "Planet Crafter",
         "Little Nightmares II",
-        "The Quarry"
+        "The Quarry",
+        "Ultimate Epic Battle Simulator 2"
       ],
       "avg_viewers": 2291,
       "peak_viewers": 3494,
@@ -34702,9 +34706,9 @@
         "Warhammer 40,000: Darktide",
         "Just Chatting",
         "Goat Simulator 3",
+        "Farmer's Life",
         "Dwarf Fortress",
-        "Fall Guys",
-        "Farmer's Life"
+        "Fall Guys"
       ],
       "avg_viewers": 1936,
       "peak_viewers": 2503,
@@ -37486,8 +37490,8 @@
       "duration_seconds": 28440,
       "title": null,
       "games": [
-        "Old School RuneScape",
         "Just Chatting",
+        "Old School RuneScape",
         "NARAKA: BLADEPOINT"
       ],
       "avg_viewers": 1416,
@@ -38482,8 +38486,8 @@
       "duration_seconds": 26040,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 3488,
       "peak_viewers": 6636,
@@ -39007,8 +39011,8 @@
       "duration_seconds": 34680,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 3078,
       "peak_viewers": 6406,
@@ -41323,9 +41327,9 @@
       "duration_seconds": 18780,
       "title": null,
       "games": [
+        "Star Citizen",
         "Just Chatting",
-        "Manor Lords",
-        "Star Citizen"
+        "Manor Lords"
       ],
       "avg_viewers": 3102,
       "peak_viewers": 6049,
@@ -42912,8 +42916,8 @@
       "duration_seconds": 43560,
       "title": null,
       "games": [
-        "TCG Card Shop Simulator",
-        "Just Chatting"
+        "Just Chatting",
+        "TCG Card Shop Simulator"
       ],
       "avg_viewers": 3118,
       "peak_viewers": 5231,
@@ -43011,8 +43015,8 @@
       "duration_seconds": 19320,
       "title": null,
       "games": [
-        "TCG Card Shop Simulator",
         "Just Chatting",
+        "TCG Card Shop Simulator",
         "KILL KNIGHT"
       ],
       "avg_viewers": 1869,
@@ -43248,10 +43252,10 @@
       "duration_seconds": 25500,
       "title": null,
       "games": [
-        "TCG Card Shop Simulator",
         "Just Chatting",
         "Backyard Baseball 2001",
         "The Long Drive",
+        "TCG Card Shop Simulator",
         "Old School RuneScape"
       ],
       "avg_viewers": 1170,
@@ -43271,9 +43275,9 @@
       "duration_seconds": 35160,
       "title": null,
       "games": [
-        "Old School RuneScape",
         "Just Chatting",
-        "Claws &amp; Chaos"
+        "Claws &amp; Chaos",
+        "Old School RuneScape"
       ],
       "avg_viewers": 1773,
       "peak_viewers": 4134,
@@ -43703,8 +43707,8 @@
       "duration_seconds": 34320,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 991,
       "peak_viewers": 1549,
@@ -43723,8 +43727,8 @@
       "duration_seconds": 22080,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 1117,
       "peak_viewers": 1532,
@@ -43762,8 +43766,8 @@
       "duration_seconds": 48000,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 1869,
       "peak_viewers": 3259,
@@ -43782,8 +43786,8 @@
       "duration_seconds": 35340,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 1696,
       "peak_viewers": 3866,
@@ -43802,9 +43806,9 @@
       "duration_seconds": 31860,
       "title": null,
       "games": [
-        "World of Warcraft",
         "Just Chatting",
-        "King Arthur: Legends Rise"
+        "King Arthur: Legends Rise",
+        "World of Warcraft"
       ],
       "avg_viewers": 2072,
       "peak_viewers": 3462,
@@ -44141,8 +44145,8 @@
       "duration_seconds": 23040,
       "title": null,
       "games": [
-        "Baldur's Gate 3",
-        "Just Chatting"
+        "Just Chatting",
+        "Baldur's Gate 3"
       ],
       "avg_viewers": 2255,
       "peak_viewers": 2925,
@@ -46279,8 +46283,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Crystal of Atlan",
-        "Star Wars Battlefront II"
+        "Star Wars Battlefront II",
+        "Crystal of Atlan"
       ],
       "avg_viewers": 3763,
       "peak_viewers": 6530,
@@ -48384,8 +48388,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Ultimate Epic Battle Simulator 2",
-        "Minecraft"
+        "Minecraft",
+        "Ultimate Epic Battle Simulator 2"
       ],
       "avg_viewers": 3549,
       "peak_viewers": 4373,
@@ -50033,8 +50037,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Weed Shop 4: Highland",
-        "Retro Rewind: Video Store Simulator"
+        "Retro Rewind: Video Store Simulator",
+        "Weed Shop 4: Highland"
       ],
       "avg_viewers": 2815,
       "peak_viewers": 4742,
@@ -51731,8 +51735,8 @@
       "duration_seconds": 46800,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1906,
       "peak_viewers": 2185,
@@ -51811,8 +51815,8 @@
       "duration_seconds": 20400,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1755,
       "peak_viewers": 2172,
@@ -51931,8 +51935,8 @@
       "duration_seconds": 20580,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1805,
       "peak_viewers": 2179,
@@ -51951,8 +51955,8 @@
       "duration_seconds": 24120,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1926,
       "peak_viewers": 2165,
@@ -51971,8 +51975,8 @@
       "duration_seconds": 28500,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1669,
       "peak_viewers": 2172,
@@ -52030,8 +52034,8 @@
       "duration_seconds": 43560,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Rust"
+        "Rust",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1921,
       "peak_viewers": 2174,
@@ -52091,8 +52095,8 @@
       "duration_seconds": 40260,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1898,
       "peak_viewers": 2176,
@@ -52228,8 +52232,8 @@
       "duration_seconds": 40020,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1877,
       "peak_viewers": 2085,
@@ -52306,8 +52310,8 @@
       "duration_seconds": 26940,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1887,
       "peak_viewers": 2082,
@@ -52602,10 +52606,10 @@
       "duration_seconds": 31380,
       "title": null,
       "games": [
+        "Moon Sweepers",
         "Just Chatting",
         "Grand Theft Auto V",
         "Crack",
-        "Moon Sweepers",
         "Nivalis Nights"
       ],
       "avg_viewers": 1929,
@@ -52706,8 +52710,8 @@
       "duration_seconds": 28620,
       "title": null,
       "games": [
-        "Just Chatting",
-        "The Legend of Zelda: Ocarina of Time"
+        "The Legend of Zelda: Ocarina of Time",
+        "Just Chatting"
       ],
       "avg_viewers": 1921,
       "peak_viewers": 2075,
@@ -52746,8 +52750,8 @@
       "duration_seconds": 23460,
       "title": null,
       "games": [
-        "The Legend of Zelda: Ocarina of Time",
         "Just Chatting",
+        "The Legend of Zelda: Ocarina of Time",
         "The Legend of Zelda: Breath of the Wild"
       ],
       "avg_viewers": 1910,
@@ -53116,6 +53120,26 @@
       "followers_gained": -52,
       "view_minutes": 818744,
       "stream_url": "https://sullygnome.com/channel/stream/322663816282",
+      "range": "2026"
+    },
+    {
+      "source": "sullygnome_stream_table",
+      "precision": "exact_utc_start",
+      "id": "322674461402",
+      "started_at": "2026-12-09T16:03:54Z",
+      "ended_at": "Wednesday 9th December 2026 22:15",
+      "duration_label": "372 minutes",
+      "duration_seconds": 22320,
+      "title": null,
+      "games": [
+        "Just Chatting",
+        "Red Dead Redemption II"
+      ],
+      "avg_viewers": 1526,
+      "peak_viewers": 2075,
+      "followers_gained": -26,
+      "view_minutes": 567672,
+      "stream_url": "https://sullygnome.com/channel/stream/322674461402",
       "range": "2026"
     }
   ],
@@ -53568,7 +53592,17 @@
       "duration_label": "07:08:00",
       "duration_seconds": 25680,
       "title": "RED DEAD REDEMPTION 2: MAN WITH $15 HORSE BEGINS TO UNDERSTAND WHY DUTCH KEEPS ASKING FOR MONEY",
-      "views": 144091
+      "views": 144203
+    },
+    {
+      "source": "twitch_vod",
+      "precision": "exact_vod_time",
+      "id": "2953875121",
+      "started_at": "2026-12-09T16:03:59Z",
+      "duration_label": "06:15:20",
+      "duration_seconds": 22520,
+      "title": "RDR2: ARTHUR MORGAN RECLASSIFIES RELATIONSHIP WITH MARY AS VOLUNTEER; MR. MORGAN UPON BEING COUGHED ON, SEEKS MEDICAL ADVICE AT LOCAL SALOON",
+      "views": 85340
     }
   ],
   "archive_grouped_dates": [
@@ -63259,7 +63293,7 @@
       "precision": "stream_date_only",
       "date": "2026-09-22",
       "segment_count": 1,
-      "duration_seconds_sum": 22041,
+      "duration_seconds_sum": 22040,
       "primary_title": "Cyr plays GTA NoPixel V Roleplay #012 - [09/22/2026]",
       "titles": [
         "Cyr plays GTA NoPixel V Roleplay #012 - [09/22/2026]"
@@ -63513,7 +63547,7 @@
       "precision": "stream_date_only",
       "date": "2026-10-19",
       "segment_count": 1,
-      "duration_seconds_sum": 34963,
+      "duration_seconds_sum": 34962,
       "primary_title": "Cyr plays GTA NoPixel V Roleplay #031 - [10/19/2026]",
       "titles": [
         "Cyr plays GTA NoPixel V Roleplay #031 - [10/19/2026]"
