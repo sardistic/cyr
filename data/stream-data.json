@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-12T19:57:44Z",
+  "generated_at": "2026-12-13T08:25:45Z",
   "data_through": "2026-12-11T18:25:36Z",
-  "degraded_sources": [],
+  "degraded_sources": [
+    "sullygnome: Could not find SullyGnome PageInfo (http 403, 5469 bytes, title='Just a moment...', head='<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam')"
+  ],
   "sources": {
     "sullygnome_stream_table": 2557,
     "twitchmetrics_stream_logs": 15,
@@ -1169,29 +1171,13 @@
     "live_stream": null,
     "last_live_seen": "2026-12-09T02:02:16Z",
     "followers": {
-      "total": 651555,
-      "as_of": "2026-12-12T19:57:26Z",
-      "gained_7d": -335,
-      "snapshots": 379
+      "total": 651543,
+      "as_of": "2026-12-13T08:25:32Z",
+      "gained_7d": -323,
+      "snapshots": 376
     }
   },
   "follower_snapshots": [
-    [
-      "2026-09-13T21:01:57Z",
-      651352
-    ],
-    [
-      "2026-09-13T23:19:55Z",
-      651352
-    ],
-    [
-      "2026-09-14T01:23:40Z",
-      651361
-    ],
-    [
-      "2026-09-14T06:45:52Z",
-      651438
-    ],
     [
       "2026-09-14T13:40:57Z",
       651438
@@ -2691,6 +2677,10 @@
     [
       "2026-12-12T19:57:26Z",
       651555
+    ],
+    [
+      "2026-12-13T08:25:32Z",
+      651543
     ]
   ],
   "sully_streams": [
@@ -53623,7 +53613,7 @@
       "duration_label": "07:19:30",
       "duration_seconds": 26370,
       "title": "RDR2 1ST PLAYTHROUGH UNTIL GAME AWARDS BINGO; EMOTIONALLY PREPARING FOR ANNOUNCEMENTS OF FUTURE ANNOUNCEMENTS WITH SINGLE PIANO NOTE INTROS",
-      "views": 151106
+      "views": 151145
     },
     {
       "source": "twitch_vod",
@@ -53633,7 +53623,7 @@
       "duration_label": "02:55:00",
       "duration_seconds": 10500,
       "title": "PATH OF EXILE, AM I GOOD AT IT? WE SHALL FIND OUT 12PM CENTRAL",
-      "views": 61671
+      "views": 62000
     }
   ],
   "archive_grouped_dates": [
