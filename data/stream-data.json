@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-13T08:25:45Z",
+  "generated_at": "2026-12-14T00:00:13Z",
   "data_through": "2026-12-11T18:25:36Z",
   "degraded_sources": [
-    "sullygnome: Could not find SullyGnome PageInfo (http 403, 5469 bytes, title='Just a moment...', head='<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam')"
+    "sullygnome: Could not find SullyGnome PageInfo (http 403, 5462 bytes, title='Just a moment...', head='<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam')",
+    "twitch_vod_games: GQL errors: [{'message': 'service error', 'path': ['user', 'videos']}]"
   ],
   "sources": {
     "sullygnome_stream_table": 2557,
@@ -1171,25 +1172,13 @@
     "live_stream": null,
     "last_live_seen": "2026-12-09T02:02:16Z",
     "followers": {
-      "total": 651543,
-      "as_of": "2026-12-13T08:25:32Z",
-      "gained_7d": -323,
-      "snapshots": 376
+      "total": 651508,
+      "as_of": "2026-12-14T00:00:01Z",
+      "gained_7d": -345,
+      "snapshots": 374
     }
   },
   "follower_snapshots": [
-    [
-      "2026-09-14T13:40:57Z",
-      651438
-    ],
-    [
-      "2026-09-14T19:03:10Z",
-      651425
-    ],
-    [
-      "2026-09-14T22:38:23Z",
-      651528
-    ],
     [
       "2026-09-15T01:11:20Z",
       651573
@@ -2681,6 +2670,10 @@
     [
       "2026-12-13T08:25:32Z",
       651543
+    ],
+    [
+      "2026-12-14T00:00:01Z",
+      651508
     ]
   ],
   "sully_streams": [
@@ -53613,7 +53606,7 @@
       "duration_label": "07:19:30",
       "duration_seconds": 26370,
       "title": "RDR2 1ST PLAYTHROUGH UNTIL GAME AWARDS BINGO; EMOTIONALLY PREPARING FOR ANNOUNCEMENTS OF FUTURE ANNOUNCEMENTS WITH SINGLE PIANO NOTE INTROS",
-      "views": 151145
+      "views": 151180
     },
     {
       "source": "twitch_vod",
@@ -53623,7 +53616,7 @@
       "duration_label": "02:55:00",
       "duration_seconds": 10500,
       "title": "PATH OF EXILE, AM I GOOD AT IT? WE SHALL FIND OUT 12PM CENTRAL",
-      "views": 62000
+      "views": 62298
     }
   ],
   "archive_grouped_dates": [
