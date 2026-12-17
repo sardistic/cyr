@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-17T10:19:09Z",
+  "generated_at": "2026-12-17T16:48:35Z",
   "data_through": "2026-12-16T20:50:52Z",
-  "degraded_sources": [],
+  "degraded_sources": [
+    "sullygnome: Could not find SullyGnome PageInfo (http 403, 5475 bytes, title='Just a moment...', head='<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam')"
+  ],
   "sources": {
     "sullygnome_stream_table": 2560,
     "twitchmetrics_stream_logs": 15,
@@ -1166,21 +1168,13 @@
     "live_stream": null,
     "last_live_seen": "2026-12-16T23:11:12Z",
     "followers": {
-      "total": 651305,
-      "as_of": "2026-12-17T10:18:58Z",
-      "gained_7d": -396,
-      "snapshots": 361
+      "total": 651300,
+      "as_of": "2026-12-17T16:48:22Z",
+      "gained_7d": -401,
+      "snapshots": 360
     }
   },
   "follower_snapshots": [
-    [
-      "2026-09-18T11:38:15Z",
-      651950
-    ],
-    [
-      "2026-09-18T15:57:04Z",
-      651949
-    ],
     [
       "2026-09-18T18:55:39Z",
       651961
@@ -2616,6 +2610,10 @@
     [
       "2026-12-17T10:18:58Z",
       651305
+    ],
+    [
+      "2026-12-17T16:48:22Z",
+      651300
     ]
   ],
   "sully_streams": [
@@ -53607,7 +53605,7 @@
       "duration_label": "02:25:01",
       "duration_seconds": 8701,
       "title": "Welcome to IRL Inn Day 7 #ad | !IRLInn",
-      "views": 27769
+      "views": 27855
     }
   ],
   "archive_grouped_dates": [
