@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:30:24Z",
+  "generated_at": "2026-12-19T20:29:26Z",
   "data_through": "2026-12-18T20:50:33Z",
   "degraded_sources": [],
   "sources": {
@@ -7,8 +7,8 @@
     "twitchmetrics_stream_logs": 15,
     "twitchmetrics_vods": 41,
     "exact_merged_rows": 44,
-    "youtube_archive_segments": 1192,
-    "youtube_archive_grouped_dates": 653
+    "youtube_archive_segments": 1173,
+    "youtube_archive_grouped_dates": 646
   },
   "stats": {
     "sully_gap_hours": {
@@ -33,23 +33,23 @@
       "max": 127.96
     },
     "archive_gap_days": {
-      "count": 652,
-      "mean": 2.63,
-      "median": 1.0,
+      "count": 645,
+      "mean": 2.66,
+      "median": 1,
       "max": 122,
       "bins": {
-        "1": 361,
+        "1": 354,
         "2": 120,
         "3": 62,
-        "4-5": 62,
-        "6-7": 20,
+        "4-5": 61,
+        "6-7": 21,
         "8-14": 15,
         "15+": 12
       }
     },
     "archive_monthly_counts": {
       "2022-03": 1,
-      "2022-07": 2,
+      "2022-07": 7,
       "2022-08": 2,
       "2022-09": 8,
       "2022-10": 8,
@@ -86,7 +86,7 @@
       "2025-06": 14,
       "2025-07": 12,
       "2025-08": 22,
-      "2025-09": 19,
+      "2025-09": 7,
       "2025-10": 16,
       "2025-11": 16,
       "2025-12": 14,
@@ -529,17 +529,17 @@
       {
         "gap_h": 17.8,
         "started_at": "2026-11-19T18:20:28Z",
-        "game": "Grand Theft Auto VI"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 10.5,
         "started_at": "2026-11-20T19:00:41Z",
-        "game": "Grand Theft Auto VI"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 59.0,
         "started_at": "2026-11-23T18:14:24Z",
-        "game": "Grand Theft Auto VI"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 12.5,
@@ -579,12 +579,12 @@
       {
         "gap_h": 69.4,
         "started_at": "2026-12-07T21:55:39Z",
-        "game": "Just Chatting"
+        "game": "Red Dead Redemption II"
       },
       {
         "gap_h": 14.4,
         "started_at": "2026-12-08T20:56:53Z",
-        "game": "Just Chatting"
+        "game": "Red Dead Redemption II"
       },
       {
         "gap_h": 12.1,
@@ -604,7 +604,7 @@
       {
         "gap_h": 52.1,
         "started_at": "2026-12-14T01:18:19Z",
-        "game": "Just Chatting"
+        "game": "Red Dead Redemption II"
       },
       {
         "gap_h": 19.6,
@@ -688,8 +688,8 @@
         "started_at": "2026-11-19T18:20:28Z",
         "ended_at_iso": "2026-11-20T08:30:00+00:00",
         "games": [
-          "Grand Theft Auto VI",
-          "Just Chatting"
+          "Just Chatting",
+          "Grand Theft Auto VI"
         ],
         "duration_h": 14.2,
         "duration_label": "850 minutes",
@@ -702,8 +702,8 @@
         "started_at": "2026-11-20T19:00:41Z",
         "ended_at_iso": "2026-11-21T07:15:00+00:00",
         "games": [
-          "Grand Theft Auto VI",
-          "Just Chatting"
+          "Just Chatting",
+          "Grand Theft Auto VI"
         ],
         "duration_h": 12.2,
         "duration_label": "735 minutes",
@@ -716,8 +716,8 @@
         "started_at": "2026-11-23T18:14:24Z",
         "ended_at_iso": "2026-11-24T07:30:00+00:00",
         "games": [
-          "Grand Theft Auto VI",
-          "Just Chatting"
+          "Just Chatting",
+          "Grand Theft Auto VI"
         ],
         "duration_h": 13.3,
         "duration_label": "796 minutes",
@@ -829,8 +829,8 @@
         "started_at": "2026-12-07T21:55:39Z",
         "ended_at_iso": "2026-12-08T06:30:00+00:00",
         "games": [
-          "Just Chatting",
-          "Red Dead Redemption II"
+          "Red Dead Redemption II",
+          "Just Chatting"
         ],
         "duration_h": 8.6,
         "duration_label": "515 minutes",
@@ -843,8 +843,8 @@
         "started_at": "2026-12-08T20:56:53Z",
         "ended_at_iso": "2026-12-09T04:00:00+00:00",
         "games": [
-          "Just Chatting",
-          "Red Dead Redemption II"
+          "Red Dead Redemption II",
+          "Just Chatting"
         ],
         "duration_h": 7.1,
         "duration_label": "424 minutes",
@@ -899,9 +899,9 @@
         "started_at": "2026-12-14T01:18:19Z",
         "ended_at_iso": "2026-12-14T06:15:00+00:00",
         "games": [
+          "Red Dead Redemption II",
           "Just Chatting",
-          "EXODUS",
-          "Red Dead Redemption II"
+          "EXODUS"
         ],
         "duration_h": 5.0,
         "duration_label": "297 minutes",
@@ -973,7 +973,7 @@
     },
     "semantic_analysis": {
       "title_analysis": {
-        "sample_size": 652,
+        "sample_size": 645,
         "features": {
           "challenge": {
             "count": 19,
@@ -982,9 +982,9 @@
             "p90_gap_days": 4.2
           },
           "collab": {
-            "count": 200,
-            "share": 30.7,
-            "median_gap_days": 2.0,
+            "count": 195,
+            "share": 30.2,
+            "median_gap_days": 2,
             "p90_gap_days": 5.0
           },
           "event_drops": {
@@ -995,20 +995,20 @@
           },
           "food_cooking": {
             "count": 106,
-            "share": 16.3,
+            "share": 16.4,
             "median_gap_days": 1.0,
             "p90_gap_days": 5.0
           },
           "gameplay_arc": {
-            "count": 394,
-            "share": 60.4,
+            "count": 386,
+            "share": 59.8,
             "median_gap_days": 1.0,
             "p90_gap_days": 4.0
           },
           "recovery_risk": {
-            "count": 38,
-            "share": 5.8,
-            "median_gap_days": 2.0,
+            "count": 37,
+            "share": 5.7,
+            "median_gap_days": 1,
             "p90_gap_days": 5.0
           },
           "return_marker": {
@@ -1019,28 +1019,28 @@
           },
           "travel_irl": {
             "count": 49,
-            "share": 7.5,
+            "share": 7.6,
             "median_gap_days": 2,
             "p90_gap_days": 5.0
           },
           "unclassified": {
-            "count": 99,
-            "share": 15.2,
-            "median_gap_days": 1,
+            "count": 100,
+            "share": 15.5,
+            "median_gap_days": 1.0,
             "p90_gap_days": 5.0
           }
         },
         "sentiment": {
           "negative": {
             "count": 34,
-            "share": 5.2,
+            "share": 5.3,
             "median_gap_days": 1.0,
             "p90_gap_days": 4.0
           },
           "neutral": {
-            "count": 612,
-            "share": 93.9,
-            "median_gap_days": 1.0,
+            "count": 605,
+            "share": 93.8,
+            "median_gap_days": 1,
             "p90_gap_days": 5.0
           },
           "positive": {
@@ -1052,20 +1052,20 @@
         },
         "intensity": {
           "high": {
-            "count": 43,
-            "share": 6.6,
-            "median_gap_days": 1,
+            "count": 42,
+            "share": 6.5,
+            "median_gap_days": 1.0,
             "p90_gap_days": 2.0
           },
           "low": {
-            "count": 241,
-            "share": 37.0,
+            "count": 243,
+            "share": 37.7,
             "median_gap_days": 1,
-            "p90_gap_days": 6.0
+            "p90_gap_days": 5.8
           },
           "medium": {
-            "count": 368,
-            "share": 56.4,
+            "count": 360,
+            "share": 55.8,
             "median_gap_days": 1.0,
             "p90_gap_days": 4.0
           }
@@ -1164,17 +1164,13 @@
     "live_stream": null,
     "last_live_seen": "2026-12-18T21:39:09Z",
     "followers": {
-      "total": 651192,
-      "as_of": "2026-12-19T17:30:10Z",
-      "gained_7d": -405,
+      "total": 651184,
+      "as_of": "2026-12-19T20:29:08Z",
+      "gained_7d": -371,
       "snapshots": 356
     }
   },
   "follower_snapshots": [
-    [
-      "2026-09-20T18:00:32Z",
-      652008
-    ],
     [
       "2026-09-20T20:43:38Z",
       652008
@@ -2594,6 +2590,10 @@
     [
       "2026-12-19T17:30:10Z",
       651192
+    ],
+    [
+      "2026-12-19T20:29:08Z",
+      651184
     ]
   ],
   "sully_streams": [
@@ -4451,8 +4451,8 @@
       "duration_seconds": 9000,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "IRL"
+        "IRL",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 89,
       "peak_viewers": 110,
@@ -9660,8 +9660,8 @@
       "games": [
         "Grand Theft Auto V",
         "Marbles on Stream",
-        "Domina",
-        "IRL"
+        "IRL",
+        "Domina"
       ],
       "avg_viewers": 126,
       "peak_viewers": 296,
@@ -10294,8 +10294,8 @@
       "duration_seconds": 54000,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 153,
       "peak_viewers": 293,
@@ -13497,8 +13497,8 @@
       "duration_seconds": 56100,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1341,
       "peak_viewers": 3129,
@@ -20842,9 +20842,9 @@
       "duration_seconds": 21300,
       "title": null,
       "games": [
-        "Just Chatting",
         "Grand Theft Auto V",
-        "Poker"
+        "Poker",
+        "Just Chatting"
       ],
       "avg_viewers": 1112,
       "peak_viewers": 1658,
@@ -21269,9 +21269,9 @@
       "title": null,
       "games": [
         "Grand Theft Auto V",
+        "Just Chatting",
         "Command &amp; Conquer Remastered Collection",
-        "\u5922\u4e09\u570b",
-        "Just Chatting"
+        "\u5922\u4e09\u570b"
       ],
       "avg_viewers": 1396,
       "peak_viewers": 1848,
@@ -23581,8 +23581,8 @@
       "duration_seconds": 23460,
       "title": null,
       "games": [
-        "House Flipper",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "House Flipper"
       ],
       "avg_viewers": 1138,
       "peak_viewers": 1619,
@@ -23640,8 +23640,8 @@
       "duration_seconds": 28500,
       "title": null,
       "games": [
-        "Phasmophobia",
-        "Just Chatting"
+        "Just Chatting",
+        "Phasmophobia"
       ],
       "avg_viewers": 2033,
       "peak_viewers": 2936,
@@ -26744,8 +26744,8 @@
       "duration_seconds": 33360,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 2600,
       "peak_viewers": 3710,
@@ -27398,8 +27398,8 @@
         "Grand Theft Auto V",
         "Ranch Simulator",
         "OBEY",
-        "SCP: Terminal",
         "Friday the 13th: The Game",
+        "SCP: Terminal",
         "Can't Drive This"
       ],
       "avg_viewers": 1396,
@@ -27584,10 +27584,10 @@
       "duration_seconds": 61680,
       "title": null,
       "games": [
+        "For the King",
         "Just Chatting",
         "Grand Theft Auto V",
-        "Sea of Thieves",
-        "For the King"
+        "Sea of Thieves"
       ],
       "avg_viewers": 3104,
       "peak_viewers": 7728,
@@ -27647,8 +27647,8 @@
       "duration_seconds": 27420,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Sea of Thieves"
+        "Sea of Thieves",
+        "Just Chatting"
       ],
       "avg_viewers": 2764,
       "peak_viewers": 4289,
@@ -27792,8 +27792,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Rolled Out!",
-        "Sea of Thieves"
+        "Sea of Thieves",
+        "Rolled Out!"
       ],
       "avg_viewers": 1955,
       "peak_viewers": 2363,
@@ -27874,8 +27874,8 @@
       "games": [
         "Just Chatting",
         "Sea of Thieves",
-        "The Door in the Basement",
-        "Chivalry 2"
+        "Chivalry 2",
+        "The Door in the Basement"
       ],
       "avg_viewers": 1653,
       "peak_viewers": 2662,
@@ -29218,8 +29218,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Haunt Chaser",
-        "Olympic Games Tokyo 2020: The Official Video Game"
+        "Olympic Games Tokyo 2020: The Official Video Game",
+        "Haunt Chaser"
       ],
       "avg_viewers": 2075,
       "peak_viewers": 2956,
@@ -31487,8 +31487,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Zenith: The Last City",
-        "Blade &amp; Sorcery"
+        "Blade &amp; Sorcery",
+        "Zenith: The Last City"
       ],
       "avg_viewers": 2333,
       "peak_viewers": 7192,
@@ -31588,8 +31588,8 @@
       "duration_seconds": 33660,
       "title": null,
       "games": [
-        "The Universim",
         "Just Chatting",
+        "The Universim",
         "Rise of Nations: Extended Edition",
         "What the Dub?!",
         "Use Your Words"
@@ -31831,10 +31831,10 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Food Truck Simulator",
-        "Kingdoms Reborn",
+        "Super Mario Maker 2",
         "House Builder",
-        "Super Mario Maker 2"
+        "Kingdoms Reborn",
+        "Food Truck Simulator"
       ],
       "avg_viewers": 5519,
       "peak_viewers": 23294,
@@ -31936,8 +31936,8 @@
       "duration_seconds": 41520,
       "title": null,
       "games": [
-        "ELDEN RING",
-        "Just Chatting"
+        "Just Chatting",
+        "ELDEN RING"
       ],
       "avg_viewers": 4945,
       "peak_viewers": 19456,
@@ -32813,10 +32813,10 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Ultimate Epic Battle Simulator 2",
         "Planet Crafter",
         "Little Nightmares II",
-        "The Quarry"
+        "The Quarry",
+        "Ultimate Epic Battle Simulator 2"
       ],
       "avg_viewers": 2291,
       "peak_viewers": 3494,
@@ -33931,8 +33931,8 @@
       "duration_seconds": 30120,
       "title": null,
       "games": [
-        "Just Chatting",
         "The Long Drive",
+        "Just Chatting",
         "Parkitect"
       ],
       "avg_viewers": 3144,
@@ -34600,9 +34600,9 @@
         "Warhammer 40,000: Darktide",
         "Just Chatting",
         "Goat Simulator 3",
+        "Farmer's Life",
         "Dwarf Fortress",
-        "Fall Guys",
-        "Farmer's Life"
+        "Fall Guys"
       ],
       "avg_viewers": 1936,
       "peak_viewers": 2503,
@@ -35895,8 +35895,8 @@
       "duration_seconds": 28260,
       "title": null,
       "games": [
-        "Valheim",
-        "Just Chatting"
+        "Just Chatting",
+        "Valheim"
       ],
       "avg_viewers": 2230,
       "peak_viewers": 2876,
@@ -37847,8 +37847,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Sunkenland",
-        "Old School RuneScape"
+        "Old School RuneScape",
+        "Sunkenland"
       ],
       "avg_viewers": 1380,
       "peak_viewers": 1816,
@@ -37908,8 +37908,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "The Matchless KungFu",
-        "Old School RuneScape"
+        "Old School RuneScape",
+        "The Matchless KungFu"
       ],
       "avg_viewers": 2141,
       "peak_viewers": 3438,
@@ -41965,8 +41965,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Subnautica",
-        "Drug Dealer Simulator 2"
+        "Drug Dealer Simulator 2",
+        "Subnautica"
       ],
       "avg_viewers": 1915,
       "peak_viewers": 2889,
@@ -43424,8 +43424,8 @@
       "duration_seconds": 43440,
       "title": null,
       "games": [
-        "Rust",
-        "Just Chatting"
+        "Just Chatting",
+        "Rust"
       ],
       "avg_viewers": 9580,
       "peak_viewers": 17510,
@@ -43742,8 +43742,8 @@
       "duration_seconds": 28980,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 2163,
       "peak_viewers": 3783,
@@ -46966,8 +46966,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "GUG",
-        "PEAK"
+        "PEAK",
+        "GUG"
       ],
       "avg_viewers": 3107,
       "peak_viewers": 4427,
@@ -48363,8 +48363,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Ultimate Theater Simulator",
-        "Mount &amp; Blade II: Bannerlord"
+        "Mount &amp; Blade II: Bannerlord",
+        "Ultimate Theater Simulator"
       ],
       "avg_viewers": 3256,
       "peak_viewers": 4810,
@@ -48697,8 +48697,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Agreeee",
-        "The Binding of Isaac"
+        "The Binding of Isaac",
+        "Agreeee"
       ],
       "avg_viewers": 2759,
       "peak_viewers": 4184,
@@ -49462,8 +49462,8 @@
       "duration_seconds": 19020,
       "title": null,
       "games": [
-        "Where Winds Meet",
-        "Just Chatting"
+        "Just Chatting",
+        "Where Winds Meet"
       ],
       "avg_viewers": 1625,
       "peak_viewers": 2789,
@@ -52785,8 +52785,8 @@
       "duration_seconds": 51000,
       "title": null,
       "games": [
-        "Grand Theft Auto VI",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto VI"
       ],
       "avg_viewers": 3177,
       "peak_viewers": 3960,
@@ -52805,8 +52805,8 @@
       "duration_seconds": 44100,
       "title": null,
       "games": [
-        "Grand Theft Auto VI",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto VI"
       ],
       "avg_viewers": 3026,
       "peak_viewers": 4005,
@@ -52825,8 +52825,8 @@
       "duration_seconds": 47760,
       "title": null,
       "games": [
-        "Grand Theft Auto VI",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto VI"
       ],
       "avg_viewers": 2859,
       "peak_viewers": 3601,
@@ -52986,8 +52986,8 @@
       "duration_seconds": 30900,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Red Dead Redemption II"
+        "Red Dead Redemption II",
+        "Just Chatting"
       ],
       "avg_viewers": 1962,
       "peak_viewers": 2071,
@@ -53006,8 +53006,8 @@
       "duration_seconds": 25440,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Red Dead Redemption II"
+        "Red Dead Redemption II",
+        "Just Chatting"
       ],
       "avg_viewers": 1931,
       "peak_viewers": 2066,
@@ -53086,9 +53086,9 @@
       "duration_seconds": 17820,
       "title": null,
       "games": [
+        "Red Dead Redemption II",
         "Just Chatting",
-        "EXODUS",
-        "Red Dead Redemption II"
+        "EXODUS"
       ],
       "avg_viewers": 1860,
       "peak_viewers": 2072,
@@ -53630,7 +53630,7 @@
       "duration_label": "02:15:21",
       "duration_seconds": 8121,
       "title": "Welcome to IRL Inn Day 8 #ad | !IRLInn",
-      "views": 26442
+      "views": 26448
     },
     {
       "source": "twitch_vod",
@@ -53640,7 +53640,7 @@
       "duration_label": "02:16:17",
       "duration_seconds": 8177,
       "title": "Welcome to IRL Inn Day 9: Finale #ad | !IRLInn !sweetspot",
-      "views": 30023
+      "views": 30094
     }
   ],
   "archive_grouped_dates": [
@@ -53675,15 +53675,95 @@
     {
       "source": "youtube_archive_grouped",
       "precision": "stream_date_only",
-      "date": "2022-07-24",
+      "date": "2022-07-15",
       "segment_count": 1,
-      "duration_seconds_sum": 17140,
-      "primary_title": "Late Night LEGO Building (Just Chatting) - [07/24/2022] | OTK Cyr VODs",
+      "duration_seconds_sum": 15028,
+      "primary_title": "Cyr Plays Chimeraland (w/ Maya & RichWCampbell) - [7/15/2022] #ad | OTK Cyr VODs",
       "titles": [
-        "Late Night LEGO Building (Just Chatting) - [07/24/2022] | OTK Cyr VODs"
+        "Cyr Plays Chimeraland (w/ Maya & RichWCampbell) - [7/15/2022] #ad | OTK Cyr VODs"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=CmKlrmuoEnA"
+        "https://www.youtube.com/watch?v=AN9HngxnK4k"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-07-17",
+      "segment_count": 1,
+      "duration_seconds_sum": 17308,
+      "primary_title": "Cyr Rebuilds His Desk Setup (Just Chatting) - [07/17/2022] | OTK Cyr VODs",
+      "titles": [
+        "Cyr Rebuilds His Desk Setup (Just Chatting) - [07/17/2022] | OTK Cyr VODs"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=1SKJTwf5B-Q"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-07-18",
+      "segment_count": 3,
+      "duration_seconds_sum": 16297,
+      "primary_title": "Cyr plays MADiSON - FULL GAMEPLAY [07/18/2022] | OTK Cyr VODs",
+      "titles": [
+        "Cyr plays My Time at Sandrock - FULL GAMEPLAY [07/18/2022] | OTK Cyr VODs",
+        "Cyr plays MADiSON - FULL GAMEPLAY [07/18/2022] | OTK Cyr VODs",
+        "\"DONT CALL ME QUIRKY!\" (Just Chatting) - [07/18/2022] | OTK Cyr VODs"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=8sP30az4N9g",
+        "https://www.youtube.com/watch?v=8L_YATEgGaQ",
+        "https://www.youtube.com/watch?v=C9uvw_mo0yY"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-07-20",
+      "segment_count": 3,
+      "duration_seconds_sum": 31469,
+      "primary_title": "Sleepover Stream w/ Tectone & Rich (Just Chatting) - [7/20/2022] | OTK Cyr VODs",
+      "titles": [
+        "Sleepover Stream w/ Tectone & Rich (Just Chatting) - [7/20/2022] | OTK Cyr VODs",
+        "Spending Way Too Much Money in a Geek Store (Just Chatting) - [7/20/2022] | OTK Cyr VODs",
+        "Weebing Out /w Tectone & Rich (Just Chatting) - [7/20/2022] | OTK Cyr VODs"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=f1KFr7LN7AQ",
+        "https://www.youtube.com/watch?v=gYuS3Jpv-7I",
+        "https://www.youtube.com/watch?v=jSGxKWopVZo"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-07-21",
+      "segment_count": 1,
+      "duration_seconds_sum": 18001,
+      "primary_title": "Preparing for Haunted Asylum (Just Chatting) - [07/21/2022] | OTK Cyr VODs",
+      "titles": [
+        "Preparing for Haunted Asylum (Just Chatting) - [07/21/2022] | OTK Cyr VODs"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MNbk2eZ1quA"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2022-07-24",
+      "segment_count": 2,
+      "duration_seconds_sum": 22671,
+      "primary_title": "Late Night LEGO Building (Just Chatting) - [07/24/2022] | OTK Cyr VODs",
+      "titles": [
+        "Late Night LEGO Building (Just Chatting) - [07/24/2022] | OTK Cyr VODs",
+        "Camp Knut Grocery Shopping w/ Tectone (Just Chatting) - [07/24/2022] | OTK Cyr VODs"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=CmKlrmuoEnA",
+        "https://www.youtube.com/watch?v=DmWFinjl9Cw"
       ]
     },
     {
@@ -60517,217 +60597,15 @@
     {
       "source": "youtube_archive_grouped",
       "precision": "stream_date_only",
-      "date": "2025-09-08",
-      "segment_count": 2,
-      "duration_seconds_sum": 16730,
-      "primary_title": "Cyr plays Ale & Tale Tavern #002 (w/ PeachJars) - FULL GAMEPLAY [09/08/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays Ale & Tale Tavern #002 (w/ PeachJars) - FULL GAMEPLAY [09/08/2025] | Cyr VODs",
-        "Cyr VODs [09/08/2025] STOP SAYING I \"LOOK\" ADOPTED \ud83d\udd25 CHATTING WITH CHAT \ud83d\udd25 BIG WEEK"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=dlpq-F8kAFY",
-        "https://www.youtube.com/watch?v=GhmuYk71YsI"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-09",
-      "segment_count": 1,
-      "duration_seconds_sum": 14820,
-      "primary_title": "We forced a Gym Bro to guess different types of beer (ft. WakeWilder) - [09/09/2025] | Cyr VODs",
-      "titles": [
-        "We forced a Gym Bro to guess different types of beer (ft. WakeWilder) - [09/09/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=1iBf-aYvQXo"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-10",
-      "segment_count": 3,
-      "duration_seconds_sum": 18261,
-      "primary_title": "Cyr plays Waterpark Simulator #008 - FULL GAMEPLAY [09/10/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays Ale & Tale Tavern #003 (w/ PeachJars) - FULL GAMEPLAY [09/10/2025] | Cyr VODs",
-        "Cyr plays Waterpark Simulator #008 - FULL GAMEPLAY [09/10/2025] | Cyr VODs",
-        "Cyr VODs [09/10/2025] IT'S LIKE DAD & SON PLAYING BASEBALL EXCEPT I'M NOT YOUR DAD, & I'M ADOPTED \ud83d\ude01"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=j_zL5GJ14SI",
-        "https://www.youtube.com/watch?v=qxP01_CIHJU",
-        "https://www.youtube.com/watch?v=VKptHssfEXc"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-11",
-      "segment_count": 2,
-      "duration_seconds_sum": 5542,
-      "primary_title": "Cyr plays Waterpark Simulator #009 - FULL GAMEPLAY [09/11/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays Waterpark Simulator #009 - FULL GAMEPLAY [09/11/2025] | Cyr VODs",
-        "Cyr VODs [09/11/2025]  ME & CHAT, SITTING IN A TREE , THEM MAKING FUN OF ME FOR BEING LEFT HANDED"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=NjoFepqYPrw",
-        "https://www.youtube.com/watch?v=CgivvJXnkNY"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-14",
-      "segment_count": 2,
-      "duration_seconds_sum": 14605,
-      "primary_title": "Cyr VODs [09/14/2025]  LATE NIGHT CYR (YOU KNOW YOU LOVE IT)\ud83d\udd25  LEFT HANDED HUMILIATION NIGHT? !clips",
-      "titles": [
-        "Cyr plays Arma Reforger #002 - FULL GAMEPLAY [09/14/2025] | Cyr VODs",
-        "Cyr VODs [09/14/2025]  LATE NIGHT CYR (YOU KNOW YOU LOVE IT)\ud83d\udd25  LEFT HANDED HUMILIATION NIGHT? !clips"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=Ah3idaBd3gQ",
-        "https://www.youtube.com/watch?v=U6nkzvEGGlw"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-16",
-      "segment_count": 2,
-      "duration_seconds_sum": 15052,
-      "primary_title": "Cyr plays Planet Crafter #001 - FULL GAMEPLAY [09/16/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays Planet Crafter #001 - FULL GAMEPLAY [09/16/2025] | Cyr VODs",
-        "Cyr VODs [09/16/2025] HOW I MADE MY 1ST MILLION (AND LOST EVERYONE I LOVED) BUY MY $30K COURSE NOW!"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=hIRy8KU5Fdk",
-        "https://www.youtube.com/watch?v=iAvTRSQJloY"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-17",
-      "segment_count": 2,
-      "duration_seconds_sum": 23808,
-      "primary_title": "Organizing tech like a professional (ft. TheSushiDragon) - [09/17/2025] | Cyr VODs",
-      "titles": [
-        "Organizing tech like a professional (ft. TheSushiDragon) - [09/17/2025] | Cyr VODs",
-        "The most unhinged organizing ever (ft. WakeWilder & TheSushiDragon) - [09/17/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=G1A5z4ICTHI",
-        "https://www.youtube.com/watch?v=yBKRQyy0spU"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-18",
-      "segment_count": 3,
-      "duration_seconds_sum": 25141,
-      "primary_title": "The Chocolate Milk RANKING Nobody Asked For...But We Did It (ft. Bonnie) - [09/18/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays Dying Light: The Beast #001 - FULL GAMEPLAY [09/18/2025] | Cyr VODs",
-        "Cyr VODs [09/18/2025] LEFT HANDED, ADOPTED OHIOAN ACTUALLY ORGANIZES HOUSE | RUST RP SOON WITH TWIST",
-        "The Chocolate Milk RANKING Nobody Asked For...But We Did It (ft. Bonnie) - [09/18/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=-bdIURdzEbI",
-        "https://www.youtube.com/watch?v=dL_6mj7NBUE",
-        "https://www.youtube.com/watch?v=aUgD7kkASXc"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-22",
-      "segment_count": 2,
-      "duration_seconds_sum": 34965,
-      "primary_title": "Cyr plays Rust Kingdoms 3 #001 - FULL GAMEPLAY [09/22/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays Rust Kingdoms 3 #002 - FULL GAMEPLAY [09/22/2025] | Cyr VODs",
-        "Cyr plays Rust Kingdoms 3 #001 - FULL GAMEPLAY [09/22/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=4O_f6lVLfjY",
-        "https://www.youtube.com/watch?v=OShmLSE6vww"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-23",
-      "segment_count": 3,
-      "duration_seconds_sum": 38546,
-      "primary_title": "Cyr plays Rust Kingdoms 3 #004 - FULL GAMEPLAY [09/23/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays Rust Kingdoms 3 #004 - FULL GAMEPLAY [09/23/2025] | Cyr VODs",
-        "Cyr plays Rust Kingdoms 3 #003 - FULL GAMEPLAY [09/23/2025] | Cyr VODs",
-        "Cyr VODs [09/23/2025] LEFT HANDED ADOPTED SOUTHERN MAN STARTS CULT. BEG ME FOR YOUR RUST DOOR !DROP"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=MVZqcjzeMAo",
-        "https://www.youtube.com/watch?v=CEvwF2KtIUQ",
-        "https://www.youtube.com/watch?v=z45o96qg3g0"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-24",
-      "segment_count": 4,
-      "duration_seconds_sum": 30757,
-      "primary_title": "Cyr plays Rust Kingdoms 3 #005 - FULL GAMEPLAY [09/24/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays \"Bruce Lee Against The Dragon\" (HITMAN World of Assassination)  -  [09/24/2025] | Cyr VODs",
-        "Cyr plays Rust Kingdoms 3 #005 - FULL GAMEPLAY [09/24/2025] | Cyr VODs",
-        "Rust but people that are angry at me trying to kill me [09/24/2025] | Cyr VODs",
-        "Cyr VODs [09/24/2025] why I'm pregnant and yes i'll still be doing my MMA fight next week | rust?"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=CSKCANkNKp0",
-        "https://www.youtube.com/watch?v=OR9EZkFKg1o",
-        "https://www.youtube.com/watch?v=VvvoOKM2xYg",
-        "https://www.youtube.com/watch?v=e73vKRBQC7c"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
-      "date": "2025-09-25",
-      "segment_count": 1,
-      "duration_seconds_sum": 17088,
-      "primary_title": "Cyr plays Rust Kingdoms 3 #006 - FULL GAMEPLAY [09/25/2025] | Cyr VODs",
-      "titles": [
-        "Cyr plays Rust Kingdoms 3 #006 - FULL GAMEPLAY [09/25/2025] | Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=c-6TUrwm2Mk"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
       "date": "2025-09-26",
-      "segment_count": 3,
-      "duration_seconds_sum": 32125,
-      "primary_title": "Cyr plays Rust Kingdoms 3 #007 - FULL GAMEPLAY [09/26/2025] | Cyr VODs",
+      "segment_count": 1,
+      "duration_seconds_sum": 5107,
+      "primary_title": "Cyr plays Megabonk #001 - FULL GAMEPLAY [09/26/2025] | Cyr VODs",
       "titles": [
-        "Cyr plays Megabonk #001 - FULL GAMEPLAY [09/26/2025] | Cyr VODs",
-        "Cyr plays Rust Kingdoms 3 #007 - FULL GAMEPLAY [09/26/2025] | Cyr VODs",
-        "Cyr VODs [09/26/2025] GIVING THE PEOPLE WHAT THEY WANT !clips"
+        "Cyr plays Megabonk #001 - FULL GAMEPLAY [09/26/2025] | Cyr VODs"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=8A8MjeC__Rk",
-        "https://www.youtube.com/watch?v=kiLdaziJ9sg",
-        "https://www.youtube.com/watch?v=PYOVj1pLUvM"
+        "https://www.youtube.com/watch?v=8A8MjeC__Rk"
       ]
     },
     {
@@ -63879,7 +63757,63 @@
     },
     {
       "date": "2022-07-09",
-      "gap_days": 15,
+      "gap_days": 6,
+      "features": [
+        "unclassified"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "low",
+      "intensity_score": 0
+    },
+    {
+      "date": "2022-07-15",
+      "gap_days": 2,
+      "features": [
+        "unclassified"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "low",
+      "intensity_score": 0
+    },
+    {
+      "date": "2022-07-17",
+      "gap_days": 1,
+      "features": [
+        "unclassified"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "low",
+      "intensity_score": 0
+    },
+    {
+      "date": "2022-07-18",
+      "gap_days": 2,
+      "features": [
+        "gameplay_arc"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "medium",
+      "intensity_score": 2
+    },
+    {
+      "date": "2022-07-20",
+      "gap_days": 1,
+      "features": [
+        "gameplay_arc",
+        "recovery_risk"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "low",
+      "intensity_score": 0
+    },
+    {
+      "date": "2022-07-21",
+      "gap_days": 3,
       "features": [
         "unclassified"
       ],
@@ -68919,7 +68853,7 @@
     },
     {
       "date": "2025-09-06",
-      "gap_days": 2,
+      "gap_days": 20,
       "features": [
         "travel_irl",
         "food_cooking"
@@ -68930,145 +68864,6 @@
       "intensity_score": 1
     },
     {
-      "date": "2025-09-08",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc",
-        "collab"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-09-09",
-      "gap_days": 1,
-      "features": [
-        "unclassified"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
-      "date": "2025-09-10",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-09-11",
-      "gap_days": 3,
-      "features": [
-        "gameplay_arc",
-        "collab"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 1,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-09-14",
-      "gap_days": 2,
-      "features": [
-        "gameplay_arc",
-        "collab",
-        "recovery_risk"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 1,
-      "intensity": "high",
-      "intensity_score": 3
-    },
-    {
-      "date": "2025-09-16",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 1,
-      "intensity": "medium",
-      "intensity_score": 2
-    },
-    {
-      "date": "2025-09-17",
-      "gap_days": 1,
-      "features": [
-        "unclassified"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
-      "date": "2025-09-18",
-      "gap_days": 4,
-      "features": [
-        "gameplay_arc",
-        "collab",
-        "recovery_risk"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-09-22",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 1
-    },
-    {
-      "date": "2025-09-23",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc",
-        "collab"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 2
-    },
-    {
-      "date": "2025-09-24",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 2
-    },
-    {
-      "date": "2025-09-25",
-      "gap_days": 1,
-      "features": [
-        "gameplay_arc"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
       "date": "2025-09-26",
       "gap_days": 1,
       "features": [
@@ -69076,8 +68871,8 @@
       ],
       "sentiment": "neutral",
       "sentiment_score": 0,
-      "intensity": "medium",
-      "intensity_score": 2
+      "intensity": "low",
+      "intensity_score": 0
     },
     {
       "date": "2025-09-27",
