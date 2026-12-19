@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T01:01:50Z",
+  "generated_at": "2026-12-19T06:45:59Z",
   "data_through": "2026-12-18T20:50:33Z",
   "degraded_sources": [],
   "sources": {
     "sullygnome_stream_table": 2562,
     "twitchmetrics_stream_logs": 15,
     "twitchmetrics_vods": 41,
-    "exact_merged_rows": 43,
+    "exact_merged_rows": 44,
     "youtube_archive_segments": 1192,
     "youtube_archive_grouped_dates": 653
   },
@@ -27,9 +27,9 @@
       }
     },
     "exact_gap_hours": {
-      "count": 42,
-      "mean": 34.32,
-      "median": 24.53,
+      "count": 43,
+      "mean": 33.52,
+      "median": 24.5,
       "max": 127.96
     },
     "archive_gap_days": {
@@ -544,7 +544,7 @@
       {
         "gap_h": 12.5,
         "started_at": "2026-11-24T19:59:18Z",
-        "game": "Just Chatting"
+        "game": "Grand Theft Auto VI"
       },
       {
         "gap_h": 10.6,
@@ -632,8 +632,8 @@
         "started_at": "2026-11-14T19:44:52Z",
         "ended_at_iso": "2026-11-15T01:30:00+00:00",
         "games": [
-          "Just Chatting",
-          "The Legend of Zelda: Breath of the Wild"
+          "The Legend of Zelda: Breath of the Wild",
+          "Just Chatting"
         ],
         "duration_h": 5.8,
         "duration_label": "346 minutes",
@@ -660,8 +660,8 @@
         "started_at": "2026-11-17T18:00:33Z",
         "ended_at_iso": "2026-11-18T01:45:00+00:00",
         "games": [
-          "The Legend of Zelda: Breath of the Wild",
-          "Just Chatting"
+          "Just Chatting",
+          "The Legend of Zelda: Breath of the Wild"
         ],
         "duration_h": 7.8,
         "duration_label": "465 minutes",
@@ -730,8 +730,8 @@
         "started_at": "2026-11-24T19:59:18Z",
         "ended_at_iso": "2026-11-25T07:00:00+00:00",
         "games": [
-          "Just Chatting",
-          "Grand Theft Auto VI"
+          "Grand Theft Auto VI",
+          "Just Chatting"
         ],
         "duration_h": 11.0,
         "duration_label": "661 minutes",
@@ -1164,17 +1164,13 @@
     "live_stream": null,
     "last_live_seen": "2026-12-18T21:39:09Z",
     "followers": {
-      "total": 651227,
-      "as_of": "2026-12-19T01:01:37Z",
-      "gained_7d": -403,
+      "total": 651217,
+      "as_of": "2026-12-19T06:45:48Z",
+      "gained_7d": -380,
       "snapshots": 356
     }
   },
   "follower_snapshots": [
-    [
-      "2026-09-20T05:46:48Z",
-      652006
-    ],
     [
       "2026-09-20T10:45:24Z",
       652009
@@ -2594,6 +2590,10 @@
     [
       "2026-12-19T01:01:37Z",
       651227
+    ],
+    [
+      "2026-12-19T06:45:48Z",
+      651217
     ]
   ],
   "sully_streams": [
@@ -9016,8 +9016,8 @@
       "duration_seconds": 11700,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "IRL"
+        "IRL",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 68,
       "peak_viewers": 88,
@@ -9113,10 +9113,10 @@
       "duration_seconds": 29700,
       "title": null,
       "games": [
-        "Fallout: New Vegas",
-        "IRL",
         "SCUM",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Fallout: New Vegas",
+        "IRL"
       ],
       "avg_viewers": 330,
       "peak_viewers": 1516,
@@ -9173,8 +9173,8 @@
       "duration_seconds": 12600,
       "title": null,
       "games": [
-        "IRL",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "IRL"
       ],
       "avg_viewers": 239,
       "peak_viewers": 292,
@@ -9215,12 +9215,12 @@
       "title": null,
       "games": [
         "IRL",
-        "The Universim",
         "Fortnite",
         "Unlisted on Twitch",
         "SCUM",
         "Grand Theft Auto V",
-        "Fallout: New Vegas"
+        "Fallout: New Vegas",
+        "The Universim"
       ],
       "avg_viewers": 151,
       "peak_viewers": 242,
@@ -13651,8 +13651,8 @@
       "duration_seconds": 23520,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 3184,
       "peak_viewers": 5343,
@@ -13787,8 +13787,8 @@
       "duration_seconds": 51360,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 2440,
       "peak_viewers": 4314,
@@ -25022,8 +25022,8 @@
       "duration_seconds": 31200,
       "title": null,
       "games": [
-        "Just Chatting",
-        "VRChat"
+        "VRChat",
+        "Just Chatting"
       ],
       "avg_viewers": 1299,
       "peak_viewers": 2145,
@@ -25600,10 +25600,10 @@
       "duration_seconds": 10860,
       "title": null,
       "games": [
-        "VRChat",
-        "Clustertruck",
         "Vicewave",
-        "Just Chatting"
+        "Just Chatting",
+        "VRChat",
+        "Clustertruck"
       ],
       "avg_viewers": 978,
       "peak_viewers": 1334,
@@ -30460,8 +30460,8 @@
       "duration_seconds": 34740,
       "title": null,
       "games": [
-        "Just Chatting",
         "Super Mario Maker 2",
+        "Just Chatting",
         "Gas Station Simulator"
       ],
       "avg_viewers": 4434,
@@ -32895,9 +32895,9 @@
       "duration_seconds": 48600,
       "title": null,
       "games": [
+        "Planet Crafter",
         "Just Chatting",
-        "Little Nightmares II",
-        "Planet Crafter"
+        "Little Nightmares II"
       ],
       "avg_viewers": 2510,
       "peak_viewers": 4424,
@@ -33020,8 +33020,8 @@
       "duration_seconds": 22440,
       "title": null,
       "games": [
-        "Just Chatting",
-        "DayZ"
+        "DayZ",
+        "Just Chatting"
       ],
       "avg_viewers": 2775,
       "peak_viewers": 3663,
@@ -35690,8 +35690,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "My Summer Car",
         "The Long Drive",
+        "My Summer Car",
         "No Man's Sky",
         "Smalland: Survive the Wilds",
         "Crab Champions"
@@ -35775,8 +35775,8 @@
       "duration_seconds": 32940,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Valheim"
+        "Valheim",
+        "Just Chatting"
       ],
       "avg_viewers": 2824,
       "peak_viewers": 4071,
@@ -37056,10 +37056,10 @@
       "duration_seconds": 37320,
       "title": null,
       "games": [
-        "Vaudeville",
         "Just Chatting",
         "Forever Skies",
-        "Kenshi"
+        "Kenshi",
+        "Vaudeville"
       ],
       "avg_viewers": 2814,
       "peak_viewers": 5662,
@@ -38582,8 +38582,8 @@
       "duration_seconds": 59700,
       "title": null,
       "games": [
-        "World of Warcraft",
-        "Just Chatting"
+        "Just Chatting",
+        "World of Warcraft"
       ],
       "avg_viewers": 3532,
       "peak_viewers": 9445,
@@ -39225,8 +39225,8 @@
       "duration_seconds": 25260,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 6173,
       "peak_viewers": 9584,
@@ -40660,8 +40660,8 @@
       "duration_seconds": 12960,
       "title": null,
       "games": [
-        "Hell Let Loose",
-        "Just Chatting"
+        "Just Chatting",
+        "Hell Let Loose"
       ],
       "avg_viewers": 3188,
       "peak_viewers": 4863,
@@ -42533,8 +42533,8 @@
       "duration_seconds": 20820,
       "title": null,
       "games": [
-        "Age of Mythology",
-        "Just Chatting"
+        "Just Chatting",
+        "Age of Mythology"
       ],
       "avg_viewers": 3937,
       "peak_viewers": 8213,
@@ -42553,8 +42553,8 @@
       "duration_seconds": 20040,
       "title": null,
       "games": [
-        "Age of Mythology",
-        "Just Chatting"
+        "Just Chatting",
+        "Age of Mythology"
       ],
       "avg_viewers": 2827,
       "peak_viewers": 3776,
@@ -43700,8 +43700,8 @@
       "duration_seconds": 31860,
       "title": null,
       "games": [
-        "King Arthur: Legends Rise",
         "Just Chatting",
+        "King Arthur: Legends Rise",
         "World of Warcraft"
       ],
       "avg_viewers": 2072,
@@ -51025,8 +51025,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "How to Make an Atomic Bomb in Your Garden",
-        "Dirty Business"
+        "Dirty Business",
+        "How to Make an Atomic Bomb in Your Garden"
       ],
       "avg_viewers": 2251,
       "peak_viewers": 2500,
@@ -52360,8 +52360,8 @@
       "duration_seconds": 26160,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1876,
       "peak_viewers": 2074,
@@ -52458,8 +52458,8 @@
       "duration_seconds": 29640,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1951,
       "peak_viewers": 2748,
@@ -52500,10 +52500,10 @@
       "duration_seconds": 31380,
       "title": null,
       "games": [
+        "Moon Sweepers",
         "Just Chatting",
         "Grand Theft Auto V",
         "Crack",
-        "Moon Sweepers",
         "Nivalis Nights"
       ],
       "avg_viewers": 1929,
@@ -52604,8 +52604,8 @@
       "duration_seconds": 28620,
       "title": null,
       "games": [
-        "The Legend of Zelda: Ocarina of Time",
-        "Just Chatting"
+        "Just Chatting",
+        "The Legend of Zelda: Ocarina of Time"
       ],
       "avg_viewers": 1921,
       "peak_viewers": 2075,
@@ -52624,8 +52624,8 @@
       "duration_seconds": 28620,
       "title": null,
       "games": [
-        "Just Chatting",
-        "The Legend of Zelda: Ocarina of Time"
+        "The Legend of Zelda: Ocarina of Time",
+        "Just Chatting"
       ],
       "avg_viewers": 1917,
       "peak_viewers": 2075,
@@ -52644,8 +52644,8 @@
       "duration_seconds": 23460,
       "title": null,
       "games": [
-        "The Legend of Zelda: Ocarina of Time",
         "Just Chatting",
+        "The Legend of Zelda: Ocarina of Time",
         "The Legend of Zelda: Breath of the Wild"
       ],
       "avg_viewers": 1910,
@@ -52665,8 +52665,8 @@
       "duration_seconds": 23460,
       "title": null,
       "games": [
-        "The Legend of Zelda: Breath of the Wild",
-        "Just Chatting"
+        "Just Chatting",
+        "The Legend of Zelda: Breath of the Wild"
       ],
       "avg_viewers": 1919,
       "peak_viewers": 2073,
@@ -52705,8 +52705,8 @@
       "duration_seconds": 20760,
       "title": null,
       "games": [
-        "Just Chatting",
-        "The Legend of Zelda: Breath of the Wild"
+        "The Legend of Zelda: Breath of the Wild",
+        "Just Chatting"
       ],
       "avg_viewers": 1934,
       "peak_viewers": 2071,
@@ -52745,8 +52745,8 @@
       "duration_seconds": 27900,
       "title": null,
       "games": [
-        "The Legend of Zelda: Breath of the Wild",
-        "Just Chatting"
+        "Just Chatting",
+        "The Legend of Zelda: Breath of the Wild"
       ],
       "avg_viewers": 2323,
       "peak_viewers": 3478,
@@ -52845,8 +52845,8 @@
       "duration_seconds": 39660,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto VI"
+        "Grand Theft Auto VI",
+        "Just Chatting"
       ],
       "avg_viewers": 2314,
       "peak_viewers": 3370,
@@ -53186,184 +53186,154 @@
       "views": 243680
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2906069452",
-      "started_at": "2026-10-20T17:46:06Z",
-      "duration_label": "8 hours",
+      "started_at": "2026-10-20T17:46:11Z",
+      "duration_label": "08:18:00",
       "duration_seconds": 29880,
       "title": "UCHIHA JONES - ART & NEWS (NEVER CRIME) - NOPIXEL V",
-      "views": 176204,
-      "avg_viewers": 1932,
-      "peak_viewers": 2082
+      "views": 176204
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2907828441",
-      "started_at": "2026-10-22T18:29:06Z",
-      "duration_label": "7 hours",
+      "started_at": "2026-10-22T18:29:10Z",
+      "duration_label": "07:22:50",
       "duration_seconds": 26570,
       "title": "UCHIHA \"PHOENIX\" JONES - CRIME PAYS - NOPIXEL V",
-      "views": 163567,
-      "avg_viewers": 1861,
-      "peak_viewers": 2063
+      "views": 163567
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2908766145",
-      "started_at": "2026-10-23T19:16:12Z",
-      "duration_label": "8 hours",
+      "started_at": "2026-10-23T19:16:17Z",
+      "duration_label": "08:20:30",
       "duration_seconds": 30030,
       "title": "Uchiha Jones - TOO MUCH TO DO - NoPixel V",
-      "views": 186282,
-      "avg_viewers": 1976,
-      "peak_viewers": 2071
+      "views": 186282
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2909791565",
-      "started_at": "2026-10-24T20:12:42Z",
-      "duration_label": "3 hours",
+      "started_at": "2026-10-24T20:12:47Z",
+      "duration_label": "03:23:50",
       "duration_seconds": 12230,
       "title": "Uchiha Jones - Too Many Responsibilities, Too Many Mind - NoPixel V",
-      "views": 66933,
-      "avg_viewers": 1736,
-      "peak_viewers": 2057
+      "views": 66933
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2911438269",
-      "started_at": "2026-10-26T17:14:17Z",
-      "duration_label": "4 hours",
+      "started_at": "2026-10-26T17:14:22Z",
+      "duration_label": "04:15:30",
       "duration_seconds": 15330,
       "title": "UCHIHA JONES - NO DISTRACTIONS VERY BUSY - NOPIXEL V",
-      "views": 105400,
-      "avg_viewers": 1850,
-      "peak_viewers": 2046
+      "views": 105400
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2911736282",
-      "started_at": "2026-10-26T23:25:52Z",
-      "duration_label": "5 hours",
+      "started_at": "2026-10-26T23:25:57Z",
+      "duration_label": "05:18:10",
       "duration_seconds": 19090,
       "title": "LIMP BIZKIT RP | NOPIXEL V",
-      "views": 175191,
-      "avg_viewers": 1935,
-      "peak_viewers": 2073
+      "views": 175191
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2912361563",
-      "started_at": "2026-10-27T18:31:58Z",
-      "duration_label": "8 hours",
+      "started_at": "2026-10-27T18:32:03Z",
+      "duration_label": "08:26:20",
       "duration_seconds": 30380,
       "title": "Uchiha Jones - NO MANIA - NoPixel V",
-      "views": 238835,
-      "avg_viewers": 1972,
-      "peak_viewers": 2748
+      "views": 238835
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2913310194",
-      "started_at": "2026-10-28T19:51:13Z",
-      "duration_label": "6 hours",
+      "started_at": "2026-10-28T19:51:17Z",
+      "duration_label": "05:39:40",
       "duration_seconds": 20380,
       "title": "uchiha jones \ud83c\udf83 spookiha \ud83c\udf83 nopixel v",
-      "views": 153650,
-      "avg_viewers": 1885,
-      "peak_viewers": 2049
+      "views": 153650
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2917727259",
-      "started_at": "2026-11-02T18:02:24Z",
-      "duration_label": "9 hours",
+      "started_at": "2026-11-02T18:02:29Z",
+      "duration_label": "08:46:50",
       "duration_seconds": 31610,
       "title": "New Hair, Same great taste. NO-LIFE NOVEMBER HERE WE COME.",
-      "views": 214980,
-      "avg_viewers": 1949,
-      "peak_viewers": 2080
+      "views": 214980
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2918782383",
-      "started_at": "2026-11-03T21:50:11Z",
-      "duration_label": "4 hours",
+      "started_at": "2026-11-03T21:50:16Z",
+      "duration_label": "04:19:20",
       "duration_seconds": 15560,
       "title": "dilly dally shilly shally - remaining calm no matter what today",
-      "views": 148889,
-      "avg_viewers": 1914,
-      "peak_viewers": 2062
+      "views": 148889
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2919643749",
-      "started_at": "2026-11-04T21:21:04Z",
-      "duration_label": "7 hours",
+      "started_at": "2026-11-04T21:21:09Z",
+      "duration_label": "06:35:50",
       "duration_seconds": 23750,
-      "title": "IM MAKING A HUGE MISTAKE TODAY - ONE LIFE ONE CUNGUS - WORLD OF WARCRAFT FOREVER - NEVER RUN FROM A HUNTER - MY FUTURE IS UNCERTAIN",
-      "views": 246451,
-      "avg_viewers": 1961,
-      "peak_viewers": 2076
+      "title": "UCHIHA JONES RP  - ONE LIFE ONE CUNGUS - WORLD OF WARCRAFT FOREVER - NEVER RUN FROM A HUNTER - MY FUTURE IS UNCERTAIN",
+      "views": 246451
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2920421189",
-      "started_at": "2026-11-05T18:38:07Z",
-      "duration_label": "5 hours",
+      "started_at": "2026-11-05T18:38:12Z",
+      "duration_label": "05:31:30",
       "duration_seconds": 19890,
       "title": "I can't believe cyr is playing \"HARDCORE\" on a PVP server with NO experience. NO WAY this guy will last until !lvl30",
-      "views": 128230,
-      "avg_viewers": 1889,
-      "peak_viewers": 2071
+      "views": 128230
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2921506967",
-      "started_at": "2026-11-06T21:55:51Z",
-      "duration_label": "8 hours",
+      "started_at": "2026-11-06T21:55:56Z",
+      "duration_label": "07:32:00",
       "duration_seconds": 27120,
-      "title": "OCARINA OF TIME REMAKE 1ST TIME - GOOG GAME - GOOG MUSIC - MILLENIALS AND GEN X ONLY ALLOWED - MILLENIAL NUANCED HUMOR ONLY",
-      "views": 186320,
-      "avg_viewers": 1910,
-      "peak_viewers": 2075
+      "title": "OCARINA OF TIME REMAKE 1ST TIME - GOOG GAME - GOOG MUSIC - MILLENIALS UNITE DOWN WITH ALL OTHER GENERATIONS",
+      "views": 186320
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2924295500",
-      "started_at": "2026-11-09T20:03:12Z",
-      "duration_label": "8 hours",
+      "started_at": "2026-11-09T20:03:17Z",
+      "duration_label": "08:06:50",
       "duration_seconds": 29210,
       "title": "OCARINA OF TIME, FINALLY A BIG BOY, DOING BIG BOY TEMPLES. HOW MANY CAN WE BEAT TODAY? MILLENIAL SAFE SPACE",
-      "views": 216694,
-      "avg_viewers": 1942,
-      "peak_viewers": 2075
+      "views": 216694
     },
     {
-      "source": "twitchmetrics_stream_log",
-      "precision": "exact_utc_start",
+      "source": "twitchmetrics_vod",
+      "precision": "exact_vod_time",
       "id": "2925084846",
-      "started_at": "2026-11-10T18:18:24Z",
-      "duration_label": "8 hours",
+      "started_at": "2026-11-10T18:18:29Z",
+      "duration_label": "08:04:00",
       "duration_seconds": 29040,
       "title": "millenials, grab your doggo because we are DOING A THING *ADULTING* - TODAY WE BEAT OCARINA OF TIME REMAKE \ud83d\udcbc BIG DAY, CAN'T WAIT TO SAY \ud83d\udcbc",
-      "views": 186029,
-      "avg_viewers": 1929,
-      "peak_viewers": 2075
+      "views": 186029
     },
     {
       "source": "twitchmetrics_vod",
@@ -53476,144 +53446,181 @@
       "views": 317773
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2940496946",
-      "started_at": "2026-11-25T17:33:57Z",
-      "duration_label": "04:00:10",
+      "started_at": "2026-11-25T17:33:52Z",
+      "duration_label": "4 hours",
       "duration_seconds": 14410,
       "title": "GTA VI SPOILER FREE: VICE CITY RESIDENTS REQUEST END TO INSPECTIONS; AUDITOR REQUESTS ADDRESSES OF THOSE RESIDENTS. FINAL DAY OF AUDITS",
-      "views": 92426
+      "views": 92426,
+      "avg_viewers": 1753,
+      "peak_viewers": 2047
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2945787795",
-      "started_at": "2026-12-01T01:31:40Z",
-      "duration_label": "04:17:30",
+      "started_at": "2026-12-01T01:31:35Z",
+      "duration_label": "4 hours",
       "duration_seconds": 15450,
       "title": "!settitle TEARS OF THE KINGDOM FIRST PLAYTHROUGH: MAN WHO FINALLY BEAT GANON ASKED TO REPORT BACK TO WORK. SHRINE GUY PRETENDS ALL IS WELL.",
-      "views": 61095
+      "views": 61095,
+      "avg_viewers": 1916,
+      "peak_viewers": 2090
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2946333526",
-      "started_at": "2026-12-01T18:10:41Z",
-      "duration_label": "06:13:51",
+      "started_at": "2026-12-01T18:10:36Z",
+      "duration_label": "6 hours",
       "duration_seconds": 22431,
       "title": "PAYING HOMAGE TO THE LATE SIR MICHAEL CAINE , AND THEN BACK TO ZELDA: TEARS OF THE KINGDOM",
-      "views": 131078
+      "views": 131078,
+      "avg_viewers": 1975,
+      "peak_viewers": 2083
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2947208390",
-      "started_at": "2026-12-02T17:05:04Z",
-      "duration_label": "09:08:20",
+      "started_at": "2026-12-02T17:04:59Z",
+      "duration_label": "9 hours",
       "duration_seconds": 32900,
       "title": "ZELDA'S DISAPPEARANCE RECLASSIFIED AS 'SOMETHING SHE KEEPS DOING' - LINK TAKES BREAK FROM BUILDING CAR TO CRITICIZE HYLIAN SEARCH PARTY",
-      "views": 277661
+      "views": 277661,
+      "avg_viewers": 1939,
+      "peak_viewers": 2079
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2948135938",
-      "started_at": "2026-12-03T17:38:55Z",
-      "duration_label": "07:11:50",
+      "started_at": "2026-12-03T17:38:50Z",
+      "duration_label": "7 hours",
       "duration_seconds": 25910,
       "title": "NINTENDO CONFIRMS TEARS OF THE KINGDOM'S MOST ADVANCED SURVEYING EQUIPMENT IS STILL A MAN ON A STRING ; HYRULE DECLINES TO HIRE EXTRA HELP",
-      "views": 150032
+      "views": 150032,
+      "avg_viewers": 1889,
+      "peak_viewers": 2057
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2949120855",
-      "started_at": "2026-12-04T18:59:48Z",
-      "duration_label": "05:30:20",
+      "started_at": "2026-12-04T18:59:43Z",
+      "duration_label": "6 hours",
       "duration_seconds": 19820,
       "title": "FRIDAY FUH DAY. BEGINNING TO SUSPECT ZELDA'S INTEREST IN ME IS ENTIRELY CONTINGENT ON THE COLLAPSE OF HER GOVERNMENT.",
-      "views": 167069
+      "views": 167069,
+      "avg_viewers": 1934,
+      "peak_viewers": 2069
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2952332968",
-      "started_at": "2026-12-07T21:55:44Z",
-      "duration_label": "08:45:20",
+      "started_at": "2026-12-07T21:55:39Z",
+      "duration_label": "9 hours",
       "duration_seconds": 31520,
       "title": "\ud83d\udea8FIRST-EVER RED DEAD REDEMPTION 2 PLAYTHROUGH: MAN WHO WAS 28 WHEN IT CAME OUT NOW TOO OLD TO READ THE HUD OR CONTROL A DIGITAL HORSEE \ud83d\udea8",
-      "views": 190181
+      "views": 190181,
+      "avg_viewers": 1955,
+      "peak_viewers": 2071
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2953198283",
-      "started_at": "2026-12-08T20:56:58Z",
-      "duration_label": "07:08:00",
+      "started_at": "2026-12-08T20:56:53Z",
+      "duration_label": "7 hours",
       "duration_seconds": 25680,
       "title": "RED DEAD REDEMPTION 2: MAN WITH $15 HORSE BEGINS TO UNDERSTAND WHY DUTCH KEEPS ASKING FOR MONEY",
-      "views": 144425
+      "views": 144425,
+      "avg_viewers": 1916,
+      "peak_viewers": 2066
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2953875121",
-      "started_at": "2026-12-09T16:03:59Z",
-      "duration_label": "06:15:20",
+      "started_at": "2026-12-09T16:03:54Z",
+      "duration_label": "6 hours",
       "duration_seconds": 22520,
       "title": "RDR2: ARTHUR MORGAN RECLASSIFIES RELATIONSHIP WITH MARY AS VOLUNTEER; MR. MORGAN UPON BEING COUGHED ON, SEEKS MEDICAL ADVICE AT LOCAL SALOON",
-      "views": 85967
+      "views": 85967,
+      "avg_viewers": 1531,
+      "peak_viewers": 2075
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2955065517",
-      "started_at": "2026-12-10T21:51:27Z",
-      "duration_label": "07:19:30",
+      "started_at": "2026-12-10T21:51:22Z",
+      "duration_label": "7 hours",
       "duration_seconds": 26370,
       "title": "RDR2 1ST PLAYTHROUGH UNTIL GAME AWARDS BINGO; EMOTIONALLY PREPARING FOR ANNOUNCEMENTS OF FUTURE ANNOUNCEMENTS WITH SINGLE PIANO NOTE INTROS",
-      "views": 151269
+      "views": 151269,
+      "avg_viewers": 1962,
+      "peak_viewers": 2070
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2955816612",
-      "started_at": "2026-12-11T18:25:41Z",
-      "duration_label": "02:55:00",
+      "started_at": "2026-12-11T18:25:36Z",
+      "duration_label": "3 hours",
       "duration_seconds": 10500,
-      "title": "PATH OF EXILE, AM I GOOD AT IT? WE SHALL FIND OUT 12PM CENTRAL",
-      "views": 62437
+      "title": "FRIDAY FUN. POE2 FULL RELEASE: 37-YEAR-OLD MAN ADVISED TO DECIDE WHAT HE WANTS TO BE DOING IN 200 HOURS BEFORE PLAYING",
+      "views": 62437,
+      "avg_viewers": 1580,
+      "peak_viewers": 1992
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2958194332",
-      "started_at": "2026-12-14T01:18:24Z",
-      "duration_label": "05:08:40",
+      "started_at": "2026-12-14T01:18:19Z",
+      "duration_label": "5 hours",
       "duration_seconds": 18520,
       "title": "STOP SAYING THAT I LOOK EXACTLY LIKE A 6 FOOT VERSION  OF RYAN GOSLING. BROTHER, RELAX. I KNOW. IT AINT EASY.",
-      "views": 102518
+      "views": 102518,
+      "avg_viewers": 1938,
+      "peak_viewers": 2053
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2959098517",
-      "started_at": "2026-12-15T01:48:04Z",
-      "duration_label": "04:05:31",
+      "started_at": "2026-12-15T01:48:00Z",
+      "duration_label": "4 hours",
       "duration_seconds": 14731,
       "title": "MAN GIVEN NEARLY 37 YEARS TO FIGURE OUT WHAT HE WANTS TO DO WITH HIS LIFE ANNOUNCES BEEF STROGANOFF COOKING STREAM.",
-      "views": 98138
+      "views": 98138,
+      "avg_viewers": 1881,
+      "peak_viewers": 2069
     },
     {
-      "source": "twitchmetrics_vod",
-      "precision": "exact_vod_time",
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
       "id": "2960651776",
-      "started_at": "2026-12-16T20:50:59Z",
-      "duration_label": "02:25:01",
+      "started_at": "2026-12-16T20:50:52Z",
+      "duration_label": "2 hours",
       "duration_seconds": 8701,
       "title": "Welcome to IRL Inn Day 7 #ad | !IRLInn",
-      "views": 27926
+      "views": 27926,
+      "avg_viewers": 1416,
+      "peak_viewers": 1683
+    },
+    {
+      "source": "twitchmetrics_stream_log",
+      "precision": "exact_utc_start",
+      "started_at": "2026-12-17T20:51:04Z",
+      "duration_label": "2 hours",
+      "title": "Welcome to IRL Inn Day 8 #ad | !IRLInn",
+      "avg_viewers": 1255,
+      "peak_viewers": 1416
     },
     {
       "source": "twitch_vod",
@@ -53623,7 +53630,7 @@
       "duration_label": "02:15:21",
       "duration_seconds": 8121,
       "title": "Welcome to IRL Inn Day 8 #ad | !IRLInn",
-      "views": 26412
+      "views": 26429
     },
     {
       "source": "twitch_vod",
@@ -53633,7 +53640,7 @@
       "duration_label": "02:16:17",
       "duration_seconds": 8177,
       "title": "Welcome to IRL Inn Day 9: Finale #ad | !IRLInn !sweetspot",
-      "views": 191
+      "views": 375
     }
   ],
   "archive_grouped_dates": [
