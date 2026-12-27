@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:14:33Z",
+  "generated_at": "2026-12-27T16:29:09Z",
   "data_through": "2026-12-23T16:26:43Z",
   "degraded_sources": [],
   "sources": {
@@ -8,7 +8,7 @@
     "twitchmetrics_vods": 42,
     "exact_merged_rows": 42,
     "youtube_archive_segments": 1192,
-    "youtube_archive_grouped_dates": 652
+    "youtube_archive_grouped_dates": 653
   },
   "stats": {
     "sully_gap_hours": {
@@ -33,23 +33,23 @@
       "max": 127.96
     },
     "archive_gap_days": {
-      "count": 651,
+      "count": 652,
       "mean": 2.63,
-      "median": 1,
+      "median": 1.0,
       "max": 122,
       "bins": {
-        "1": 360,
-        "2": 119,
-        "3": 63,
-        "4-5": 61,
+        "1": 361,
+        "2": 120,
+        "3": 62,
+        "4-5": 62,
         "6-7": 20,
-        "8-14": 17,
-        "15+": 11
+        "8-14": 15,
+        "15+": 12
       }
     },
     "archive_monthly_counts": {
       "2022-03": 1,
-      "2022-07": 3,
+      "2022-07": 2,
       "2022-08": 2,
       "2022-09": 8,
       "2022-10": 8,
@@ -61,7 +61,7 @@
       "2023-04": 15,
       "2023-05": 15,
       "2023-06": 2,
-      "2023-07": 8,
+      "2023-07": 9,
       "2023-08": 10,
       "2023-09": 10,
       "2023-10": 5,
@@ -98,7 +98,7 @@
       "2026-06": 14,
       "2026-07": 17,
       "2026-08": 18,
-      "2026-09": 16,
+      "2026-09": 17,
       "2026-10": 21,
       "2026-11": 11
     },
@@ -534,17 +534,17 @@
       {
         "gap_h": 124.0,
         "started_at": "2026-12-01T01:31:35Z",
-        "game": "The Legend of Zelda: Tears of the Kingdom"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 12.4,
         "started_at": "2026-12-01T18:10:36Z",
-        "game": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 16.8,
         "started_at": "2026-12-02T17:04:59Z",
-        "game": "The Legend of Zelda: Tears of the Kingdom"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 15.6,
@@ -559,7 +559,7 @@
       {
         "gap_h": 69.4,
         "started_at": "2026-12-07T21:55:39Z",
-        "game": "Red Dead Redemption II"
+        "game": "Just Chatting"
       },
       {
         "gap_h": 14.4,
@@ -674,8 +674,8 @@
         "started_at": "2026-11-24T19:59:18Z",
         "ended_at_iso": "2026-11-25T07:00:00+00:00",
         "games": [
-          "Just Chatting",
-          "Grand Theft Auto VI"
+          "Grand Theft Auto VI",
+          "Just Chatting"
         ],
         "duration_h": 11.0,
         "duration_label": "661 minutes",
@@ -702,8 +702,8 @@
         "started_at": "2026-12-01T01:31:35Z",
         "ended_at_iso": "2026-12-01T05:45:00+00:00",
         "games": [
-          "The Legend of Zelda: Tears of the Kingdom",
           "Just Chatting",
+          "The Legend of Zelda: Tears of the Kingdom",
           "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition"
         ],
         "duration_h": 4.2,
@@ -717,8 +717,8 @@
         "started_at": "2026-12-01T18:10:36Z",
         "ended_at_iso": "2026-12-02T00:15:00+00:00",
         "games": [
-          "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-          "Just Chatting"
+          "Just Chatting",
+          "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition"
         ],
         "duration_h": 6.1,
         "duration_label": "365 minutes",
@@ -731,8 +731,8 @@
         "started_at": "2026-12-02T17:04:59Z",
         "ended_at_iso": "2026-12-03T02:00:00+00:00",
         "games": [
-          "The Legend of Zelda: Tears of the Kingdom",
-          "Just Chatting"
+          "Just Chatting",
+          "The Legend of Zelda: Tears of the Kingdom"
         ],
         "duration_h": 8.9,
         "duration_label": "536 minutes",
@@ -773,8 +773,8 @@
         "started_at": "2026-12-07T21:55:39Z",
         "ended_at_iso": "2026-12-08T06:30:00+00:00",
         "games": [
-          "Red Dead Redemption II",
-          "Just Chatting"
+          "Just Chatting",
+          "Red Dead Redemption II"
         ],
         "duration_h": 8.6,
         "duration_label": "515 minutes",
@@ -977,7 +977,7 @@
     },
     "semantic_analysis": {
       "title_analysis": {
-        "sample_size": 651,
+        "sample_size": 652,
         "features": {
           "challenge": {
             "count": 19,
@@ -1004,9 +1004,9 @@
             "p90_gap_days": 5.0
           },
           "gameplay_arc": {
-            "count": 393,
+            "count": 394,
             "share": 60.4,
-            "median_gap_days": 1,
+            "median_gap_days": 1.0,
             "p90_gap_days": 4.0
           },
           "recovery_risk": {
@@ -1042,9 +1042,9 @@
             "p90_gap_days": 4.0
           },
           "neutral": {
-            "count": 611,
+            "count": 612,
             "share": 93.9,
-            "median_gap_days": 1,
+            "median_gap_days": 1.0,
             "p90_gap_days": 5.0
           },
           "positive": {
@@ -1062,14 +1062,14 @@
             "p90_gap_days": 2.0
           },
           "low": {
-            "count": 240,
-            "share": 36.9,
-            "median_gap_days": 1.0,
+            "count": 241,
+            "share": 37.0,
+            "median_gap_days": 1,
             "p90_gap_days": 6.0
           },
           "medium": {
             "count": 368,
-            "share": 56.5,
+            "share": 56.4,
             "median_gap_days": 1.0,
             "p90_gap_days": 4.0
           }
@@ -1168,10 +1168,10 @@
     "live_stream": null,
     "last_live_seen": "2026-12-23T21:05:59Z",
     "followers": {
-      "total": 650779,
-      "as_of": "2026-12-27T09:14:21Z",
-      "gained_7d": -391,
-      "snapshots": 344
+      "total": 650754,
+      "as_of": "2026-12-27T16:28:59Z",
+      "gained_7d": -402,
+      "snapshots": 345
     }
   },
   "follower_snapshots": [
@@ -2550,6 +2550,10 @@
     [
       "2026-12-27T09:14:21Z",
       650779
+    ],
+    [
+      "2026-12-27T16:28:59Z",
+      650754
     ]
   ],
   "sully_streams": [
@@ -23183,8 +23187,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "DayZ",
-        "Among Us"
+        "Among Us",
+        "DayZ"
       ],
       "avg_viewers": 1406,
       "peak_viewers": 2208,
@@ -23596,8 +23600,8 @@
       "duration_seconds": 28500,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Phasmophobia"
+        "Phasmophobia",
+        "Just Chatting"
       ],
       "avg_viewers": 2033,
       "peak_viewers": 2936,
@@ -23616,9 +23620,9 @@
       "duration_seconds": 22860,
       "title": null,
       "games": [
+        "Left 4 Dead 2",
         "Just Chatting",
-        "Phasmophobia",
-        "Left 4 Dead 2"
+        "Phasmophobia"
       ],
       "avg_viewers": 1060,
       "peak_viewers": 1425,
@@ -34556,9 +34560,9 @@
         "Warhammer 40,000: Darktide",
         "Just Chatting",
         "Goat Simulator 3",
-        "Farmer's Life",
         "Dwarf Fortress",
-        "Fall Guys"
+        "Fall Guys",
+        "Farmer's Life"
       ],
       "avg_viewers": 1936,
       "peak_viewers": 2503,
@@ -35669,10 +35673,10 @@
       "duration_seconds": 19500,
       "title": null,
       "games": [
-        "Black &amp; White 2",
         "Just Chatting",
         "No Man's Sky",
-        "Black &amp; White"
+        "Black &amp; White",
+        "Black &amp; White 2"
       ],
       "avg_viewers": 2671,
       "peak_viewers": 3671,
@@ -35751,8 +35755,8 @@
       "duration_seconds": 53280,
       "title": null,
       "games": [
-        "Valheim",
-        "Just Chatting"
+        "Just Chatting",
+        "Valheim"
       ],
       "avg_viewers": 2712,
       "peak_viewers": 4222,
@@ -35811,8 +35815,8 @@
       "duration_seconds": 21840,
       "title": null,
       "games": [
-        "Valheim",
-        "Just Chatting"
+        "Just Chatting",
+        "Valheim"
       ],
       "avg_viewers": 2861,
       "peak_viewers": 3711,
@@ -35851,8 +35855,8 @@
       "duration_seconds": 28260,
       "title": null,
       "games": [
-        "Valheim",
-        "Just Chatting"
+        "Just Chatting",
+        "Valheim"
       ],
       "avg_viewers": 2230,
       "peak_viewers": 2876,
@@ -37300,8 +37304,8 @@
       "duration_seconds": 19200,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Old School RuneScape"
+        "Old School RuneScape",
+        "Just Chatting"
       ],
       "avg_viewers": 1975,
       "peak_viewers": 2579,
@@ -40065,8 +40069,8 @@
       "duration_seconds": 29700,
       "title": null,
       "games": [
-        "Just Chatting",
-        "ELDEN RING"
+        "ELDEN RING",
+        "Just Chatting"
       ],
       "avg_viewers": 3796,
       "peak_viewers": 8707,
@@ -41260,8 +41264,8 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Star Citizen",
-        "Rumble Club"
+        "Rumble Club",
+        "Star Citizen"
       ],
       "avg_viewers": 1249,
       "peak_viewers": 1733,
@@ -41538,9 +41542,9 @@
       "title": null,
       "games": [
         "Just Chatting",
+        "Splodey",
         "The Elder Scrolls Online",
-        "Ready or Not",
-        "Splodey"
+        "Ready or Not"
       ],
       "avg_viewers": 1379,
       "peak_viewers": 1869,
@@ -42509,8 +42513,8 @@
       "duration_seconds": 20040,
       "title": null,
       "games": [
-        "Age of Mythology",
-        "Just Chatting"
+        "Just Chatting",
+        "Age of Mythology"
       ],
       "avg_viewers": 2827,
       "peak_viewers": 3776,
@@ -47460,8 +47464,8 @@
       "duration_seconds": 29340,
       "title": null,
       "games": [
-        "Dying Light: The Beast",
-        "Just Chatting"
+        "Just Chatting",
+        "Dying Light: The Beast"
       ],
       "avg_viewers": 3556,
       "peak_viewers": 5811,
@@ -47706,10 +47710,10 @@
       "title": null,
       "games": [
         "Just Chatting",
-        "Baby Steps",
         "Halo: Combat Evolved Anniversary",
         "Halo: The Master Chief Collection",
-        "Waterpark Simulator"
+        "Waterpark Simulator",
+        "Baby Steps"
       ],
       "avg_viewers": 3960,
       "peak_viewers": 6555,
@@ -51041,8 +51045,8 @@
       "duration_seconds": 26820,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Project Zomboid"
+        "Project Zomboid",
+        "Just Chatting"
       ],
       "avg_viewers": 2387,
       "peak_viewers": 3036,
@@ -51504,9 +51508,9 @@
       "duration_seconds": 46140,
       "title": null,
       "games": [
-        "IRL",
+        "Just Chatting",
         "A Weird Game About Sausage",
-        "Just Chatting"
+        "IRL"
       ],
       "avg_viewers": 2021,
       "peak_viewers": 2190,
@@ -51625,8 +51629,8 @@
       "duration_seconds": 42420,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1991,
       "peak_viewers": 2180,
@@ -51665,8 +51669,8 @@
       "duration_seconds": 20400,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1755,
       "peak_viewers": 2172,
@@ -51704,8 +51708,8 @@
       "duration_seconds": 28380,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto V"
+        "Grand Theft Auto V",
+        "Just Chatting"
       ],
       "avg_viewers": 1926,
       "peak_viewers": 2177,
@@ -51904,8 +51908,8 @@
       "duration_seconds": 16620,
       "title": null,
       "games": [
-        "Just Chatting",
         "Grand Theft Auto V",
+        "Just Chatting",
         "Rust"
       ],
       "avg_viewers": 1812,
@@ -51945,8 +51949,8 @@
       "duration_seconds": 40260,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1898,
       "peak_viewers": 2176,
@@ -51984,8 +51988,8 @@
       "duration_seconds": 39780,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Rust"
+        "Rust",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 2071,
       "peak_viewers": 2872,
@@ -52082,8 +52086,8 @@
       "duration_seconds": 40020,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1877,
       "peak_viewers": 2085,
@@ -52160,8 +52164,8 @@
       "duration_seconds": 26940,
       "title": null,
       "games": [
-        "Grand Theft Auto V",
-        "Just Chatting"
+        "Just Chatting",
+        "Grand Theft Auto V"
       ],
       "avg_viewers": 1887,
       "peak_viewers": 2082,
@@ -52434,9 +52438,9 @@
       "duration_seconds": 20340,
       "title": null,
       "games": [
-        "Just Chatting",
         "Grand Theft Auto V",
         "Moon Sweepers",
+        "Just Chatting",
         "Bills Must Be Paid"
       ],
       "avg_viewers": 1821,
@@ -52456,10 +52460,10 @@
       "duration_seconds": 31380,
       "title": null,
       "games": [
-        "Just Chatting",
         "Grand Theft Auto V",
         "Crack",
         "Moon Sweepers",
+        "Just Chatting",
         "Nivalis Nights"
       ],
       "avg_viewers": 1929,
@@ -52539,8 +52543,8 @@
       "duration_seconds": 26400,
       "title": null,
       "games": [
-        "The Legend of Zelda: Ocarina of Time",
         "Just Chatting",
+        "The Legend of Zelda: Ocarina of Time",
         "The Legend of Zelda: Ocarina of Time"
       ],
       "avg_viewers": 1920,
@@ -52580,8 +52584,8 @@
       "duration_seconds": 28620,
       "title": null,
       "games": [
-        "Just Chatting",
-        "The Legend of Zelda: Ocarina of Time"
+        "The Legend of Zelda: Ocarina of Time",
+        "Just Chatting"
       ],
       "avg_viewers": 1917,
       "peak_viewers": 2075,
@@ -52600,8 +52604,8 @@
       "duration_seconds": 23460,
       "title": null,
       "games": [
-        "Just Chatting",
         "The Legend of Zelda: Ocarina of Time",
+        "Just Chatting",
         "The Legend of Zelda: Breath of the Wild"
       ],
       "avg_viewers": 1910,
@@ -52621,8 +52625,8 @@
       "duration_seconds": 23460,
       "title": null,
       "games": [
-        "The Legend of Zelda: Breath of the Wild",
-        "Just Chatting"
+        "Just Chatting",
+        "The Legend of Zelda: Breath of the Wild"
       ],
       "avg_viewers": 1919,
       "peak_viewers": 2073,
@@ -52641,8 +52645,8 @@
       "duration_seconds": 37680,
       "title": null,
       "games": [
-        "The Legend of Zelda: Breath of the Wild",
-        "Just Chatting"
+        "Just Chatting",
+        "The Legend of Zelda: Breath of the Wild"
       ],
       "avg_viewers": 1922,
       "peak_viewers": 2082,
@@ -52661,8 +52665,8 @@
       "duration_seconds": 20760,
       "title": null,
       "games": [
-        "Just Chatting",
-        "The Legend of Zelda: Breath of the Wild"
+        "The Legend of Zelda: Breath of the Wild",
+        "Just Chatting"
       ],
       "avg_viewers": 1934,
       "peak_viewers": 2071,
@@ -52681,8 +52685,8 @@
       "duration_seconds": 26100,
       "title": null,
       "games": [
-        "Just Chatting",
-        "The Legend of Zelda: Breath of the Wild"
+        "The Legend of Zelda: Breath of the Wild",
+        "Just Chatting"
       ],
       "avg_viewers": 1924,
       "peak_viewers": 2078,
@@ -52801,8 +52805,8 @@
       "duration_seconds": 39660,
       "title": null,
       "games": [
-        "Just Chatting",
-        "Grand Theft Auto VI"
+        "Grand Theft Auto VI",
+        "Just Chatting"
       ],
       "avg_viewers": 2314,
       "peak_viewers": 3370,
@@ -52841,8 +52845,8 @@
       "duration_seconds": 15240,
       "title": null,
       "games": [
-        "The Legend of Zelda: Tears of the Kingdom",
         "Just Chatting",
+        "The Legend of Zelda: Tears of the Kingdom",
         "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition"
       ],
       "avg_viewers": 1870,
@@ -52862,8 +52866,8 @@
       "duration_seconds": 21900,
       "title": null,
       "games": [
-        "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-        "Just Chatting"
+        "Just Chatting",
+        "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition"
       ],
       "avg_viewers": 1878,
       "peak_viewers": 2083,
@@ -52882,8 +52886,8 @@
       "duration_seconds": 32160,
       "title": null,
       "games": [
-        "The Legend of Zelda: Tears of the Kingdom",
-        "Just Chatting"
+        "Just Chatting",
+        "The Legend of Zelda: Tears of the Kingdom"
       ],
       "avg_viewers": 1918,
       "peak_viewers": 2079,
@@ -52942,8 +52946,8 @@
       "duration_seconds": 30900,
       "title": null,
       "games": [
-        "Red Dead Redemption II",
-        "Just Chatting"
+        "Just Chatting",
+        "Red Dead Redemption II"
       ],
       "avg_viewers": 1962,
       "peak_viewers": 2071,
@@ -53696,31 +53700,15 @@
     {
       "source": "youtube_archive_grouped",
       "precision": "stream_date_only",
-      "date": "2022-07-21",
-      "segment_count": 1,
-      "duration_seconds_sum": 18001,
-      "primary_title": "Preparing for Haunted Asylum (Just Chatting) - [07/21/2022] | OTK Cyr VODs",
-      "titles": [
-        "Preparing for Haunted Asylum (Just Chatting) - [07/21/2022] | OTK Cyr VODs"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=MNbk2eZ1quA"
-      ]
-    },
-    {
-      "source": "youtube_archive_grouped",
-      "precision": "stream_date_only",
       "date": "2022-07-24",
-      "segment_count": 2,
-      "duration_seconds_sum": 22671,
+      "segment_count": 1,
+      "duration_seconds_sum": 17140,
       "primary_title": "Late Night LEGO Building (Just Chatting) - [07/24/2022] | OTK Cyr VODs",
       "titles": [
-        "Late Night LEGO Building (Just Chatting) - [07/24/2022] | OTK Cyr VODs",
-        "Camp Knut Grocery Shopping w/ Tectone (Just Chatting) - [07/24/2022] | OTK Cyr VODs"
+        "Late Night LEGO Building (Just Chatting) - [07/24/2022] | OTK Cyr VODs"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=CmKlrmuoEnA",
-        "https://www.youtube.com/watch?v=DmWFinjl9Cw"
+        "https://www.youtube.com/watch?v=CmKlrmuoEnA"
       ]
     },
     {
@@ -55287,6 +55275,20 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=lngXp-efhc0"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
+      "date": "2023-07-12",
+      "segment_count": 1,
+      "duration_seconds_sum": 6192,
+      "primary_title": "Grilling Sausages & Unpacking (Just Chatting) - [07/12/2023] | Cyr VODs",
+      "titles": [
+        "Grilling Sausages & Unpacking (Just Chatting) - [07/12/2023] | Cyr VODs"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=6ZesnNOH4yE"
       ]
     },
     {
@@ -63198,6 +63200,20 @@
     {
       "source": "youtube_archive_grouped",
       "precision": "stream_date_only",
+      "date": "2026-09-08",
+      "segment_count": 1,
+      "duration_seconds_sum": 41463,
+      "primary_title": "Cyr plays GTA NoPixel V Roleplay #001 - [09/08/2026]",
+      "titles": [
+        "Cyr plays GTA NoPixel V Roleplay #001 - [09/08/2026]"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=JxmmCGQ4uxs"
+      ]
+    },
+    {
+      "source": "youtube_archive_grouped",
+      "precision": "stream_date_only",
       "date": "2026-09-09",
       "segment_count": 1,
       "duration_seconds_sum": 25789,
@@ -63888,18 +63904,7 @@
     },
     {
       "date": "2022-07-09",
-      "gap_days": 12,
-      "features": [
-        "unclassified"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0,
-      "intensity": "low",
-      "intensity_score": 0
-    },
-    {
-      "date": "2022-07-21",
-      "gap_days": 3,
+      "gap_days": 15,
       "features": [
         "unclassified"
       ],
@@ -65103,7 +65108,7 @@
     },
     {
       "date": "2023-07-07",
-      "gap_days": 7,
+      "gap_days": 5,
       "features": [
         "collab",
         "food_cooking"
@@ -65112,6 +65117,17 @@
       "sentiment_score": 0,
       "intensity": "medium",
       "intensity_score": 1
+    },
+    {
+      "date": "2023-07-12",
+      "gap_days": 2,
+      "features": [
+        "unclassified"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "low",
+      "intensity_score": 0
     },
     {
       "date": "2023-07-14",
@@ -70801,10 +70817,21 @@
     },
     {
       "date": "2026-09-01",
-      "gap_days": 8,
+      "gap_days": 7,
       "features": [
         "gameplay_arc",
         "recovery_risk"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0,
+      "intensity": "low",
+      "intensity_score": 0
+    },
+    {
+      "date": "2026-09-08",
+      "gap_days": 1,
+      "features": [
+        "gameplay_arc"
       ],
       "sentiment": "neutral",
       "sentiment_score": 0,
