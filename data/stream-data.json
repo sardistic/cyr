@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-31T00:35:35Z",
+  "generated_at": "2026-12-31T07:43:43Z",
   "data_through": "2026-12-29T00:51:39Z",
-  "degraded_sources": [],
+  "degraded_sources": [
+    "sullygnome: Could not find SullyGnome PageInfo (http 403, 5458 bytes, title='Just a moment...', head='<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam')"
+  ],
   "sources": {
     "sullygnome_stream_table": 2568,
     "twitchmetrics_stream_logs": 15,
@@ -1165,17 +1167,13 @@
     "live_stream": null,
     "last_live_seen": "2026-12-29T02:11:44Z",
     "followers": {
-      "total": 650579,
-      "as_of": "2026-12-31T00:35:21Z",
-      "gained_7d": -338,
+      "total": 650571,
+      "as_of": "2026-12-31T07:43:31Z",
+      "gained_7d": -309,
       "snapshots": 341
     }
   },
   "follower_snapshots": [
-    [
-      "2026-10-02T04:22:38Z",
-      653441
-    ],
     [
       "2026-10-02T10:40:30Z",
       653445
@@ -2535,6 +2533,10 @@
     [
       "2026-12-31T00:35:21Z",
       650579
+    ],
+    [
+      "2026-12-31T07:43:31Z",
+      650571
     ]
   ],
   "sully_streams": [
@@ -53695,7 +53697,7 @@
       "duration_label": "05:00:57",
       "duration_seconds": 18057,
       "title": "SUNDAY NIGHT LEGO SET OFFERS GROWN MAN OPPORTUNITY TO BE TOLD EXACTLY WHAT TO DO WITH HIS LIFE - 007 LEGO SET W PEACH",
-      "views": 110708
+      "views": 110737
     },
     {
       "source": "twitch_vod",
@@ -53705,7 +53707,7 @@
       "duration_label": "06:16:28",
       "duration_seconds": 22588,
       "title": "left handed adopted pagan man cooks mongolian beef ohio style, putting a little of that midwest twist on that mongolian flank",
-      "views": 131632
+      "views": 131793
     }
   ],
   "archive_grouped_dates": [
